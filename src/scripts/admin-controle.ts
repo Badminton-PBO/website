@@ -6,8 +6,12 @@
  *
  * Ook een ranking met een pdf waar de site geen standen in vindt, houdt dit tegen (pdfFouten). Dat breekt de build
  * niet, maar er zou niets op de site komen.
+ *
+ * En in de site-instellingen een rol die bij twee mailadressen staat, of geen adres voor het secretariaat
+ * (mailFouten in src/lib/mail.ts, dezelfde regel als in het schema).
  */
 import { inschrijfFouten } from '../lib/toernooi';
+import { mailFouten, type Mailadres } from '../lib/mail';
 import { leesStand } from '../lib/stand';
 import { reeksen } from '../lib/jeugdcup-labels';
 import { pdfBronnen, standenUitPdf, type MediaBestand } from './admin-pdf';
@@ -41,6 +45,10 @@ function fouten(collectie: string, slug: string, data: Record<string, unknown>):
     return haltes.flatMap((h) => inschrijfFouten(toernooi(h)).map((f) => `Halte ${tekst(h.club) ?? 'zonder club'}: ${f}`));
   }
   if (collectie === 'paginas' && slug === 'pk') return inschrijfFouten(toernooi(data)).map((f) => `PK: ${f}`);
+  if (collectie === 'instellingen' && slug === 'site') {
+    const lijst = Array.isArray(data.mail) ? (data.mail as Record<string, unknown>[]) : [];
+    return mailFouten(lijst.map((m) => ({ rol: tekst(m.rol) as Mailadres['rol'] })));
+  }
   return [];
 }
 

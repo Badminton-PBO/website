@@ -11,6 +11,7 @@ import { categorieen, reeksen } from './jeugdcup-labels';
 import { nieuwsCategorieen } from './nieuws-labels';
 import { alleToernooien, type Toernooi } from './jeugdcup';
 import { lang } from './datum';
+import { mailRollen } from './mail';
 import { branch, repo } from './repo';
 
 /**
@@ -416,12 +417,6 @@ const nieuwsCollectie = {
 };
 
 const https = { pattern: ['^https://\\S+$', 'Volledige link, beginnend met https://'] };
-const mailadres = (label: string, name: string) => ({
-  label,
-  name,
-  widget: 'string',
-  pattern: ['^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$', 'Geen geldig mailadres'],
-});
 
 /** Mailadressen, sociale media, sponsors, partners en competitielinks. src/data/site.ts geeft ze door aan de pagina's. */
 const instellingenCollectie = {
@@ -437,14 +432,30 @@ const instellingenCollectie = {
       fields: [
         {
           label: 'Mailadressen',
+          label_singular: 'mailadres',
           name: 'mail',
-          widget: 'object',
-          hint: 'In de footer en op de pagina\'s waar we naar contact verwijzen.',
+          widget: 'list',
+          summary: '{{fields.naam}}: {{fields.adres}}',
+          hint: 'Pagina\'s die naar één adres verwijzen, kiezen het op rol. Elke rol bij hoogstens één adres; Secretariaat is verplicht en staat ook waar een andere rol ontbreekt.',
           fields: [
-            mailadres('Secretariaat', 'secretariaat'),
-            mailadres('Jeugdcup', 'jeugdcup'),
-            mailadres('Recreanten & G-sport', 'recreanten'),
-            mailadres('Voorzitter', 'voorzitter'),
+            { label: 'Naam', name: 'naam', widget: 'string', hint: 'Waarvoor het adres dient, bv. "Penningmeester". Enkel in het beheer.' },
+            { label: 'Mailadres', name: 'adres', widget: 'string', pattern: ['^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$', 'Geen geldig mailadres'] },
+            {
+              label: 'Rol',
+              name: 'rol',
+              widget: 'select',
+              required: false,
+              options: mailRollen.map((r) => ({ label: `${r.label} (${r.waar})`, value: r.rol })),
+              hint: 'Leeg = enkel waar "Contact" aangevinkt is.',
+            },
+            {
+              label: 'Contact',
+              name: 'home',
+              widget: 'boolean',
+              required: false,
+              default: false,
+              hint: 'In de footer onder "Contact" en op de home onder "Voor clubs en competitie" (met de naam als titel), in de volgorde van deze lijst.',
+            },
           ],
         },
         {

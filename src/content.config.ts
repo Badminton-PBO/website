@@ -6,6 +6,7 @@ import { z } from 'astro/zod';
 import { nieuwsCategorieen } from './lib/nieuws-labels';
 import { reeksen, type ReeksSleutel } from './lib/jeugdcup-labels';
 import { inschrijfFouten } from './lib/toernooi';
+import { mailFouten, mailRollen } from './lib/mail';
 
 /** YAML leest 2026-09-26 als datum; Decap schrijft soms een string. Altijd terug naar YYYY-MM-DD. */
 const isoDatum = z
@@ -162,7 +163,19 @@ const instellingen = defineCollection({
   loader: glob({ pattern: 'site.yaml', base: './src/content/instellingen' }),
   schema: ({ image }) =>
     z.object({
-      mail: z.object({ secretariaat: z.email(), jeugdcup: z.email(), recreanten: z.email(), voorzitter: z.email() }),
+      // Een lijst die beheerders aanvullen; pagina's kiezen een adres op rol (src/lib/mail.ts).
+      mail: z
+        .array(
+          z.object({
+            naam: z.string(),
+            adres: z.email(),
+            rol: z.preprocess(leeg, z.enum(mailRollen.map((r) => r.rol)).optional()),
+            home: z.boolean().default(false),
+          }),
+        )
+        .superRefine((lijst, ctx) => {
+          for (const fout of mailFouten(lijst)) ctx.addIssue({ code: 'custom', message: `Mailadressen: ${fout}` });
+        }),
       social: z.array(z.object({ naam: z.string(), link: https })).default([]),
       sponsors: z.array(z.object({ naam: z.string(), link: https, logo: image() })).default([]),
       partners: z.array(z.object({ naam: z.string(), link: https, logo: image() })).default([]),

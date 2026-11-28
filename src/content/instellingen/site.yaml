@@ -1,8 +1,22 @@
 mail:
-  secretariaat: secretariaat@badminton-pbo.be
-  jeugdcup: jeugdcup@badminton-pbo.be
-  recreanten: recreanten@badminton-pbo.be
-  voorzitter: voorzitter@badminton-pbo.be
+  - naam: Secretariaat
+    adres: secretariaat@badminton-pbo.be
+    rol: secretariaat
+    home: true
+  - naam: Jeugdcup
+    adres: jeugdcup@badminton-pbo.be
+    rol: jeugdcup
+    home: true
+  - naam: Recreanten & G-sport
+    adres: recreanten@badminton-pbo.be
+    rol: recreanten
+  - naam: Voorzitter
+    adres: voorzitter@badminton-pbo.be
+    rol: voorzitter
+  - naam: Sport commissie
+    adres: sportcommissie@badminton-pbo.be
+    rol: sportcommissie
+    home: true
 social:
   - naam: Facebook
     link: https://www.facebook.com/PBO.Badminton

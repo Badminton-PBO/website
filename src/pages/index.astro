@@ -21,7 +21,7 @@ import {
 import { routeUrl } from '../lib/toernooi';
 import { alleBerichten, categorieNaam } from '../lib/nieuws';
 import { dag, dag2, dagMaand, maand, maandKort, plusDagen, weekdag, weekdagDagMaand, lang, vandaag } from '../lib/datum';
-import { competitie, mail } from '../data/site';
+import { competitie, homeMailadressen } from '../data/site';
 import { pk as leesPk } from '../lib/pk';
 
 const toernooien = await alleToernooien();
@@ -69,7 +69,8 @@ const voorClubs = [
   { href: competitie.agenda, title: 'Competitieagenda', text: 'De wedstrijden van je ploeg in je eigen agenda', extern: true },
   { href: competitie.uitslagen, title: 'Uitslagen en standen', text: 'Alle reeksen, bij Badminton Vlaanderen', extern: true },
   { href: u('/bestuur#kalender'), title: 'PBO-kalender', text: 'Selectietrainingen, vergaderingen en evenementen' },
-  { href: `mailto:${mail.secretariaat}`, title: 'Secretariaat', text: mail.secretariaat },
+  // Mailadressen met "Contact" (Site-instellingen → Mailadressen).
+  ...homeMailadressen.map((m) => ({ href: `mailto:${m.adres}`, title: m.naam, text: m.adres })),
 ];
 ---
 

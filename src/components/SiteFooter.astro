@@ -2,17 +2,12 @@
 import { Image } from 'astro:assets';
 import markLight from '../assets/logo/pbo-mark-light.png';
 import { u } from '../lib/url';
-import { mail, social, competitie } from '../data/site';
+import { homeMailadressen, social, competitie } from '../data/site';
 
 const columns = [
   {
     title: 'Contact',
-    links: [
-      { href: `mailto:${mail.secretariaat}`, label: mail.secretariaat },
-      { href: `mailto:${mail.jeugdcup}`, label: mail.jeugdcup },
-      { href: `mailto:${mail.recreanten}`, label: mail.recreanten },
-      { href: `mailto:${mail.voorzitter}`, label: mail.voorzitter },
-    ],
+    links: homeMailadressen.map((m) => ({ href: `mailto:${m.adres}`, label: m.rol })),
   },
   {
     title: 'PBO vzw',

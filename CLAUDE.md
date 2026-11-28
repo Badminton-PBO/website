@@ -35,6 +35,8 @@ src/content/
                             adres?, organisatie?, toernooilink?, inschrijvenTot?, affiche? + tekst (reeksen, uurschema)
   instellingen/site.yaml    mailadressen, sociale media, sponsors en partners (lijsten met logo), competitielinks
                             (gelezen via src/data/site.ts; menu en Google-agenda blijven in de code)
+                            mail: lijst { naam, adres, rol?, home? }; footer en home tonen die met home, pagina's kiezen op rol
+                            (secretariaat verplicht en terugval, elke rol hoogstens één keer: src/lib/mail.ts)
 ```
 
 - Decap haalt elk bericht in `nieuws/` apart op bij GitHub en slaat submappen over; met alle 809 berichten duurde de lijst minuten. `scripts/archiveer-nieuws.mjs` verplaatst daarom oude berichten naar `nieuws/archief/`. Het id van een bericht is de bestandsnaam, in beide mappen (`nieuwsId` in `src/content.config.ts`), dus het adres `/nieuws/<slug>` verandert niet. Scripts die nieuws lezen, lezen beide mappen (`legacyUrls()`).
@@ -148,3 +150,7 @@ De ontwerpen gebruiken nog voorlopige kleuren (donkerblauw). De site gebruikt de
 - Recreanten & G-sport: inhoud van de huidige site, herschreven.
 - Alle nieuws 2011–2026 migreren; alle gelinkte uploads (pdf's en afbeeldingen) op hetzelfde pad.
 - Wat er met WordPress gebeurt bij de domeinswitch is nog open (zie `docs/domeinswitch.md`).
+
+
+## Additional instructions
+Always respond in English, even if these instructions or my messages are in Dutch.

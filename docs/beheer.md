@@ -26,7 +26,7 @@ Linksonder in het beheer staat een blokje met de laatste publicatie. Klik erop v
 Bij **Publiceren mislukt**: verbeter in het beheer wat het blokje aangeeft en publiceer opnieuw. Voorbeelden:
 
 - "De standen ... horen bij een halte die niet meer in de kalender staat": zet de halte terug in **Jeugdcup-kalender**.
-- Een melding over een veld (bv. `mail.secretariaat`): open dat item en vul het veld juist in.
+- Een melding over een veld (bv. `mail`): open dat item en vul het veld juist in.
 
 Kom je er niet uit, verwittig dan de webbeheerder; de link **Technische details op GitHub** toont het volledige verslag.
 
@@ -143,7 +143,13 @@ De knop past zich aan zoals bij de jeugdcupkalender: **Inschrijven tot ...**, da
 
 **Site-instellingen → Contact, sponsors en links**:
 
-- **Mailadressen** van secretariaat, jeugdcup, recreanten en voorzitter. Ze staan in de footer en op elke pagina die naar contact verwijst (ranking, kalender, competitie, ...).
+- **Mailadressen**: voeg er een toe met **Mailadres toevoegen**, of verwijder er een. Pagina's die naar één adres verwijzen, kiezen het op **rol**:
+  - **Secretariaat**: home, competitie, PK, bestuur, recreanten, nieuws. Verplicht.
+  - **Jeugdcup**: ranking, kalender, jeugdcuptour, jeugdnieuws.
+  - **Recreanten & G-sport**: nieuws over recreanten.
+  - **Voorzitter**: vacatures.
+
+  Elke rol hoort bij hoogstens één adres; een adres zonder rol staat enkel waar **Contact** aangevinkt is. Vink **Contact** aan om een adres in de footer onder "Contact" en op de home onder "Voor clubs en competitie" te tonen, in de volgorde van de lijst. Verwijder je het adres met een rol, dan tonen die pagina's het adres van het secretariaat.
 - **Sociale media** onder "Volg ons" in de footer.
 - **Sponsors** bovenaan elke pagina, naast het PBO-logo (op de telefoon onder het menu): naam, website en logo. Eén sponsor krijgt een groot logo, meerdere staan naast elkaar. Zonder sponsors verdwijnt het blok.
 - **Partners** op de home, boven Nieuws: de federatie en de overheid (Badminton Vlaanderen, Sport Vlaanderen), geen sponsors. Naam, website en logo, in de volgorde van de lijst. Kies een logo op een witte of doorzichtige achtergrond, zonder brede witrand. Zonder partners verdwijnt het blok.

@@ -1,4 +1,5 @@
 import { getEntry } from 'astro:content';
+import { mailPerRol } from '../lib/mail';
 
 /** Hoofdmenu. Vacatures staat onder Bestuur en in de footer. */
 export const nav = [
@@ -18,7 +19,16 @@ const instellingen = await getEntry('instellingen', 'site');
 if (!instellingen) throw new Error('src/content/instellingen/site.yaml ontbreekt');
 
 /** `competitie`: de agenda (enkel die van de PBO-competitie-app is nog in gebruik) en de uitslagen bij Badminton Vlaanderen. */
-export const { mail, social, sponsors, partners, competitie } = instellingen.data;
+export const { social, sponsors, partners, competitie } = instellingen.data;
+
+/** Alle mailadressen, in de volgorde van het beheer. */
+export const mailadressen = instellingen.data.mail;
+
+/** Het adres per rol (`mail.jeugdcup`, ...); een rol zonder adres krijgt dat van het secretariaat. */
+export const mail = mailPerRol(mailadressen);
+
+/** Contactadressen: footer en home ("Contact" in het beheer). */
+export const homeMailadressen = mailadressen.filter((m) => m.home);
 
 /** Cijfers en weetjes over de IPJO, bij Badminton Vlaanderen. */
 export const ipjoLink = 'https://badminton.vlaanderen/ipjo/';
