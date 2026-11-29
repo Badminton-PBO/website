@@ -1,6 +1,7 @@
 ---
 import { Image } from 'astro:assets';
 import { partners } from '../data/site';
+import Icon from './Icon.astro';
 
 /**
  * Partners (federatie, overheid) op de home, onder "Voor clubs en competitie". Geen sponsors: die staan in de header (Sponsors.astro).
@@ -21,22 +22,27 @@ const logos = partners.map((p) => ({
 {
   logos.length > 0 && (
     <section aria-labelledby="partners-titel">
-      <div class="rounded-card bg-paper px-6 py-5 sm:flex sm:items-center sm:justify-between sm:gap-8 lg:px-10 lg:py-6">
-        <h2 id="partners-titel" class="text-xl font-extrabold">
+      <div class="rounded-card bg-paper px-6 pt-7 pb-3 lg:px-10 lg:pt-9">
+        <h2 id="partners-titel" class="text-[28px] leading-[1.1] font-extrabold lg:text-4xl">
           Partners
         </h2>
-        <ul class="mt-3 flex flex-wrap items-center gap-x-8 gap-y-3 sm:mt-0 sm:justify-end lg:gap-x-10">
+        <ul class="mt-4">
           {logos.map((p) => (
-            <li>
-              <a href={p.link} class="flex min-h-11 items-center rounded-lg" rel="noopener">
-                <Image
-                  src={p.logo}
-                  alt={p.naam}
-                  width={Math.round(78 * p.schaal)}
-                  densities={[1, 2, 3]}
-                  class="h-auto w-[calc(var(--schaal)*64px)] lg:w-[calc(var(--schaal)*78px)]"
-                  style={`--schaal:${p.schaal.toFixed(3)}`}
-                />
+            <li class="border-b border-wash last:border-b-0">
+              <a href={p.link} class="group flex min-h-[72px] items-center justify-between gap-4 py-3" target="_blank" rel="noopener">
+                <span class="min-w-0 text-lg font-semibold group-hover:text-brand">{p.naam}</span>
+                <span class="flex shrink-0 items-center gap-4">
+                  <Image
+                    src={p.logo}
+                    alt=""
+                    width={Math.round(78 * p.schaal)}
+                    densities={[1, 2, 3]}
+                    class="h-auto w-[calc(var(--schaal)*48px)] lg:w-[calc(var(--schaal)*56px)]"
+                    style={`--schaal:${p.schaal.toFixed(3)}`}
+                  />
+                  <Icon name="extern" size={18} stroke={2} class="shrink-0 text-muted group-hover:text-brand" />
+                </span>
+                <span class="sr-only">(andere website, nieuw venster)</span>
               </a>
             </li>
           ))}
