@@ -510,9 +510,10 @@ const voorClubs = [
     }
 
     <!-- Wat clubs en competitiespelers het vaakst zoeken -->
-    <section class="rounded-card bg-paper px-6 pt-7 pb-3 lg:flex lg:flex-col lg:px-10 lg:pt-9" aria-labelledby="clubs-titel">
+    <div class="flex min-w-0 flex-col gap-3 lg:gap-5 lg:self-start">
+    <section class="rounded-card bg-paper px-6 pt-7 pb-3 lg:px-10 lg:pt-9" aria-labelledby="clubs-titel">
       <h2 id="clubs-titel" class="text-[28px] leading-[1.1] font-extrabold lg:text-4xl">Voor clubs en competitie</h2>
-      <ul class="mt-4 lg:grid lg:flex-1 lg:auto-rows-fr">
+      <ul class="mt-4">
         {
           voorClubs.map((l) => (
             <li class="border-b border-wash last:border-b-0">
@@ -533,10 +534,11 @@ const voorClubs = [
         }
       </ul>
     </section>
-  </div>
 
-  <!-- Partners: Badminton Vlaanderen, Sport Vlaanderen (Site-instellingen → Partners). Boven het nieuws: lager vond de klant te laag. -->
-  <Partners />
+    <!-- Partners: Badminton Vlaanderen, Sport Vlaanderen (Site-instellingen → Partners), onder "Voor clubs en competitie". -->
+    <Partners />
+    </div>
+  </div>
 
   <!-- Nieuws -->
   <section class="wrap mt-12 lg:mt-20" aria-labelledby="nieuws-titel">
