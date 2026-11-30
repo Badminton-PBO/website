@@ -68,7 +68,7 @@ const pk = await leesPk();
 const voorClubs = [
   { href: competitie.agenda, title: 'Competitieagenda', text: 'De wedstrijden van je ploeg in je eigen agenda', extern: true },
   { href: competitie.uitslagen, title: 'Uitslagen en standen', text: 'Alle reeksen, bij Badminton Vlaanderen', extern: true },
-  { href: u('/bestuur#kalender'), title: 'PBO-kalender', text: 'Selectietrainingen, vergaderingen en evenementen' },
+  { href: 'https://badman.app/', title: 'Badman App', text: 'Ploegopstelling, wedstrijden en ranking', extern: true },
 ];
 ---
 
@@ -510,7 +510,7 @@ const voorClubs = [
     <!-- Wat clubs en competitiespelers het vaakst zoeken -->
     <div class="flex min-w-0 flex-col gap-3 lg:gap-5 lg:self-start">
     <section class="rounded-card bg-paper px-6 pt-7 pb-3 lg:px-10 lg:pt-9" aria-labelledby="clubs-titel">
-      <h2 id="clubs-titel" class="text-[28px] leading-[1.1] font-extrabold lg:text-4xl">Clubs en competitie</h2>
+      <h2 id="clubs-titel" class="text-[28px] leading-[1.1] font-extrabold lg:text-4xl">Competitie</h2>
       <ul class="mt-4">
         {
           voorClubs.map((l) => (

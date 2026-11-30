@@ -363,6 +363,12 @@ const paginasCollectie = {
       fields: [...paginaVelden, tekst, { ...documenten, label: 'Formulieren' }],
     },
     {
+      label: 'Visie',
+      name: 'visie',
+      file: 'src/content/paginas/visie.md',
+      fields: [...paginaVelden, tekst],
+    },
+    {
       label: 'Privacybeleid',
       name: 'privacy',
       file: 'src/content/paginas/privacy.md',

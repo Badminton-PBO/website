@@ -9,6 +9,7 @@ export const nav = [
   { href: '/recreanten', label: 'Recreanten & G-sport' },
   { href: '/nieuws', label: 'Nieuws' },
   { href: '/bestuur', label: 'Bestuur' },
+  { href: '/visie', label: 'Visie' },
 ];
 
 /**
