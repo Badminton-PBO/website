@@ -1,0 +1,16 @@
+---
+title: Cookiebeleid
+lead: Welke cookies deze website gebruikt.
+description: Cookiebeleid van de website van PBO vzw.
+---
+## Geen tracking
+
+Deze website gebruikt geen cookies voor statistieken of reclame.
+
+## Externe inhoud
+
+Op sommige pagina's staat inhoud van andere partijen, zoals de PBO-kalender van Google Agenda. Die partij kan zelf cookies plaatsen zodra je de pagina bekijkt. Daarvoor gelden hun eigen voorwaarden.
+
+## Cookies wissen
+
+Je kan cookies wissen of blokkeren in de instellingen van je browser.

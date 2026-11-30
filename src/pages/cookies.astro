@@ -1,0 +1,17 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageIntro from '../components/PageIntro.astro';
+import { pagina } from '../lib/paginas';
+
+const { title, lead, description, Content } = await pagina('cookies');
+---
+
+<BaseLayout title={title} description={description}>
+  <PageIntro title={title} lead={lead} />
+
+  <section class="wrap mt-14 md:mt-16">
+    <div class="prose-pbo max-w-[70ch] px-2 md:px-0">
+      <Content />
+    </div>
+  </section>
+</BaseLayout>
