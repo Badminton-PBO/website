@@ -98,7 +98,7 @@ function kuis(tekst, log) {
   };
   const beeld = (alt, doel, titel = '') => `![${alt}](${doel}${titel})`;
 
-  let uit = tekst.replace(BEELD_IN_LINK, (alles, alt, src, srcTitel, href, hrefTitel = '') => {
+  let uit = tekst.replace(BEELD_IN_LINK, (_alles, alt, src, srcTitel, href, hrefTitel = '') => {
     const b = adres(src, 'afbeelding');
     if (b.dood) {
       log.push(`afbeelding verwijderd: \`${src}\``);
@@ -111,13 +111,13 @@ function kuis(tekst, log) {
     }
     return `[${beeld(alt, b.ok ?? b.nieuw, srcTitel)}](${l.ok ?? l.nieuw}${hrefTitel})`;
   });
-  uit = uit.replace(LOS_BEELD, (alles, alt, src, titel) => {
+  uit = uit.replace(LOS_BEELD, (_alles, alt, src, titel) => {
     const b = adres(src, 'afbeelding');
     if (!b.dood) return beeld(alt, b.ok ?? b.nieuw, titel);
     log.push(`afbeelding verwijderd: \`${src}\``);
     return WEG;
   });
-  uit = uit.replace(LINK, (alles, linktekst, href, titel = '') => {
+  uit = uit.replace(LINK, (_alles, linktekst, href, titel = '') => {
     const l = adres(href, 'link');
     if (!l.dood) return `[${linktekst}](${l.ok ?? l.nieuw}${titel})`;
     log.push(`link verwijderd: "${linktekst.replaceAll('\\', '')}" → \`${href}\``);

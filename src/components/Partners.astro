@@ -1,10 +1,9 @@
 ---
 import { Image } from 'astro:assets';
 import { partners } from '../data/site';
-import Icon from './Icon.astro';
 
 /**
- * Partners (federatie, overheid) op de home, onder "Voor clubs en competitie". Geen sponsors: die staan in de header (Sponsors.astro).
+ * Partners (federatie, overheid) op de homepage, onder "Voor clubs en competitie". Geen sponsors: die staan in de header (Sponsors.astro).
  * Op wit, in hun eigen kleuren: de logo's hebben een lichte achtergrond nodig.
  */
 
@@ -28,8 +27,8 @@ const logos = partners.map((p) => ({
         </h2>
         <ul class="mt-4">
           {logos.map((p) => (
-            <li class="border-b border-wash last:border-b-0">
-              <a href={p.link} class="group flex min-h-[72px] items-center justify-between gap-4 py-3" target="_blank" rel="noopener">
+            <li class="border-b border-wash">
+              <a href={p.link} class="group flex min-h-18 items-center justify-between gap-4 py-3" target="_blank" rel="noopener">
                 <span class="min-w-0 text-lg font-semibold group-hover:text-brand">{p.naam}</span>
                 <span class="flex shrink-0 items-center gap-4">
                   <Image

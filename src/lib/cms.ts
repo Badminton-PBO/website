@@ -363,6 +363,18 @@ const paginasCollectie = {
       fields: [...paginaVelden, tekst, { ...documenten, label: 'Formulieren' }],
     },
     {
+      label: 'Privacybeleid',
+      name: 'privacy',
+      file: 'src/content/paginas/privacy.md',
+      fields: [...paginaVelden, tekst],
+    },
+    {
+      label: 'Cookiebeleid',
+      name: 'cookies',
+      file: 'src/content/paginas/cookies.md',
+      fields: [...paginaVelden, tekst],
+    },
+    {
       label: 'Vacatures',
       name: 'vacatures',
       file: 'src/content/paginas/vacatures.md',

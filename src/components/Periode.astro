@@ -10,7 +10,8 @@ import { vandaag } from '../lib/datum';
 type Props<Tag extends HTMLTag> = Polymorphic<{ as: Tag }> & { van?: string; tot?: string };
 
 const { as: Tag, van, tot, ...rest } = Astro.props;
+const Element = Tag as 'div';
 const nu = vandaag();
 ---
 
-<Tag data-van={van} data-tot={tot} hidden={(!!van && nu < van) || (!!tot && nu > tot)} {...rest}><slot /></Tag>
+<Element data-van={van} data-tot={tot} hidden={(!!van && nu < van) || (!!tot && nu > tot)} {...rest}><slot /></Element>
