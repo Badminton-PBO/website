@@ -2,7 +2,7 @@
 import { Image } from 'astro:assets';
 import markLight from '../assets/logo/pbo-mark-light.png';
 import { u } from '../lib/url';
-import { homeMailadressen, social } from '../data/site';
+import { contactMailadressen, social } from '../data/site';
 
 // Icoon op naam; een onbekend netwerk toont enkel de tekst.
 const ICONS: Record<string, string> = {
@@ -22,7 +22,7 @@ function socialIcon(naam: string): string | undefined {
 const columns: { title: string; links: { href: string; label: string; icon?: string }[] }[] = [
   {
     title: 'Contact',
-    links: homeMailadressen.map((m) => ({ href: `mailto:${m.adres}`, label: m.rol })),
+    links: contactMailadressen.map((m) => ({ href: `mailto:${m.adres}`, label: m.naam })),
   },
   {
     title: 'Juridisch',

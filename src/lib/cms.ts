@@ -456,7 +456,7 @@ const instellingenCollectie = {
           summary: '{{fields.naam}}: {{fields.adres}}',
           hint: 'Pagina\'s die naar één adres verwijzen, kiezen het op rol. Elke rol bij hoogstens één adres; Secretariaat is verplicht en staat ook waar een andere rol ontbreekt.',
           fields: [
-            { label: 'Naam', name: 'naam', widget: 'string', hint: 'Waarvoor het adres dient, bv. "Penningmeester". Enkel in het beheer.' },
+            { label: 'Naam', name: 'naam', widget: 'string', hint: 'Waarvoor het adres dient, bv. "Penningmeester". Met "Contact" aangevinkt staat deze naam in de footer.' },
             { label: 'Mailadres', name: 'adres', widget: 'string', pattern: ['^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$', 'Geen geldig mailadres'] },
             {
               label: 'Rol',
@@ -464,15 +464,15 @@ const instellingenCollectie = {
               widget: 'select',
               required: false,
               options: mailRollen.map((r) => ({ label: `${r.label} (${r.waar})`, value: r.rol })),
-              hint: 'Leeg = enkel waar "Contact" aangevinkt is.',
+              hint: 'Leeg = enkel in de footer, als "Contact" aangevinkt is.',
             },
             {
               label: 'Contact',
-              name: 'home',
+              name: 'contact',
               widget: 'boolean',
               required: false,
               default: false,
-              hint: 'In de footer onder "Contact" en op de home onder "Voor clubs en competitie" (met de naam als titel), in de volgorde van deze lijst.',
+              hint: 'Onderaan elke pagina (footer) onder "Contact": de naam, met een klik open je een mail. In de volgorde van deze lijst.',
             },
           ],
         },
@@ -517,7 +517,7 @@ const instellingenCollectie = {
           widget: 'list',
           required: false,
           summary: '{{fields.naam}}',
-          hint: 'Op de home, boven Nieuws, na "Partners":de federatie en de overheid, geen sponsors. De volgorde hier is de volgorde op de site. Leeg = geen blok.',
+          hint: 'Op de home, in de kaart "Partners" onder "Competitie": de federatie en de overheid, geen sponsors. De naam staat naast het logo. De volgorde hier is de volgorde op de site. Leeg = geen blok.',
           fields: [
             { label: 'Naam', name: 'naam', widget: 'string' },
             { label: 'Website', name: 'link', widget: 'string', ...https },
