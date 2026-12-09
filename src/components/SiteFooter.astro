@@ -22,7 +22,7 @@ function socialIcon(naam: string): string | undefined {
 const columns: { title: string; links: { href: string; label: string; icon?: string }[] }[] = [
   {
     title: 'Contact',
-    links: homeMailadressen.map((m) => ({ href: `mailto:${m.adres}`, label: m.rol })),
+    links: homeMailadressen.map((m) => ({ href: `mailto:${m.adres}`, label: m.naam })),
   },
   {
     title: 'Juridisch',
@@ -56,7 +56,7 @@ const columns: { title: string; links: { href: string; label: string; icon?: str
             <ul>
               {col.links.map((l) => (
                 <li>
-                  <a href={l.href} class="inline-flex min-h-11 items-center gap-2 md:min-h-8 [overflow-wrap:anywhere] hover:text-accent">
+                  <a href={l.href} class="inline-flex min-h-11 items-center gap-2 md:min-h-8 wrap-anywhere hover:text-accent">
                     {l.icon && (
                       <svg
                         viewBox="0 0 24 24"

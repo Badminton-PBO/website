@@ -1,12 +1,15 @@
 ---
 title: Victor Jeugdcuptour by PBO
 lead: Open toernooicircuit voor jeugdspelers van Oost-Vlaamse clubs.
-description: "Hoe de Victor Jeugdcuptour by PBO werkt: wie mag meedoen, leeftijdscategorieën, kalender en ranking."
+description: "Hoe de Victor Jeugdcuptour by PBO werkt: wie mag meedoen,
+  leeftijdscategorieën, kalender en ranking."
 documenten:
   - titel: Reglement
     tekst: Regels van de jeugdcuptour (pdf)
+    bestand: /documenten/reglement-jeugdcup-2024.pdf
   - titel: Bijlagen
     tekst: Wedstrijdindeling, puntenverdeling en reekshoofden (pdf)
+    bestand: /documenten/reglement-jeugdcup-2024.pdf
 archief:
   - label: Na BC De Pluimplukkers
     bestand: /wp-content/uploads/2026/05/6.-Jeugdcuptour-2026-ranking-na-BC-De-Pluimplukkers.pdf
@@ -76,17 +79,16 @@ geboortejaren:
     van: 2008
     tot: 2011
 ---
-
 ## Zo werkt het
 
-De jeugdcuptour is een reeks recreatieve jeugdtoernooien in Oost-Vlaanderen, van Minibad tot U19. Elk toernooi, of jeugdcup, is een halte van de tour. Zo maak je op een laagdrempelige manier kennis met toernooien en competitie.
+De jeugdcuptour is een reeks recreatieve jeugdtoernooien in Oost-Vlaanderen, van Minibad tot U19. Elk toernooi, of jeugdcup, is een halte van de tour. Zo maak je op een laagdrempelige manier kennis met toernooien.
 
-- Meedoen kan als je speelt bij een Oost-Vlaamse club die lid is van Badminton Vlaanderen.
-- Je speelt minstens drie wedstrijden tegen spelers uit je eigen leeftijdscategorie.
-- PBO organiseert de toernooien samen met de clubs, in enkel, dubbel en gemengd.
-- Welke disciplines er zijn, lees je bij de inschrijving. Zijn er meer dan twee, dan schrijf je je voor maximaal twee in.
-- In de [kalender](/jeugd/jeugdcuptour/kalender) staat bij elke halte de link naar het toernooi: eerst om in te schrijven, dan voor je wedstrijden en na de halte voor de uitslagen.
-- De ranking loopt per kalenderjaar, per categorie apart voor jongens en meisjes. Zo is er per reeks een winnaar.
+* Meedoen kan als je speelt bij een Oost-Vlaamse club die lid is van Badminton Vlaanderen.
+* Je speelt minstens drie wedstrijden tegen spelers uit je eigen leeftijdscategorie.
+* PBO organiseert de toernooien samen met de clubs, in enkel, dubbel en gemengd.
+* Welke disciplines er zijn, lees je bij de inschrijving. Zijn er meer dan twee, dan schrijf je je voor maximaal twee in.
+* In de [kalender](/jeugd/jeugdcuptour/kalender) staat bij elke halte de link naar het toernooi: eerst om in te schrijven, dan voor je wedstrijden en na de halte voor de uitslagen.
+* De ranking loopt per kalenderjaar, per categorie apart voor jongens en meisjes. Zo is er per reeks een winnaar.
 
 ## Vragen of een fout gezien?
 

@@ -9,7 +9,7 @@ Deze website gebruikt geen cookies voor statistieken of reclame.
 
 ## Externe inhoud
 
-Op sommige pagina's staat inhoud van andere partijen, zoals de PBO-kalender van Google Agenda. Die partij kan zelf cookies plaatsen zodra je de pagina bekijkt. Daarvoor gelden hun eigen voorwaarden.
+Op sommige pagina's staat inhoud van andere partijen, zoals de PBO-kalender van Google Agenda. Die partij kan zelf cookies plaatsen zodra je de pagina bekijkt. De kaart met clubs op de home laadt kaartbeelden van OpenStreetMap; die organisatie ziet dan je IP-adres. Daarvoor gelden hun eigen voorwaarden.
 
 ## Cookies wissen
 

@@ -7,9 +7,11 @@ interface Props {
   rol: string;
   foto?: ImageMetadata;
   vacant?: boolean;
+  /** Lagere kaart met een kleinere avatar. */
+  compact?: boolean;
 }
 
-const { naam, rol, foto, vacant = false } = Astro.props;
+const { naam, rol, foto, vacant = false, compact = false } = Astro.props;
 const initialen = naam
   .split(' ')
   .filter((w) => /^[A-ZÀ-Ý]/.test(w))
@@ -20,7 +22,8 @@ const initialen = naam
 
 <div
   class:list={[
-    'flex h-full items-center gap-5 rounded-card p-4 md:p-5',
+    'flex h-full items-center rounded-card',
+    compact ? 'gap-3 p-2.5 md:p-3' :'gap-5 p-4 md:p-5',
     vacant ? 'border-[1.5px] border-dashed border-line' : 'bg-paper',
   ]}
 >
@@ -29,18 +32,19 @@ const initialen = naam
       <Image
         src={foto}
         alt=""
-        width={88}
-        height={88}
+        width={compact ? 44 : 88}
+        height={compact ? 44 : 88}
         densities={[1, 2]}
         fit="cover"
         position="top"
-        class="size-[88px] shrink-0 rounded-[18px] bg-wash object-cover"
+        class:list={['shrink-0 bg-wash object-cover', compact ? 'size-11 rounded-xl' : 'size-[88px] rounded-[18px]']}
       />
     ) : (
       <span
         aria-hidden="true"
         class:list={[
-          'flex size-[88px] shrink-0 items-center justify-center rounded-[18px] font-display text-[28px] font-extrabold',
+          'flex shrink-0 items-center justify-center font-display font-extrabold',
+          compact ? 'size-11 rounded-xl text-base' : 'size-[88px] rounded-[18px] text-[28px]',
           vacant ? 'border-[1.5px] border-dashed border-line text-muted' : 'bg-accent-soft text-brand',
         ]}
       >
@@ -48,8 +52,16 @@ const initialen = naam
       </span>
     )
   }
-  <div class="min-w-0">
-    <p class="text-sm font-semibold text-brand">{rol}</p>
-    <p class:list={['mt-0.5 font-display text-xl leading-tight font-bold md:text-[22px]', vacant && 'text-muted']}>{naam}</p>
+  <div class:list={['min-w-0', compact && 'flex flex-col']}>
+    <p class:list={['text-sm font-semibold text-brand', compact && 'order-2']}>{rol}</p>
+    <p
+      class:list={[
+        'font-display leading-tight font-bold',
+        compact ? 'order-1 text-lg' : 'mt-0.5 text-xl md:text-[22px]',
+        vacant && 'text-muted',
+      ]}
+    >
+      {naam}
+    </p>
   </div>
 </div>

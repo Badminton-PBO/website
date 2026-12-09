@@ -12,13 +12,15 @@ const { title, lead, description, documenten, Content } = await pagina('recreant
 <BaseLayout title={title} description={description}>
   <PageIntro title={title} lead={lead} />
 
-  <section class="wrap mt-14 grid gap-10 md:mt-16 lg:grid-cols-[minmax(0,1fr)_minmax(0,400px)] lg:gap-16">
-    <div class="prose-pbo px-2 md:px-0">
+  <section class="wrap mt-14 md:mt-16">
+    <div class="prose-pbo max-w-none px-2 md:px-0">
       <Content />
     </div>
+  </section>
 
-    <div class="flex flex-col gap-3 lg:pt-1">
-      <h2 class="sr-only">Formulieren</h2>
+  <section class="wrap mt-14 md:mt-20" aria-labelledby="formulieren">
+    <h2 id="formulieren" class="text-[26px] leading-[1.1] font-extrabold text-ink md:text-[32px]">Formulieren</h2>
+    <div class="mt-5 grid gap-3 md:grid-cols-2">
       {documenten.map((d) => <LinkCard href={u(d.bestand)} icon="document" title={d.titel} text={d.tekst} download />)}
     </div>
   </section>

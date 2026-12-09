@@ -183,4 +183,32 @@ const instellingen = defineCollection({
     }),
 });
 
-export const collections = { kalender, rankings, paginas, pk, nieuws, instellingen };
+/** Eén bestand (clubs.yaml) met alle clubs van PBO. De home toont ze gesorteerd op naam (src/lib/clubs.ts). */
+const clubs = defineCollection({
+  loader: glob({ pattern: 'clubs.yaml', base: './src/content/clubs' }),
+  schema: z.object({
+    clubs: z
+      .array(
+        z.object({
+          naam: z.string(),
+          type: z.enum(['competitie', 'recreanten']),
+          website: z.preprocess(leeg, z.url({ protocol: /^https?$/ }).optional()),
+          /** Locatie van de (eerste) sporthal, in graden (WGS84). */
+          lat: z.number().min(-90).max(90).optional(),
+          lng: z.number().min(-180).max(180).optional(),
+          /** Vrije tekst, zoals de club ze doorgaf: naam en adres van de sporthal. */
+          zalen: z.array(z.string()).default([]),
+        }),
+      )
+      .superRefine((lijst, ctx) => {
+        const gezien = new Set<string>();
+        for (const c of lijst) {
+          const sleutel = c.naam.trim().toLowerCase();
+          if (gezien.has(sleutel)) ctx.addIssue({ code: 'custom', message: `Clubs: ${c.naam} staat er twee keer in` });
+          gezien.add(sleutel);
+        }
+      }),
+  }),
+});
+
+export const collections = { kalender, rankings, paginas, pk, nieuws, instellingen, clubs };

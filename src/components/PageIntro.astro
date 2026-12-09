@@ -50,7 +50,7 @@ const leads = typeof lead === 'string' ? [{ tekst: lead }] : (lead ?? []);
     <h1 class="text-[40px] leading-[1.05] font-extrabold tracking-[-0.02em] md:text-[52px] lg:text-[60px]">{title}</h1>
     {
       leads.map(({ tekst, van, tot }) => (
-        <Periode as="p" van={van} tot={tot} class="mt-3 max-w-[640px] text-lg leading-[1.55] text-muted">
+        <Periode as="p" van={van} tot={tot} class="mt-3 max-w-[calc(68ch*17/18)] text-lg leading-[1.55] text-muted">
           {tekst}
         </Periode>
       ))

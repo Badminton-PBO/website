@@ -1,7 +1,10 @@
 ---
 title: Recreanten & G-sport
-lead: "PBO helpt Oost-Vlaamse clubs met recreantenontmoetingen en G-sport: met promotie, praktische steun en de juiste formulieren."
-description: "Hoe PBO vzw recreanten en G-sporters in Oost-Vlaanderen ondersteunt: recreantenontmoetingen organiseren, gratis trainingen en de G-sportcommissie."
+lead: Promotie, praktische steun of andere ondersteuning nodig de recreanten of
+  G-werking binnen de club?
+description: "Hoe PBO vzw recreanten en G-sporters in Oost-Vlaanderen
+  ondersteunt: recreantenontmoetingen organiseren, gratis trainingen en de
+  G-sportcommissie."
 documenten:
   - titel: "C901: aanmelden"
     tekst: Recreantenontmoeting aanmelden (Excel)
@@ -10,12 +13,13 @@ documenten:
     tekst: Verslag na de ontmoeting (Excel)
     bestand: /wp-content/uploads/2014/08/c902_20140426.xlsx
 ---
-
 ## Recreanten
 
-PBO wil alle recreatieve spelers in Oost-Vlaanderen bereiken die aangesloten zijn bij Badminton Vlaanderen. Organiseert je club een recreanteninitiatief of een ontmoeting? Laat het weten. Wij maken er reclame voor op de website, in de PBO-nieuwsbrief en via een mailing naar de andere clubs.
+De recreantenwerking binnen PBO vzw wil alle, bij de Badminton Vlaanderen aangesloten, recreatieve spelers binnen de provincie Oost-Vlaanderen bereiken. Dat in de eerste plaats door het ondersteunen in het organiseren van recreatieve ontmoetingen en evenementen.
 
-Vragen of ideeën? Mail naar [recreanten@badminton-pbo.be](mailto:recreanten@badminton-pbo.be).
+Niet alleen willen we de clubs promotioneel ondersteunen, ook praktisch kan elke club voor een recreantenontmoeting of -initiatief rekenen op de steun van PBO vzw. Uiteraard zorgen we er samen voor dat alles ook voldoet aan de reglementen vanuit Badminton Vlaanderen.
+
+Heeft jouw club een recreanteninitiatief of een recreantenontmoeting, laat het ons dan zeker weten. Wij zorgen voor de nodige promotie via de PBO-website, via de PBO-nieuwsbrief en via een mailing aan de andere clubs. 
 
 ## Een recreantenontmoeting organiseren
 
@@ -26,12 +30,12 @@ Vragen of ideeën? Mail naar [recreanten@badminton-pbo.be](mailto:recreanten@bad
 
 ### Regels (reglement C910)
 
-- Een recreantenontmoeting is voor spelers met het R-statuut (recreant).
-- Jeugdspelers met een J-kaart mogen meedoen, met een klassement van maximaal C2.
-- Spelers die geen lid zijn van een club van Badminton Vlaanderen mogen ook meedoen. De organiserende club regelt dan tijdig een verzekering via Badminton Vlaanderen.
-- Je kiest vooraf hoe je speelt: methode, reeksen of klassementen.
-- Er is geen bijdrage aan Badminton Vlaanderen, geen referee nodig en de kledij is vrij.
-- Meld de ontmoeting minstens 3 weken vooraf, ook omwille van de antidopingregels.
+* Een recreantenontmoeting is voor spelers met het R-statuut (recreant).
+* Jeugdspelers en G-Sporters zijn eveneens welkom
+* Spelers die geen lid zijn van een club van Badminton Vlaanderen mogen ook meedoen. De organiserende club regelt dan tijdig een verzekering via Badminton Vlaanderen.
+* Je kiest vooraf hoe je speelt: methode, reeksen of klassementen.
+* Er is geen bijdrage aan Badminton Vlaanderen, geen referee nodig en de kledij is vrij.
+* Meld de ontmoeting minstens 3 weken vooraf, ook omwille van de antidopingregels.
 
 ## Gratis recreantentraining
 

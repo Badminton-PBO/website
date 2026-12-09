@@ -546,6 +546,62 @@ const instellingenCollectie = {
   ],
 };
 
+/** De clubs op de home (src/content/clubs/clubs.yaml). De site sorteert ze zelf op naam. */
+const clubsCollectie = {
+  name: 'clubs',
+  label: 'Clubs',
+  description: 'De clubs van PBO, onder "Clubs in Oost-Vlaanderen" op de home. De site zet ze zelf op alfabet.',
+  editor: { preview: false },
+  files: [
+    {
+      label: 'Clubs',
+      name: 'clubs',
+      file: 'src/content/clubs/clubs.yaml',
+      fields: [
+        {
+          label: 'Clubs',
+          label_singular: 'club',
+          name: 'clubs',
+          widget: 'list',
+          summary: '{{fields.naam}} ({{fields.type}})',
+          fields: [
+            { label: 'Naam', name: 'naam', widget: 'string', hint: 'Zoals de club zichzelf noemt, bv. "Gentse BC".' },
+            {
+              label: 'Soort club',
+              name: 'type',
+              widget: 'select',
+              options: [
+                { label: 'Competitieclub', value: 'competitie' },
+                { label: 'Recreantenclub', value: 'recreanten' },
+              ],
+              default: 'competitie',
+            },
+            {
+              label: 'Website',
+              name: 'website',
+              widget: 'string',
+              required: false,
+              pattern: ['^https?://\\S+$', 'Volledige link, beginnend met https:// (of http://)'],
+              hint: 'Een Facebook-pagina mag ook. Leeg = geen link.',
+            },
+            { label: 'Breedtegraad (lat)', name: 'lat', widget: 'number', value_type: 'float', required: false, hint: 'Locatie van de eerste sporthal, bv. 51.067280.' },
+            { label: 'Lengtegraad (lng)', name: 'lng', widget: 'number', value_type: 'float', required: false, hint: 'Bv. 3.680424.' },
+            {
+              label: 'Sporthallen',
+              label_singular: 'sporthal',
+              name: 'zalen',
+              widget: 'list',
+              required: false,
+              default: [],
+              field: { label: 'Sporthal', name: 'zaal', widget: 'string', hint: 'Naam en adres, bv. "Sporthal Bourgoyen, Driepikkelstraat 30, 9030 Gent".' },
+            },
+          ],
+        },
+      ],
+    },
+  ],
+};
+
 /** Collecties die enkel beheerders zien. */
 export const beheerCollecties = async (): Promise<object[]> => [
   nieuwsCollectie,
@@ -553,6 +609,7 @@ export const beheerCollecties = async (): Promise<object[]> => [
   kalenderCollectie,
   paginasCollectie,
   instellingenCollectie,
+  clubsCollectie,
 ];
 
 export function cmsConfig({ site, collections }: { site: URL; collections: object[] }) {

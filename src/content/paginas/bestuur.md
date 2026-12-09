@@ -11,7 +11,7 @@ bestuurders:
     foto: ../../assets/bestuur/thierry-de-decker.jpg
   - naam: Koen Tourné
     rol: Penningmeester
-    foto: ../../assets/bestuur/koen-tourne.png
+    foto: ../../assets/bestuur/pxl_20261204_201810350~2.jpg
   - naam: Johan Muller
     rol: Secretaris
     foto: ../../assets/bestuur/johan-muller.jpg
@@ -22,8 +22,8 @@ bestuurders:
     rol: Evenementen en website
     foto: ../../assets/bestuur/stefaan-van-moeseke.jpg
 medewerkers:
-  - naam: Koen Kesteleyn
-    rol: Wedstrijdfunctionarissen
+  - naam: Sil Verdoodt
+    rol: Jeugdcup organisatie
   - naam: Vacant
     rol: Tucht en klacht
     vacant: true

@@ -220,7 +220,7 @@ const segment =
               {podium.map((r, i) => (
                 <li class:list={['flex scroll-mt-48 flex-col rounded-[20px] transition-colors data-uitgelicht:bg-accent-soft', podiumStijl[i].order]} data-rij={i} tabindex="-1">
                   <div class="px-1 pt-2 pb-2.5 text-center">
-                    <span class="block text-[15px] leading-snug font-semibold [overflow-wrap:anywhere] md:text-base">{r.naam}</span>
+                    <span class="block text-[15px] leading-snug font-semibold wrap-anywhere md:text-base">{r.naam}</span>
                     <span class="mt-0.5 block text-[13px] leading-snug text-muted md:text-sm">{r.club}</span>
                   </div>
                   <div class:list={['flex flex-col items-center rounded-t-[18px] pt-2.5 md:pt-3.5', podiumStijl[i].blok]}>

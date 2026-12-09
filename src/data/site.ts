@@ -3,11 +3,12 @@ import { mailPerRol } from '../lib/mail';
 
 /** Hoofdmenu. Vacatures staat onder Bestuur en in de footer. */
 export const nav = [
-  { href: '/jeugd/jeugdcuptour', label: 'Jeugdcuptour' },
-  { href: '/jeugd', label: 'Jeugd' },
-  { href: '/competitie', label: 'Competitie' },
-  { href: '/recreanten', label: 'Recreanten & G-sport' },
+  { href: '/', label: 'Home' },
   { href: '/nieuws', label: 'Nieuws' },
+  { href: '/competitie', label: 'Competitie' },
+  { href: '/jeugd', label: 'Jeugd' },
+  { href: '/jeugd/jeugdcuptour', label: 'Jeugdcuptour' },
+  { href: '/recreanten', label: 'Recreanten & G-sport' },
   { href: '/bestuur', label: 'Bestuur' },
   { href: '/visie', label: 'Visie' },
 ];
