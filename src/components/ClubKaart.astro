@@ -1,0 +1,39 @@
+---
+import Icon from './Icon.astro';
+import { clubTypes, type Club } from '../lib/clubs';
+
+interface Props {
+  club: Club;
+}
+
+// De sporthallen (club.zalen) staan wel in de data, maar nog niet op de site.
+const { club } = Astro.props;
+const type = clubTypes.find((t) => t.id === club.type)!;
+---
+
+<div class="flex min-h-11 min-w-0 items-center justify-between gap-3 rounded-full border border-wash bg-ground/60 py-1 pr-2.5 pl-4">
+  {
+    club.website ? (
+      <a
+        href={club.website}
+        target="_blank"
+        rel="noopener"
+        class="group flex min-w-0 items-center gap-1.5 font-semibold text-brand hover:underline"
+      >
+        <span class="truncate">{club.naam}</span>
+        <Icon name="extern" size={14} stroke={2} class="shrink-0" />
+        <span class="sr-only">(website, nieuw venster)</span>
+      </a>
+    ) : (
+      <span class="truncate font-semibold">{club.naam}</span>
+    )
+  }
+  <span
+    class:list={[
+      'shrink-0 rounded-full px-2 py-0.5 text-[11px] font-bold tracking-[0.04em] uppercase',
+      club.type === 'competitie' ? 'bg-accent-soft text-ink' : 'bg-wash text-muted',
+    ]}
+  >
+    {type.label}
+  </span>
+</div>

@@ -1,0 +1,359 @@
+# Clubs van PBO (Oost-Vlaanderen). Beheer: /admin → Clubs. Volgorde hier is niet belangrijk: de site sorteert op naam.
+clubs:
+  - naam: "4Ghent BC"
+    type: competitie
+    website: "https://www.4ghent.be"
+    lat: 51.06728
+    lng: 3.680424
+    zalen:
+      - "Sporthal Bourgoyen Driepikkelstraat 30 9030 Mariakerke"
+      - "Sporthal Neptunus Botestraat 98/100 9032 Wondelgem"
+  - naam: "Aalsterse BC"
+    type: competitie
+    website: "https://www.aalsterse-bc.be"
+    lat: 50.952969
+    lng: 4.09347
+    zalen:
+      - "Faluintjes, Beugemstraat, 9310 Moorsel"
+      - "Sportcentrum Schotte Kapellekensbaan 8 9320 Aalst"
+  - naam: "Asseneedse BC"
+    type: recreanten
+    website: "https://www.asseneedsebadmintonclub.be"
+    lat: 51.230264
+    lng: 3.749168
+    zalen:
+      - "Gemeentelijke sporthal Assenede"
+  - naam: "Astene BC"
+    type: recreanten
+    website: "https://www.facebook.com/groups/BCAstene"
+    lat: 50.987971
+    lng: 3.530272
+    zalen:
+      - "VTI Deinze, Leon Declercqstraat 1, 9800 Deinze"
+  - naam: "BAD'86 vzw"
+    type: recreanten
+    website: "https://www.bad86.be"
+    lat: 50.828574
+    lng: 4.01534
+    zalen:
+      - "Sporhal Ninove Parklaan 15, 9400 Ninove"
+  - naam: "Badminton Buggenhout vzw"
+    type: competitie
+    website: "https://www.badmintonbuggenhout.be"
+    lat: 51.013233
+    lng: 4.191438
+    zalen:
+      - "De Pit, Platte Put 14"
+  - naam: "Badmintonclub De Mintons Sint-Niklaas"
+    type: competitie
+    website: "https://www.de-mintons.be"
+    lat: 51.161321
+    lng: 4.154846
+    zalen:
+      - "Sporthal De Witte Molen Azalealaan 29 9100 Sint-Niklaas"
+      - "Sporthal De Klavers Sint Andriesstraat 4 9111 Sint-Niklaas"
+  - naam: "Badmintonclub Deinze"
+    type: competitie
+    website: "https://www.bcdeinze.be"
+    lat: 50.987971
+    lng: 3.530272
+    zalen:
+      - "Sporthal Vinkt, Aarseleweg, 9800 Deinze"
+  - naam: "Badmintonclub Latem-De Pinte"
+    type: competitie
+    website: "https://www.badmintonclublatemdepinte.be"
+    lat: 50.991367
+    lng: 3.644643
+    zalen:
+      - "OCP Polderbos, Polderbos 20, 9840 De Pinte"
+      - "Sporthal Sint-Martens-Latem, Hoge Heirweg 64, 9830 Sint-Martens-Latem"
+  - naam: "Badmintonclub Zele vzw"
+    type: recreanten
+    website: "https://www.bczele.be"
+    lat: 51.067067
+    lng: 4.04489
+    zalen:
+      - "Sporthal De Klodde, Dendermondebaan 10, 9240 Zele"
+  - naam: "BC Challenge Wetteren"
+    type: competitie
+    website: "https://challengewetteren.be"
+    lat: 51.003966
+    lng: 3.894341
+    zalen:
+      - "Sporthal Warande, Warandelaan 14B, 9230 Wetteren"
+  - naam: "BC DoubleTrouble"
+    type: recreanten
+    website: "https://www.doubletrouble.be"
+    lat: 51.092838
+    lng: 3.764833
+    zalen:
+      - "Sporthal Wolfput, Wolfputstraat 92, 9041 Oostakker"
+      - "Lago Rozebroeken, Victor Braeckmanlaan 180, 9040 Sint-Amandsberg"
+  - naam: "BC Dst"
+    type: recreanten
+    website: "https://www.bcdst.be/"
+    lat: 50.923882
+    lng: 3.941951
+    zalen:
+      - "Sporthal Steenberg, Oudenaardsesteenweg 458, 9420 Erpe-Mere"
+  - naam: "BC Gavere"
+    type: recreanten
+    website: "https://www.bcgavere.be"
+    lat: 50.927328
+    lng: 3.656842
+    zalen:
+      - "Sporthal Scaldis Sportdreef 1B, 9890 Gavere"
+  - naam: "BC Reinaert"
+    type: competitie
+    website: "https://www.bcreinaert.be"
+    lat: 51.05485
+    lng: 3.803843
+    zalen:
+      - "Sporthal Bergenmeers, Koedreef 1, 9070 Destelbergen"
+  - naam: "BC Waarschoot"
+    type: competitie
+    website: "https://www.bcwaarschoot.be"
+    lat: 51.154319
+    lng: 3.609492
+    zalen:
+      - "Sportcentrum Waarschoot, Kleine Weg 3, 9950 Lievegem"
+  - naam: "Beveren BC"
+    type: competitie
+    website: "https://www.badminton-beveren.be"
+    lat: 51.211781
+    lng: 4.242551
+    zalen:
+      - "Sportpark Beveren, Klapperstraat 103, 9120 Beveren"
+      - "Sportzaal Melsele, Albrecht Rodenbachlaan 23, 9120 Melsele"
+  - naam: "Danlie BC"
+    type: competitie
+    website: "https://www.danlie.be"
+    lat: 51.10273
+    lng: 4.13553
+    zalen:
+      - "Kaaiplein 9220 Hamme"
+  - naam: "De Mottekloppers BC"
+    type: recreanten
+    website: "http://www.demottekloppers.be"
+  - naam: "De Nieuwe Snaar BC"
+    type: competitie
+    lat: 51.133464
+    lng: 3.861192
+    zalen:
+      - "Sporthal 't Veerleveld, Kanunnik Petrus Jozef Triestlaan 1, 9080 Lochristi"
+  - naam: "BC De Pluimgewichten"
+    type: recreanten
+    lat: 51.047284
+    lng: 3.718462
+    zalen:
+      - "Sporthal basisschool De Stadspoort, Coupure Rechts, 9000 Gent"
+  - naam: "De Veerkracht BC"
+    type: competitie
+    website: "http://www.bcdeveerkracht.be"
+    lat: 51.05485
+    lng: 3.803843
+    zalen:
+      - "Sporthal Bergenmeers, Koedreef 1, 9070 Destelbergen"
+  - naam: "BC Denderleeuw"
+    type: competitie
+    website: "https://www.bcdenderleeuw.be"
+    lat: 50.883088
+    lng: 4.067059
+    zalen:
+      - "Sporthal A. Ottoy, Walleken 12, 9470 Denderleeuw"
+  - naam: "Dendermondse BC"
+    type: competitie
+    website: "https://www.dendermondsebc.be"
+    lat: 51.016489
+    lng: 4.10062
+    zalen:
+      - "Sporthal Sint-Gillis, Van Langenhovestraat 203A, 9200 Dendermonde"
+      - "Sporthal Oudegem"
+  - naam: "'t Broeksken"
+    type: recreanten
+    website: "https://www.broeksken.be"
+    lat: 51.067311
+    lng: 4.157352
+    zalen:
+      - "Sportcenter 't Broeksken, Kleinbroekstraat 17C, 9220 Hamme"
+  - naam: "Badmintonclub Aalter"
+    type: recreanten
+    website: "https://badmintonclubaalter.be/"
+    lat: 51.082013
+    lng: 3.438807
+    zalen:
+      - "Sportpark B Aalter, Lindestraat 17, 9880 Aalter"
+  - naam: "De Space Pluim"
+    type: recreanten
+    website: "https://www.spacepluim.be/"
+    lat: 51.0374
+    lng: 3.768381
+    zalen:
+      - "Stedelijke sporthal Driebeek, Driebeekstraat 22, 9050 Gentbrugge"
+  - naam: "Temse BC"
+    type: competitie
+    website: "https://www.bctemse.be"
+    lat: 51.130739
+    lng: 4.211571
+    zalen:
+      - "sporthal Temsica, Gasthuisstraat 78a, 9140 Temse"
+  - naam: "Dynamic Lede"
+    type: competitie
+    website: "https://www.dynamiclede.be"
+    lat: 50.957997
+    lng: 3.978515
+    zalen:
+      - "Sporthal Ommegang"
+  - naam: "Eikenlo BC"
+    type: competitie
+    website: "https://www.bceikenlo.be"
+    lat: 51.184642
+    lng: 3.578882
+    zalen:
+      - "Sporthal Eeklo, B.L. Pussemierstraat 157, 9900 Eeklo"
+  - naam: "Flee Shuttle BK"
+    type: competitie
+    website: "https://www.fleeshuttle.be"
+    lat: 51.145462
+    lng: 3.403502
+    zalen:
+      - "Sporthal Flabbaert, Prinsengoeddreef 33, 9910 Aalter (Knesselare)"
+  - naam: "Gent Chinese Sport Associatie"
+    type: recreanten
+  - naam: "Gentse BC"
+    type: competitie
+    website: "https://www.gentsebc.be"
+    lat: 51.06728
+    lng: 3.680424
+    zalen:
+      - "Sporthal Bourgoyen, Driepikkelstraat 30, 9030 Gent"
+      - "Sporthal Hekers, Ter Linden 29, 9052 Gent"
+  - naam: "Geraardsbergen BC"
+    type: competitie
+    website: "https://www.bc-geraardsbergen.be"
+    lat: 50.776805
+    lng: 3.86916
+    zalen:
+      - "Sportcentrum De Veldmuis, 9500 Geraardsbergen"
+  - naam: "GSF Vrasene"
+    type: competitie
+    website: "https://www.gsf-vrasene.be"
+    lat: 51.220699
+    lng: 4.194385
+    zalen:
+      - "Sporthal De Oogappel, Nieuwe Baan 8, 9120 Vrasene"
+  - naam: "Hoge Wal BC"
+    type: competitie
+    website: "https://www.bc-hogewal.be"
+    lat: 51.172575
+    lng: 3.738479
+    zalen:
+      - "Sportcentrum Hoge Wal, Guldensporenlaan 34, 9940 Ertvelde"
+      - "Sporthal Eurohal, Oostkade 16, 9060 Zelzate"
+  - naam: "Landegem BC"
+    type: competitie
+    website: "https://www.bclandegem.be"
+    lat: 51.033792
+    lng: 3.553052
+    zalen:
+      - "Sporthal Oostbroek Zeistraat 41 9850 Nevele"
+  - naam: "Lokerse BC"
+    type: competitie
+    website: "https://www.lokersebc.be"
+    lat: 51.107708
+    lng: 3.993082
+    zalen:
+      - "Stedelijke sporthal Durmehal, Sportlaan, 9160 Lokeren"
+  - naam: "Maldegem BC"
+    type: competitie
+    website: "https://www.mbcmaldegem.be/"
+    lat: 51.214753
+    lng: 3.450034
+    zalen:
+      - "MEOS, Bloemestraat 36D, 9990 MALDEGEM"
+  - naam: "Merelbeke BC"
+    type: recreanten
+    website: "https://www.bcmerelbeke.be"
+    lat: 50.994215
+    lng: 3.742736
+    zalen:
+      - "Sporthal Ter Wallen, Sportstraat 1, 9820 Merelbeke"
+  - naam: "Nilston BC"
+    type: recreanten
+    lat: 50.923882
+    lng: 3.941951
+    zalen:
+      - "Steenberg, Oudenaardseseenweg 458 - Erpe-Mere"
+  - naam: "Pluimplukkers BC"
+    type: competitie
+    website: "https://www.pluimplukkers.be"
+    lat: 51.049015
+    lng: 3.684984
+    zalen:
+      - "Victor Braeckmanlaan 180, 9040 Sint-Amandsberg"
+  - naam: "Sentse Badminton Club vzw"
+    type: competitie
+    website: "https://www.sentsebadminton.be"
+    lat: 51.241385
+    lng: 3.522915
+    zalen:
+      - "Sporthal Sint-Laureins, Dorpsstraat 71, 9980 Sint-Laureins"
+  - naam: "Smash for Fun"
+    type: competitie
+    website: "https://www.smashforfun.be"
+    lat: 51.192917
+    lng: 3.632556
+    zalen:
+      - "Heihoekse Kerkwegel 11, 9971 Lembeke"
+  - naam: "Snaar Af"
+    type: recreanten
+    website: "https://www.snaaraf.be"
+  - naam: "Snoase Smashers"
+    type: recreanten
+  - naam: "Stekene BC"
+    type: competitie
+    website: "https://www.bcstekene.be"
+    lat: 51.206731
+    lng: 4.046293
+    zalen:
+      - "Nieuwstraat 60D, 9190 Stekene"
+  - naam: "The Shuttles"
+    type: recreanten
+  - naam: "The Flying Shuttles BC"
+    type: competitie
+    website: "https://www.theflyingshuttles.be"
+    lat: 51.133464
+    lng: 3.861192
+    zalen:
+      - "Sporthal 't Veerleveld, Kanunnik Petrus Jozef Triestlaan 1, 9080 Zaffelare"
+  - naam: "The Power to Smash"
+    type: recreanten
+    lat: 51.003966
+    lng: 3.894341
+    zalen:
+      - "Sporthal De Warande (Warandelaan 14B, 9230 Wetteren)"
+  - naam: "The Shuttle"
+    type: recreanten
+    website: "https://www.bctheshuttle.be"
+  - naam: "VAG Evergem BC"
+    type: competitie
+    website: "https://www.vagevergembc.be/"
+    lat: 51.114238
+    lng: 3.711845
+    zalen:
+      - "Sporthal Evergem Kapellestraat 75"
+      - "Sportoase Hoge Wal Ertvelde"
+  - naam: "Vlabad"
+    type: competitie
+    website: "https://www.vlabad.be"
+    lat: 50.831744
+    lng: 3.60665
+    zalen:
+      - "Sporthal De Ruffel is Nellekensweg 1, 9790 Wortegem-Petegem"
+  - naam: "Wit-Wit BC"
+    type: competitie
+    website: "https://www.witwit.be"
+    lat: 50.73515
+    lng: 3.586861
+    zalen:
+      - "Leuzesesteenweg 241, 9600 Ronse"

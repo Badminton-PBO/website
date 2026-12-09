@@ -1,0 +1,176 @@
+---
+import ClubKaart from './ClubKaart.astro';
+import Icon from './Icon.astro';
+import { alleClubs, clubTypes } from '../lib/clubs';
+
+/**
+ * "Clubs in Oost-Vlaanderen" op de home (Clubs in het beheer → src/content/clubs/clubs.yaml).
+ * Zonder JavaScript staan alle clubs op alfabet. Met JavaScript komen er filters (soort club), een zoekveld en,
+ * op de telefoon, een ingeklapte lijst van de eerste acht clubs.
+ */
+const SICHTBAAR = 8;
+
+const clubs = await alleClubs();
+const metLocatie = clubs.filter((c) => c.lat != null && c.lng != null);
+const kaartData = metLocatie.map((c) => ({ naam: c.naam, type: c.type, website: c.website, lat: c.lat, lng: c.lng }));
+const types = clubTypes.filter((t) => clubs.some((c) => c.type === t.id));
+const pill =
+  'inline-flex min-h-11 items-center rounded-full border-[1.5px] border-edge bg-paper px-5 text-[15px] font-semibold transition-colors hover:border-ink aria-pressed:border-ink aria-pressed:bg-ink aria-pressed:text-white';
+---
+
+{
+  clubs.length > 0 && (
+    <section class="min-w-0 rounded-card bg-paper px-6 pt-7 pb-6 lg:absolute lg:inset-0 lg:flex lg:flex-col lg:px-10 lg:pt-9 lg:pb-8" aria-labelledby="clubs-oost-vlaanderen" data-clubs data-zichtbaar={SICHTBAAR}>
+      <h2 id="clubs-oost-vlaanderen" class="text-[28px] leading-[1.1] font-extrabold lg:text-4xl">
+        Clubs in Oost-Vlaanderen
+      </h2>
+      <p class="mt-2 text-[17px] text-muted" data-clubs-status aria-live="polite">
+        {clubs.length} clubs
+      </p>
+
+      <div class="mt-5 flex flex-col gap-4 xl:flex-row xl:items-end xl:justify-between" data-clubs-bediening hidden>
+        {types.length > 1 && (
+          <div class="flex flex-wrap gap-3" role="group" aria-label="Filter op soort club">
+            <button type="button" class={pill} data-type="" aria-pressed="true">
+              Alle
+            </button>
+            {types.map((t) => (
+              <button type="button" class={pill} data-type={t.id} aria-pressed="false">
+                {t.label}
+              </button>
+            ))}
+          </div>
+        )}
+        <div class="flex min-w-0 flex-col gap-1.5 xl:w-72">
+          <label for="zoek-club" class="text-sm font-semibold">
+            Zoek je club
+          </label>
+          <input
+            id="zoek-club"
+            type="search"
+            autocomplete="off"
+            placeholder="Naam van je club"
+            class="min-h-12 rounded-full border-[1.5px] border-edge bg-paper px-5 text-base placeholder:text-muted focus:border-ink"
+          />
+        </div>
+      </div>
+
+      {
+        metLocatie.length > 0 && (
+          <div class="mt-6" data-clubs-kaartvak hidden>
+            <div
+              data-clubs-kaart
+              data-clubs-data={JSON.stringify(kaartData)}
+              role="region"
+              aria-label="Kaart van de clubs in Oost-Vlaanderen. Dezelfde clubs staan ook in de lijst eronder."
+              class="relative z-0 h-72 overflow-hidden rounded-2xl border border-wash bg-ground md:h-96"
+            />
+            <p class="mt-2 flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-muted">
+              <span class="inline-flex items-center gap-1.5"><span class="inline-block size-3 rounded-full border-2 border-white bg-brand opacity-80 shadow" aria-hidden="true"></span>Competitie</span>
+              <span class="inline-flex items-center gap-1.5"><span class="inline-block size-2.5 rotate-45 rounded-[2px] border-2 border-brand bg-accent opacity-80" aria-hidden="true"></span>Recreanten</span>
+              Kaart: © OpenStreetMap. {clubs.length - metLocatie.length > 0 && 'Clubs zonder vaste locatie staan enkel in de lijst.'}
+            </p>
+          </div>
+        )
+      }
+
+      {/* Desktop: de sectie is even hoog als de kolom ernaast (Competitie en Partners), de lijst scrolt erin. Tablet: vaste hoogte. */}
+      <ul
+        class="mt-4 grid content-start gap-2 sm:grid-cols-2 md:max-h-[32rem] md:overflow-y-auto md:pr-2 lg:max-h-none lg:min-h-0 lg:flex-1"
+        data-clubs-lijst
+        tabindex="0"
+        aria-label="Lijst van clubs"
+      >
+        {clubs.map((c) => (
+          <li data-naam={c.naam} data-type={c.type}>
+            <ClubKaart club={c} />
+          </li>
+        ))}
+      </ul>
+
+      <p data-clubs-niets hidden class="mt-6 rounded-2xl bg-ground p-5 leading-normal">
+        Geen club gevonden. Probeer een deel van de naam, bijvoorbeeld "gentse" of "mintons".
+      </p>
+
+      <div class="mt-5 flex justify-center md:hidden" data-clubs-meer hidden>
+        <button type="button" class="btn border-[1.5px] border-line bg-paper text-ink hover:border-ink" aria-expanded="false">
+          <span>Toon alle {clubs.length} clubs</span>
+          <Icon name="pijl" size={18} stroke={2} />
+        </button>
+      </div>
+    </section>
+  )
+}
+
+<script>
+  const wortel = document.querySelector<HTMLElement>('[data-clubs]');
+  if (wortel) {
+    const lijst = wortel.querySelector<HTMLElement>('[data-clubs-lijst]')!;
+    const items = [...lijst.querySelectorAll<HTMLElement>('li[data-naam]')];
+    const bediening = wortel.querySelector<HTMLElement>('[data-clubs-bediening]')!;
+    const status = wortel.querySelector<HTMLElement>('[data-clubs-status]')!;
+    const niets = wortel.querySelector<HTMLElement>('[data-clubs-niets]')!;
+    const meer = wortel.querySelector<HTMLElement>('[data-clubs-meer]')!;
+    const meerKnop = meer.querySelector('button')!;
+    const invoer = wortel.querySelector<HTMLInputElement>('#zoek-club')!;
+    const filters = bediening.querySelectorAll<HTMLButtonElement>('button[data-type]');
+    const telefoon = matchMedia('(max-width: 767px)');
+    const kernWeg = (s: string) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ']/g, '');
+    const zichtbaar = Number(wortel.dataset.zichtbaar);
+
+    let kaart: { toon: (namen: Set<string>) => void } | undefined;
+    let type = '';
+    let zoek = '';
+    let open = false;
+
+    function toon() {
+      const treffers = items.filter((li) => (!type || li.dataset.type === type) && kernWeg(li.dataset.naam!).includes(zoek));
+      // Ingeklapt enkel op de telefoon, zonder filter of zoekterm: wie zoekt, wil alles zien.
+      const inklapbaar = telefoon.matches && !type && !zoek && !open && treffers.length > zichtbaar;
+      const getoond = new Set(inklapbaar ? treffers.slice(0, zichtbaar) : treffers);
+      items.forEach((li) => (li.hidden = !getoond.has(li)));
+      niets.hidden = treffers.length > 0;
+      meer.hidden = !(telefoon.matches && !type && !zoek && !open && treffers.length > zichtbaar);
+      kaart?.toon(new Set(treffers.map((li) => li.dataset.naam!)));
+      status.textContent = treffers.length === items.length ? `${items.length} clubs` : `${treffers.length} van ${items.length} clubs`;
+    }
+
+    bediening.hidden = false;
+    filters.forEach((knop) =>
+      knop.addEventListener('click', () => {
+        type = knop.dataset.type ?? '';
+        filters.forEach((b) => b.setAttribute('aria-pressed', String(b === knop)));
+        toon();
+      }),
+    );
+    invoer.addEventListener('input', () => {
+      zoek = kernWeg(invoer.value.trim());
+      toon();
+    });
+    meerKnop.addEventListener('click', () => {
+      open = true;
+      toon();
+      // Het eerste nieuwe blok in beeld, niet de knop die verdwijnt.
+      items[zichtbaar]?.querySelector('a, h3')?.scrollIntoView({ block: 'center', behavior: 'smooth' });
+    });
+    telefoon.addEventListener('change', toon);
+    toon();
+
+    // De kaart (Leaflet) laadt pas als ze bijna in beeld komt: tegels komen van OpenStreetMap, dus geen verkeer voor wie ze niet ziet.
+    const vak = wortel.querySelector<HTMLElement>('[data-clubs-kaartvak]');
+    const kaartEl = wortel.querySelector<HTMLElement>('[data-clubs-kaart]');
+    if (vak && kaartEl) {
+      vak.hidden = false;
+      new IntersectionObserver(
+        async (e, waarnemer) => {
+          if (!e.some((x) => x.isIntersecting)) return;
+          waarnemer.disconnect();
+          const { maakKaart } = await import('../scripts/clubs-kaart');
+          kaart = maakKaart(kaartEl, JSON.parse(kaartEl.dataset.clubsData!));
+          toon();
+        },
+        { rootMargin: '300px' },
+      ).observe(vak);
+    }
+  }
+</script>
