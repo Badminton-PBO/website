@@ -26,6 +26,9 @@ pnpm-debug.log*
 .DS_Store
 Thumbs.db
 
+# persoonlijke voorkeuren voor Claude (CLAUDE.md is gedeeld)
+CLAUDE.local.md
+
 # local-only Impeccable settings
 .impeccable/config.local.json
 .impeccable/live/

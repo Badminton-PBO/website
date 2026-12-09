@@ -35,8 +35,9 @@ src/content/
                             adres?, organisatie?, toernooilink?, inschrijvenTot?, affiche? + tekst (reeksen, uurschema)
   instellingen/site.yaml    mailadressen, sociale media, sponsors en partners (lijsten met logo), competitielinks
                             (gelezen via src/data/site.ts; menu en Google-agenda blijven in de code)
-                            mail: lijst { naam, adres, rol?, home? }; footer en home tonen die met home, pagina's kiezen op rol
-                            (secretariaat verplicht en terugval, elke rol hoogstens één keer: src/lib/mail.ts)
+                            mail: lijst { naam, adres, rol?, contact? }; de footer toont die met contact (met hun naam),
+                            pagina's kiezen op rol (secretariaat verplicht en terugval, elke rol hoogstens één keer:
+                            src/lib/mail.ts). Een rol bestaat enkel als een pagina ernaar verwijst.
 ```
 
 - Decap haalt elk bericht in `nieuws/` apart op bij GitHub en slaat submappen over; met alle 809 berichten duurde de lijst minuten. `scripts/archiveer-nieuws.mjs` verplaatst daarom oude berichten naar `nieuws/archief/`. Het id van een bericht is de bestandsnaam, in beide mappen (`nieuwsId` in `src/content.config.ts`), dus het adres `/nieuws/<slug>` verandert niet. Scripts die nieuws lezen, lezen beide mappen (`legacyUrls()`).
@@ -72,7 +73,8 @@ src/content/
 /                                   home
 /nieuws, /nieuws/[slug], /nieuws/archief/[jaar]
 /jeugd, /jeugd/jeugdcuptour, /jeugd/jeugdcuptour/kalender, /jeugd/jeugdcuptour/ranking
-/bestuur, /competitie, /pk, /recreanten, /vacatures
+/bestuur, /competitie, /pk, /recreanten, /vacatures, /visie
+/privacy, /cookies                  privacy- en cookiebeleid (link in de footer)
 /admin, /admin/jeugdcup             Decap CMS (beheerders, gewone users)
 /admin/jeugdcup/punten              punten van een halte uit het TP-bestand (geen Decap, geen login)
 ```
@@ -92,6 +94,7 @@ src/content/
 
 - Competitieagenda: `https://competitie.badminton-pbo.be/agenda/`. De rest van de PBO-competitie-app (o.a. `/opstelling`) is buiten gebruik: niet meer linken. Uitslagen en standen staan bij Badminton Vlaanderen.
 - Google Calendar-embed van `secretariaat@badminton-pbo.be` (zelfde agenda's als nu)
+- Badman App: `https://badman.app/` (ploegopstelling, wedstrijden, ranking), op de home in de kaart "Competitie". De link staat in `src/pages/index.astro`, niet in de site-instellingen.
 - Mail: `secretariaat@badminton-pbo.be`, `jeugdcup@badminton-pbo.be`
 - Facebook `PBO.Badminton`, Instagram `pbobadminton`, X `pbo_badm`
 - Sponsor: Mobi-sports (logo in huidige header)
@@ -117,7 +120,9 @@ De ontwerpen gebruiken nog voorlopige kleuren (donkerblauw). De site gebruikt de
 
 - Logo: `src/assets/logo/pbo-mark.png` (kleur, transparant) en `pbo-mark-light.png` (wit en limoen, voor diepgroen). Gemaakt uit `wp-content/uploads/2011/05/LOGOKLEU.jpg`.
 - Sponsors staan in de header van elke pagina (`src/components/Sponsors.astro`), zoals op de oude site: vanaf tablet rechts naast het PBO-logo, op de telefoon als strook onder het menu. Het hoofdmenu staat op desktop op een eigen rij eronder. Niet meer in de footer.
-- Partners (Badminton Vlaanderen, Sport Vlaanderen: federatie en overheid, geen sponsors) staan enkel op de home, als witte strook boven Nieuws (`src/components/Partners.astro`; onderaan vond de klant te laag, een zijbalk komt er niet), in hun eigen kleuren. De breedte van elk logo volgt uit zijn verhouding, zodat een vierkant en een breed logo even zwaar wegen.
+- Home, onder de hero: links de rankingkaart (twee derde), rechts een kolom met de kaart "Competitie" (competitieagenda, uitslagen en standen, Badman App) en eronder de kaart "Partners". Op de telefoon staan ze onder elkaar, boven Nieuws.
+- Partners (Badminton Vlaanderen, Sport Vlaanderen: federatie en overheid, geen sponsors) staan enkel op de home, als witte kaart onder "Competitie" (`src/components/Partners.astro`; onderaan de pagina vond de klant te laag): per partner de naam met rechts het logo, in hun eigen kleuren. De breedte van elk logo volgt uit zijn verhouding, zodat een vierkant en een breed logo even zwaar wegen.
+- Footer (`src/components/SiteFooter.astro`): "Contact" (de mailadressen met `contact`, met hun naam), "Juridisch" (`/privacy`, `/cookies`) en "Volg ons" (sociale media, met een icoon voor Facebook, Instagram en X). Bestuur, Vacatures, PBO-kalender en de competitielinks staan er niet meer: Vacatures bereik je via `/bestuur` en `/recreanten`.
 
 - Fonts: Bricolage Grotesque (titels, 700/800), Instrument Sans (tekst, 400–600)
 - Radius: kaarten 24–32px, knoppen en filters volledig rond
@@ -134,6 +139,7 @@ De ontwerpen gebruiken nog voorlopige kleuren (donkerblauw). De site gebruikt de
 ## Werkwijze
 
 - Werk per fase, één commit per fase. Na elke fase moet `npm run build` slagen.
+- `npx astro check` (`@astrojs/check`) controleert de types in `.astro`- en `.ts`-bestanden; de build doet dat niet. Draai het voor je pusht: het moet zonder fouten eindigen.
 - Fasen:
   1. Astro-skelet, layout, navigatie, home en statische pagina's
   2. Content collections + jeugdcuptour (kalender en ranking met filters)
@@ -151,6 +157,6 @@ De ontwerpen gebruiken nog voorlopige kleuren (donkerblauw). De site gebruikt de
 - Alle nieuws 2011–2026 migreren; alle gelinkte uploads (pdf's en afbeeldingen) op hetzelfde pad.
 - Wat er met WordPress gebeurt bij de domeinswitch is nog open (zie `docs/domeinswitch.md`).
 
+## Persoonlijke voorkeuren
 
-## Additional instructions
-Always respond in English, even if these instructions or my messages are in Dutch.
+Dit bestand geldt voor iedereen die aan de repo werkt. Eigen voorkeuren voor Claude (antwoordtaal, stijl) horen in `CLAUDE.local.md` (staat in `.gitignore`) of in `~/.claude/CLAUDE.md`, niet hier.

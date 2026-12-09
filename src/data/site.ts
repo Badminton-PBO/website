@@ -1,7 +1,7 @@
 import { getEntry } from 'astro:content';
 import { mailPerRol } from '../lib/mail';
 
-/** Hoofdmenu. Vacatures staat onder Bestuur en in de footer. */
+/** Hoofdmenu. Vacatures staat onder Bestuur (knop op /bestuur en /recreanten), niet in het menu of de footer. */
 export const nav = [
   { href: '/', label: 'Home' },
   { href: '/nieuws', label: 'Nieuws' },
@@ -29,8 +29,8 @@ export const mailadressen = instellingen.data.mail;
 /** Het adres per rol (`mail.jeugdcup`, ...); een rol zonder adres krijgt dat van het secretariaat. */
 export const mail = mailPerRol(mailadressen);
 
-/** Contactadressen: footer en home ("Contact" in het beheer). */
-export const homeMailadressen = mailadressen.filter((m) => m.home);
+/** Contactadressen: in de footer onder "Contact", met de naam als tekst ("Contact" in het beheer). */
+export const contactMailadressen = mailadressen.filter((m) => m.contact);
 
 /** Cijfers en weetjes over de IPJO, bij Badminton Vlaanderen. */
 export const ipjoLink = 'https://badminton.vlaanderen/ipjo/';

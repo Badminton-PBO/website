@@ -98,6 +98,8 @@ Een gespeelde halte met standen niet verwijderen: dan lukt publiceren niet meer 
 
 **Vaste pagina's** bevat per pagina de titel, de intro, de lopende tekst en de lijsten: bestuursleden met foto, medewerkers, provinciale bijdrage, documenten, trainers, vacatures, reglement en archief van de jeugdcuptour. De opmaak eromheen (kaarten, knoppen, kalender) zit in de code.
 
+**Visie**, **Privacybeleid** en **Cookiebeleid** hebben enkel een titel, een intro en een lopende tekst. Visie staat in het hoofdmenu; het privacy- en cookiebeleid staan onderaan elke pagina, in de footer onder "Juridisch". Verandert er iets aan wat de site bijhoudt of toont (bv. statistieken, een nieuw formulier, een filmpje van YouTube), pas dan ook die twee teksten aan.
+
 Bij **Jeugdcuptour** staat het **archief standen**: de pdf's onder "Eerdere standen" op de rankingpagina. Een eindstand ("Eindstand kalenderjaar 2025") krijgt geen datum en komt bij "Andere jaren". Een tussenstand van voor de standen op de site stonden ("Na BC Temse") krijgt de datum van de halte: de site zet hem dan op datum bij "Eerder in 2026". Standen die je via Jeugdcup-rankings uploadt, komen daar vanzelf bij.
 
 Bij **Jeugdcuptour** staan ook de **geboortejaren per categorie**. Ze komen in de tabel "Categorieën" en bij de filters van de ranking. Vul ze in voor één kalenderjaar, bijvoorbeeld 2026: U13 van 2014 tot en met 2015. Het jaar erna schuift de site ze zelf op (U13 in 2027: 2015 en 2016). Enkel aanpassen als de leeftijdsgrenzen veranderen. Minibad heeft geen "tot en met": leeg betekent "of later". De categorieën zelf (Minibad, U11, ...) zitten in de code, want de standen verwijzen ernaar.
@@ -144,18 +146,20 @@ De knop past zich aan zoals bij de jeugdcupkalender: **Inschrijven tot ...**, da
 **Site-instellingen → Contact, sponsors en links**:
 
 - **Mailadressen**: voeg er een toe met **Mailadres toevoegen**, of verwijder er een. Pagina's die naar één adres verwijzen, kiezen het op **rol**:
-  - **Secretariaat**: home, competitie, PK, bestuur, recreanten, nieuws. Verplicht.
+  - **Secretariaat**: competitie, PK, bestuur, recreanten, nieuws. Verplicht.
   - **Jeugdcup**: ranking, kalender, jeugdcuptour, jeugdnieuws.
   - **Recreanten & G-sport**: nieuws over recreanten.
   - **Voorzitter**: vacatures.
 
-  Elke rol hoort bij hoogstens één adres; een adres zonder rol staat enkel waar **Contact** aangevinkt is. Vink **Contact** aan om een adres in de footer onder "Contact" en op de home onder "Voor clubs en competitie" te tonen, in de volgorde van de lijst. Verwijder je het adres met een rol, dan tonen die pagina's het adres van het secretariaat.
-- **Sociale media** onder "Volg ons" in de footer.
-- **Sponsors** bovenaan elke pagina, naast het PBO-logo (op de telefoon onder het menu): naam, website en logo. Eén sponsor krijgt een groot logo, meerdere staan naast elkaar. Zonder sponsors verdwijnt het blok.
-- **Partners** op de home, boven Nieuws: de federatie en de overheid (Badminton Vlaanderen, Sport Vlaanderen), geen sponsors. Naam, website en logo, in de volgorde van de lijst. Kies een logo op een witte of doorzichtige achtergrond, zonder brede witrand. Zonder partners verdwijnt het blok.
-- **Competitie**: de links naar de competitieagenda en naar uitslagen en standen bij Badminton Vlaanderen.
+  Elke rol hoort bij hoogstens één adres. Verwijder je het adres met een rol, dan tonen die pagina's het adres van het secretariaat.
 
-Links beginnen altijd met `https://`. Het hoofdmenu, de vaste footerlinks (Bestuur, Vacatures, PBO-kalender) en de Google-agenda zitten in de code.
+  Vink **Contact** aan om een adres onderaan elke pagina te tonen, in de footer onder "Contact". Daar staat de **naam** (bv. "Sportcommissie"), niet het adres; wie erop klikt, opent een mail. De volgorde is die van de lijst. Een adres zonder rol staat enkel daar, en zonder vinkje nergens. Een nieuwe rol toevoegen kan niet in het beheer: vraag het aan de webbeheerder.
+- **Sociale media** onder "Volg ons" in de footer. Facebook, Instagram en X krijgen een icoon; de site herkent ze aan de naam.
+- **Sponsors** bovenaan elke pagina, naast het PBO-logo (op de telefoon onder het menu): naam, website en logo. Eén sponsor krijgt een groot logo, meerdere staan naast elkaar. Zonder sponsors verdwijnt het blok.
+- **Partners** op de home, in een kaart onder "Competitie": de federatie en de overheid (Badminton Vlaanderen, Sport Vlaanderen), geen sponsors. Naam, website en logo, in de volgorde van de lijst; de naam staat naast het logo. Kies een logo op een witte of doorzichtige achtergrond, zonder brede witrand. Zonder partners verdwijnt het blok.
+- **Competitie**: de links naar de competitieagenda en naar uitslagen en standen bij Badminton Vlaanderen. Ze staan op de home in de kaart "Competitie" en op de pagina Competitie.
+
+Links beginnen altijd met `https://`. Het hoofdmenu, de footerlinks naar het privacy- en cookiebeleid, de link naar Badman App op de home en de Google-agenda zitten in de code.
 
 ## Eenmalig instellen: login met GitHub
 

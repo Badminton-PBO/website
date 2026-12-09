@@ -1,16 +1,17 @@
 /**
- * Mailadressen uit de site-instellingen: een lijst die beheerders aanvullen en inkorten. Footer en home tonen de
- * contactadressen (`home`).
+ * Mailadressen uit de site-instellingen: een lijst die beheerders aanvullen en inkorten. De footer toont de
+ * contactadressen (`contact`), met hun naam.
  * Pagina's die naar één adres verwijzen (ranking → jeugdcup, vacatures → voorzitter, ...) kiezen het op rol.
  * Elke rol hoort bij hoogstens één adres; secretariaat is verplicht en vangt een ontbrekende rol op.
+ * Een rol bestaat enkel als een pagina ernaar verwijst (`mail.<rol>`): een adres dat alleen in de footer staat
+ * (bv. de sportcommissie) heeft er geen nodig. `waar` staat in het beheer achter de rol: gelijk houden met de pagina's.
  * Gedeeld door het schema (src/content.config.ts) en het beheer (src/scripts/admin-controle.ts).
  */
 export const mailRollen = [
-  { rol: 'secretariaat', label: 'Secretariaat', waar: 'home, competitie, PK, bestuur, recreanten, nieuws' },
+  { rol: 'secretariaat', label: 'Secretariaat', waar: 'competitie, PK, bestuur, recreanten, nieuws' },
   { rol: 'jeugdcup', label: 'Jeugdcup', waar: 'ranking, kalender, jeugdcuptour, jeugdnieuws' },
   { rol: 'recreanten', label: 'Recreanten & G-sport', waar: 'nieuws over recreanten' },
   { rol: 'voorzitter', label: 'Voorzitter', waar: 'vacatures' },
-  { rol: 'sportcommissie', label: 'Sport Commissie', waar: 'home, competitie' },
 ] as const;
 
 export type MailRol = (typeof mailRollen)[number]['rol'];
@@ -19,8 +20,8 @@ export interface Mailadres {
   naam: string;
   adres: string;
   rol?: MailRol;
-  /** Contactadres: in de footer en op de home, onder "Voor clubs en competitie". */
-  home?: boolean;
+  /** Contactadres: in de footer onder "Contact". */
+  contact?: boolean;
 }
 
 /** Wat de site niet kan bouwen: een rol bij twee adressen, of geen adres voor het secretariaat. */

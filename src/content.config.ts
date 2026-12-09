@@ -170,7 +170,7 @@ const instellingen = defineCollection({
             naam: z.string(),
             adres: z.email(),
             rol: z.preprocess(leeg, z.enum(mailRollen.map((r) => r.rol)).optional()),
-            home: z.boolean().default(false),
+            contact: z.boolean().default(false),
           }),
         )
         .superRefine((lijst, ctx) => {
