@@ -159,7 +159,8 @@ const pill =
   const niets = document.querySelector<HTMLElement>('[data-resultaten-niets]');
 
   const pad = u('/pagefind/pagefind.js');
-  const laad = import(/* @vite-ignore */ pad).catch(() => null) as Promise<Pagefind | null>;
+  // In dev bestaat de index niet (ze komt na de build): niet proberen te laden, dat geeft enkel 404's in het log.
+  const laad = (import.meta.env.DEV ? Promise.resolve(null) : import(/* @vite-ignore */ pad).catch(() => null)) as Promise<Pagefind | null>;
 
   const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
 

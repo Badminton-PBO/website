@@ -2,10 +2,12 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PageIntro from '../components/PageIntro.astro';
 import LinkCard from '../components/LinkCard.astro';
-import { competitie, mail } from '../data/site';
+import { competitie, mail, mailadressen } from '../data/site';
 import { pagina } from '../lib/paginas';
 
 const { title, lead, description, Content } = await pagina('competitie');
+// De sportcommissie heeft geen rol (enkel een adres voor de footer): zoek op naam, met het secretariaat als terugval.
+const sportcommissie = mailadressen.find((m) => m.naam.toLowerCase() === 'sportcommissie')?.adres ?? mail.secretariaat;
 ---
 
 <BaseLayout title={title} description={description}>
@@ -38,7 +40,7 @@ const { title, lead, description, Content } = await pagina('competitie');
       <p class="mt-2 leading-normal">
         In het bestuur is Toon Bouchier verantwoordelijk voor de competitie. Stuur je vraag naar de sportcommissie
       </p>
-      <a href={`mailto:${mail.sportcommissie}`} class="btn mt-5 w-full bg-ink px-5 text-white">Sportcommissie</a>
+      <a href={`mailto:${sportcommissie}`} class="btn mt-5 w-full bg-ink px-5 text-white">Sportcommissie</a>
     </aside>
   </section>
 </BaseLayout>
