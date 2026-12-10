@@ -32,6 +32,9 @@ haltes:
   - datum: 2027-01-23
     club: BC Denderleeuw
     sporthal: Sporthal Ottoy
+    toernooilink: https://badvla.tournamentsoftware.com/tournament/FEB60401-B6FF-4120-840F-5F8BA456F9B4
+    inschrijvenTot: 2027-01-16
+    adres: Walleken 12 9470 Denderleeuw Oost - Vlaanderen
   - datum: 2027-02-13
     club: PK Jeugd
   - datum: 2027-02-27
@@ -43,6 +46,9 @@ haltes:
   - datum: 2027-03-21
     club: BC Latem-De Pinte
     sporthal: Sporthal Sint-Martens-Latem
+    toernooilink: https://badvla.tournamentsoftware.com/tournament/E847B272-ABB4-4713-B4F2-F6FEE3FE9953
+    inschrijvenTot: 2027-03-15
+    adres: Hoge Heirweg 64 9830 Sint-Martens-Latem Oost-Vlaanderen
   - datum: 2027-04-25
     club: BC Temse
     sporthal: Sporthal Temsica
