@@ -3,7 +3,7 @@ title: Victor Jeugdcuptour by PBO – Ranking na Flee shuttle.
 date: 2026-12-10
 category: jeugd
 excerpt: Ranking na Flee shuttle
-uitgelicht: false
+uitgelicht: true
 ---
 🏆 **Speel. Beleef. Groei. Schrijf je in voor de Jeugdcup en maak van elke wedstrijd een avontuur!** 🏆
 
