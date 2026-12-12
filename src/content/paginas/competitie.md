@@ -13,7 +13,7 @@ Uitslagen en standen van alle reeksen staan op [badmintonvlaanderen.be](https://
 
 
 
-## Uitslagen, opmerkingen en controle van competitiewedstrijden
+## Uitslagen en controle van competitiewedstrijden
 
 Na elke competitiewedstrijd gelden volgende afspraken voor het ingeven en controleren van de uitslagen:
 
