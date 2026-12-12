@@ -7,7 +7,9 @@ description: "De provinciale badmintoncompetitie van Oost-Vlaanderen: agenda,
 ---
 Opstelling en verplaatsingen
 
-Een ontmoeting verplaatsen of je ploegopstelling maken doe je in de [Badman-app](https://badman.app/nl/) van Badminton Vlaanderen. Uitslagen en standen van alle reeksen staan op [badmintonvlaanderen.be](https://www.badmintonvlaanderen.be/).
+Een ontmoeting verplaatsen of je ploegopstelling maken doe je in de [Badman-app](https://badman.app/nl/) van Badminton Vlaanderen. 
+
+Uitslagen en standen van alle reeksen staan op [badmintonvlaanderen.be](https://www.badmintonvlaanderen.be/).
 
 
 
