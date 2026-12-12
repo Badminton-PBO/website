@@ -7,11 +7,13 @@ description: "De provinciale badmintoncompetitie van Oost-Vlaanderen: agenda,
 ---
 ## Opstelling en verplaatsingen
 
-Een ontmoeting verplaatsen of je ploegopstelling maken doe je in de [Badman-app](https://badman.app/nl/) van Badminton Vlaanderen.
+Een ontmoeting verplaatsen of je ploegopstelling maken doe je in de [Badman-app](https://badman.app/nl/) van Badminton Vlaanderen. Uitslagen en standen van alle reeksen staan op [badmintonvlaanderen.be](https://www.badmintonvlaanderen.be/).
 
- Uitslagen en standen van alle reeksen staan op [badmintonvlaanderen.be](https://www.badmintonvlaanderen.be/).
 
-### Artikel 62. Publicatie van de uitslagen
+
+Meer informatie over het tijdig indienen en bevestigen van uitslagen vind je in de C320:
+
+**Artikel 62. Publicatie van de uitslagen**
 
 * De thuisploeg moet ten laatste 36 uur na het voorziene startuur van de ontmoeting de uitslagen en eventuele opmerkingen online ingeven in het online platform op de website van Badminton Vlaanderen. De bezoekende ploeg kan opmerkingen ingeven ten laatste 72 uur na het voorziene startuur van de ontmoeting. Indien de thuisploeg laattijdig de uitslagen online ingeeft, krijgt de bezoekende ploeg 36uur om opmerkingen toe te voegen na het invullen van de uitslagen.
 * Indien er een geschil ontstaat over de gepubliceerde uitslag, moet de verantwoordelijke sportcommissie ten laatste 72 uur na het voorziene startuur van de ontmoeting per e-mail op de hoogte gesteld worden. De verantwoordelijke sportcommissie contacteert de betrokken ploegen en zal naafhandeling de uitslag definitief bevestigen.
