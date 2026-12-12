@@ -41,9 +41,6 @@ documenten:
   - titel: Organigram
     tekst: Structuur van het bestuur, 2017 (pdf)
     bestand: /wp-content/uploads/2017/07/Organogram-bestuur-2017.pdf
-  - titel: Taakomschrijving bestuur
-    tekst: Wie doet wat binnen PBO (pdf)
-    bestand: /wp-content/uploads/2017/07/Taakomschrijving-PBO-bestuur.pdf
 ---
 ## Werking en lidmaatschap
 
