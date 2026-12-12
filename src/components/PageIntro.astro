@@ -17,13 +17,15 @@ interface Props {
   title: string;
   lead?: string | Lead[];
   crumbs?: Crumb[];
+  /** Zonder eigen sectie (breedte en bovenmarge): voor een intro binnen een kolom van de pagina. */
+  inline?: boolean;
 }
 
-const { title, lead, crumbs } = Astro.props;
+const { title, lead, crumbs, inline = false } = Astro.props;
 const leads = typeof lead === 'string' ? [{ tekst: lead }] : (lead ?? []);
 ---
 
-<section class="wrap pt-4 md:pt-6">
+<section class:list={[!inline && 'wrap pt-4 md:pt-6']}>
   <div class="px-2 md:px-0">
     {
       crumbs && (
