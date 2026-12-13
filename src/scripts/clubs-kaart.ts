@@ -37,16 +37,14 @@ export function maakKaart(el: HTMLElement, clubs: KaartClub[]) {
     const { lat, lng } = groep[0];
     const heeftCompetitie = groep.some((c) => c.type === 'competitie');
     const heeftRecreanten = groep.some((c) => c.type === 'recreanten');
-    // Competitie: donkergroene bol. Recreanten: limoenen ruit. Beide 16px en licht doorzichtig, zodat de kaart erdoor blijft zichtbaar.
-    const vorm = heeftCompetitie
-      ? 'border-radius:9999px;background:#005E44;border:2px solid #fff'
-      : 'border-radius:3px;transform:rotate(45deg) scale(.85);background:#A1F16B;border:2px solid #005E44';
+    // Competitie: donkergroene bol. Recreanten: grijze bol. Beide 16px en licht doorzichtig, zodat de kaart erdoor blijft zichtbaar.
+    const vorm = `border-radius:9999px;background:${heeftCompetitie ? '#005E44' : '#6B7570'};border:2px solid #fff`;
     const maat = groep.length > 1 ? 22 : 16;
     const icoon = L.divIcon({
       className: '',
       iconSize: [maat, maat],
       iconAnchor: [maat / 2, maat / 2],
-      html: `<span style="display:grid;place-items:center;width:${maat}px;height:${maat}px;box-sizing:border-box;opacity:.8;${vorm};color:${heeftCompetitie ? '#fff' : '#0C2A20'};font:700 11px/1 sans-serif;box-shadow:0 1px 3px rgba(0,0,0,.35)"><span style="${vorm.includes('rotate') ? 'transform:rotate(-45deg)' : ''}">${groep.length > 1 ? groep.length : ''}</span></span>`,
+      html: `<span style="display:grid;place-items:center;width:${maat}px;height:${maat}px;box-sizing:border-box;opacity:.8;${vorm};color:#fff;font:700 11px/1 sans-serif;box-shadow:0 1px 3px rgba(0,0,0,.35)">${groep.length > 1 ? groep.length : ''}</span>`,
     });
     const marker = L.marker([lat, lng], { icon: icoon, title: groep.map((c) => c.naam).join(', '), keyboard: true });
 
