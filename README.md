@@ -73,7 +73,7 @@ De velden van elk type inhoud staan in `src/content.config.ts`. Het contentmodel
 Drie workflows in `.github/workflows/`:
 
 - **Deploy naar GitHub Pages** bouwt bij elke push naar `main` een testversie op https://badminton-pbo.github.io/website/. Die krijgt `noindex`, zodat Google ze niet opneemt.
-- **Deploy naar de hosting** zet de site via FTP op de hosting van badminton-pbo.be. Ze staat uit tot de variabele `FTP_SERVER` is ingevuld.
+- **Deploy naar de hosting** zet de site via SFTP op de hosting van badminton-pbo.be. Ze staat uit tot de variabele `FTP_SERVER` is ingevuld.
 - **Nieuws migreren uit WordPress** start je met de hand. Ze haalt alle berichten en gelinkte uploads op en commit ze.
 
 Oude adressen blijven werken: `/2019/03/12/een-bericht/` verwijst door naar `/nieuws/een-bericht`. Na een deploy kijk je dat na met:

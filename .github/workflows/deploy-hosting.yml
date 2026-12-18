@@ -1,6 +1,6 @@
 name: Deploy naar de hosting
 
-# Bouwt de site en zet ze via FTP(S) op de shared hosting van badminton-pbo.be.
+# Bouwt de site en zet ze via SFTP op de shared hosting van badminton-pbo.be.
 # Staat uit tot de repo-variabele FTP_SERVER ingevuld is (Settings → Secrets and variables → Actions).
 # Zie docs/domeinswitch.md voor de volgorde: eerst een submap of subdomein, pas daarna de root.
 
@@ -58,14 +58,32 @@ jobs:
             file_put_contents("dist/admin/auth/config.php", "<?php\nreturn " . var_export($c, true) . ";\n");
           '
 
-      - uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+      # SFTP: bestaande bestanden worden overschreven, niets wordt verwijderd
+      # (WordPress-bestanden en wp-content/uploads op de server blijven staan).
+      # De map in remote_path moet al bestaan (sftp_only: geen mkdir via ssh).
+      - name: Site uploaden (SFTP)
+        uses: wlixcc/SFTP-Deploy-Action@v1.2.6
         with:
           server: ${{ vars.FTP_SERVER }}
+          port: ${{ vars.FTP_PORT || '22' }}
           username: ${{ secrets.FTP_USERNAME }}
           password: ${{ secrets.FTP_PASSWORD }}
-          protocol: ${{ vars.FTP_PROTOCOL || 'ftps' }}
-          local-dir: dist/
-          # Map op de server, met / op het einde. Bv. nieuw.badminton-pbo.be/ of public_html/
-          server-dir: ${{ vars.FTP_SERVER_DIR }}
-          # Enkel bestanden die deze workflow zelf eerder uploadde worden overschreven of verwijderd.
-          # WordPress-bestanden en wp-content/uploads op de server blijven staan.
+          # Leeg: met een wachtwoord negeert de action de sleutel. De IDE-controle eist het veld toch.
+          ssh_private_key: ''
+          sftp_only: true
+          # `dist/*` slaat bestanden met een punt vooraan over: .htaccess volgt in de volgende stap.
+          local_path: ./dist/*
+          # Map op de server, met / op het einde. Bv. webroots/by-route/astro.badminton-pbo.be_/
+          remote_path: ${{ vars.FTP_SERVER_DIR }}
+
+      - name: .htaccess uploaden (SFTP)
+        uses: wlixcc/SFTP-Deploy-Action@v1.2.6
+        with:
+          server: ${{ vars.FTP_SERVER }}
+          port: ${{ vars.FTP_PORT || '22' }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          sftp_only: true
+          local_path: ./dist/.htaccess
+          remote_path: ${{ vars.FTP_SERVER_DIR }}
+          ssh_private_key: ''
