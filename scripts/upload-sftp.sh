@@ -6,7 +6,7 @@
 # als laatste, dus na een afgebroken upload probeert de volgende deploy dezelfde bestanden opnieuw.
 # Niets wordt verwijderd (WordPress-bestanden en oude uploads op de server blijven staan).
 #
-# Omgeving: FTP_SERVER, FTP_PORT (22), FTP_USERNAME, LFTP_PASSWORD, FTP_SERVER_DIR (met / op het einde),
+# Omgeving: FTP_SERVER, FTP_PORT (22), FTP_USERNAME, LFTP_PASSWORD, FTP_SERVER_DIR (map op de server),
 # ALLES=true om alles opnieuw te uploaden (bv. als iemand op de server bestanden aanpaste).
 set -euo pipefail
 
@@ -22,8 +22,12 @@ verbind() {
 
 (cd dist && find . -type f ! -name "$MANIFEST" -print0 | sort -z | xargs -0 sha1sum) > "$werk/nieuw"
 
-if [ "${ALLES:-false}" = true ] || ! verbind "get \"$FTP_SERVER_DIR$MANIFEST\" -o \"$werk/vorig\"; bye" 2>/dev/null; then
-  echo "Geen vorig manifest (of ALLES=true): alles wordt geüpload."
+# Met cd, net als bij het uploaden: FTP_SERVER_DIR mag dan ook zonder / op het einde.
+if [ "${ALLES:-false}" = true ]; then
+  echo "ALLES=true: alles wordt geüpload."
+  : > "$werk/vorig"
+elif ! verbind "cd \"$FTP_SERVER_DIR\"; get \"$MANIFEST\" -o \"$werk/vorig\"; bye"; then
+  echo "Geen vorig manifest op de server: alles wordt geüpload."
   : > "$werk/vorig"
 fi
 
