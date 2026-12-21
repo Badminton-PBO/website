@@ -41,7 +41,10 @@ cp "$werk/nieuw" "dist/$MANIFEST"
 } > "$werk/mappen"
 {
   echo "cd \"$FTP_SERVER_DIR\""
-  sed 's|.*|put "dist/&" -o "&"|' "$werk/teUploaden"
+  # Elke 100 bestanden een regel in de log, anders blijft die minutenlang stil.
+  awk -v n="$(wc -l < "$werk/teUploaden")" \
+    '{ print "put \"dist/" $0 "\" -o \"" $0 "\"" } NR % 100 == 0 || NR == n { print "echo \"" NR "/" n " geüpload\"" }' \
+    "$werk/teUploaden"
   echo "put \"dist/$MANIFEST\" -o \"$MANIFEST\""
   echo bye
 } > "$werk/opdrachten"
