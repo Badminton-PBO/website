@@ -1,0 +1,51 @@
+#!/usr/bin/env bash
+# Zet dist/ via SFTP op de hosting, maar enkel de bestanden die veranderd zijn.
+#
+# Op de server staat .deploy-manifest: per bestand een sha1 van de vorige upload. Wat lokaal een andere
+# (of geen) hash heeft, gaat online; de rest (o.a. wp-content, 76 MB) blijft staan. Het manifest gaat
+# als laatste, dus na een afgebroken upload probeert de volgende deploy dezelfde bestanden opnieuw.
+# Niets wordt verwijderd (WordPress-bestanden en oude uploads op de server blijven staan).
+#
+# Omgeving: FTP_SERVER, FTP_PORT (22), FTP_USERNAME, LFTP_PASSWORD, FTP_SERVER_DIR (met / op het einde),
+# ALLES=true om alles opnieuw te uploaden (bv. als iemand op de server bestanden aanpaste).
+set -euo pipefail
+
+: "${FTP_SERVER:?}" "${FTP_USERNAME:?}" "${LFTP_PASSWORD:?}" "${FTP_SERVER_DIR:?}"
+MANIFEST=.deploy-manifest
+werk=$(mktemp -d)
+
+# $2 = no: een mislukte opdracht stopt de sessie niet.
+verbind() {
+  lftp --env-password -u "$FTP_USERNAME" -p "${FTP_PORT:-22}" "sftp://$FTP_SERVER" \
+    -e "set sftp:auto-confirm yes; set net:max-retries 3; set net:timeout 30; set cmd:fail-exit ${2:-yes}; $1"
+}
+
+(cd dist && find . -type f ! -name "$MANIFEST" -print0 | sort -z | xargs -0 sha1sum) > "$werk/nieuw"
+
+if [ "${ALLES:-false}" = true ] || ! verbind "get \"$FTP_SERVER_DIR$MANIFEST\" -o \"$werk/vorig\"; bye" 2>/dev/null; then
+  echo "Geen vorig manifest (of ALLES=true): alles wordt geüpload."
+  : > "$werk/vorig"
+fi
+
+# Regels die enkel in het nieuwe manifest staan: nieuwe of gewijzigde bestanden. sha1sum: "<hash>  ./pad".
+comm -13 <(sort "$werk/vorig") <(sort "$werk/nieuw") | cut -c45- > "$werk/teUploaden"
+echo "$(wc -l < "$werk/teUploaden") van $(wc -l < "$werk/nieuw") bestanden veranderd."
+cp "$werk/nieuw" "dist/$MANIFEST"
+
+# Eerst de mappen, in een sessie waarin een fout niet stopt (een map die al bestaat). Lukt een map
+# echt niet, dan faalt de put erna wel. Dan de bestanden, het manifest als laatste.
+{
+  echo "cd \"$FTP_SERVER_DIR\""
+  xargs -r -n1 dirname < "$werk/teUploaden" | sort -u | grep -vx . | sed 's|.*|mkdir -p -f "&"|' || true
+  echo bye
+} > "$werk/mappen"
+{
+  echo "cd \"$FTP_SERVER_DIR\""
+  sed 's|.*|put "dist/&" -o "&"|' "$werk/teUploaden"
+  echo "put \"dist/$MANIFEST\" -o \"$MANIFEST\""
+  echo bye
+} > "$werk/opdrachten"
+
+if [ "$(wc -l < "$werk/mappen")" -gt 2 ]; then verbind "source \"$werk/mappen\"" no || true; fi
+verbind "source \"$werk/opdrachten\""
+echo "Klaar."

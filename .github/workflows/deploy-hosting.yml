@@ -8,6 +8,11 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      alles:
+        description: Alles opnieuw uploaden, niet enkel wat veranderd is (bv. na een wijziging rechtstreeks op de server)
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -58,32 +63,18 @@ jobs:
             file_put_contents("dist/admin/auth/config.php", "<?php\nreturn " . var_export($c, true) . ";\n");
           '
 
-      # SFTP: bestaande bestanden worden overschreven, niets wordt verwijderd
+      # SFTP, enkel wat veranderd is (scripts/upload-sftp.sh): niets wordt verwijderd
       # (WordPress-bestanden en wp-content/uploads op de server blijven staan).
-      # De map in remote_path moet al bestaan (sftp_only: geen mkdir via ssh).
-      - name: Site uploaden (SFTP)
-        uses: wlixcc/SFTP-Deploy-Action@v1.2.6
-        with:
-          server: ${{ vars.FTP_SERVER }}
-          port: ${{ vars.FTP_PORT || '22' }}
-          username: ${{ secrets.FTP_USERNAME }}
-          password: ${{ secrets.FTP_PASSWORD }}
-          # Leeg: met een wachtwoord negeert de action de sleutel. De IDE-controle eist het veld toch.
-          ssh_private_key: ''
-          sftp_only: true
-          # `dist/*` slaat bestanden met een punt vooraan over: .htaccess volgt in de volgende stap.
-          local_path: ./dist/*
-          # Map op de server, met / op het einde. Bv. webroots/by-route/astro.badminton-pbo.be_/
-          remote_path: ${{ vars.FTP_SERVER_DIR }}
+      # De map in FTP_SERVER_DIR moet al bestaan.
+      - run: sudo apt-get install -y -qq lftp
 
-      - name: .htaccess uploaden (SFTP)
-        uses: wlixcc/SFTP-Deploy-Action@v1.2.6
-        with:
-          server: ${{ vars.FTP_SERVER }}
-          port: ${{ vars.FTP_PORT || '22' }}
-          username: ${{ secrets.FTP_USERNAME }}
-          password: ${{ secrets.FTP_PASSWORD }}
-          sftp_only: true
-          local_path: ./dist/.htaccess
-          remote_path: ${{ vars.FTP_SERVER_DIR }}
-          ssh_private_key: ''
+      - name: Site uploaden (SFTP)
+        run: bash scripts/upload-sftp.sh
+        env:
+          FTP_SERVER: ${{ vars.FTP_SERVER }}
+          FTP_PORT: ${{ vars.FTP_PORT || '22' }}
+          FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
+          LFTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+          # Map op de server, met / op het einde. Bv. webroots/by-route/astro.badminton-pbo.be_/
+          FTP_SERVER_DIR: ${{ vars.FTP_SERVER_DIR }}
+          ALLES: ${{ inputs.alles || false }}
