@@ -1,39 +1,58 @@
 ---
 import Icon from './Icon.astro';
-import { clubTypes, type Club } from '../lib/clubs';
+import { clubTypes, gemeenten, routeLink, type Club } from '../lib/clubs';
 
 interface Props {
   club: Club;
 }
 
-// De sporthallen (club.zalen) staan wel in de data, maar nog niet op de site.
+/**
+ * Eén club in de lijst op de home: naam (link naar de website), soort en gemeente van de zalen, en rechts een routeknop.
+ * Het teken voor de soort is hetzelfde als op de kaart: volle bol voor competitie, ring voor recreanten.
+ */
 const { club } = Astro.props;
 const type = clubTypes.find((t) => t.id === club.type)!;
+const plaats = gemeenten(club).join(', ');
+const route = routeLink(club);
+const inhoudKlasse = 'flex min-w-0 flex-1 flex-col justify-center py-2';
 ---
 
-<div class="flex min-h-11 min-w-0 items-center justify-between gap-3 rounded-full border border-wash bg-ground/60 py-1 pr-2.5 pl-4">
+<div class="flex min-h-15 min-w-0 items-center gap-1 rounded-2xl border border-wash bg-ground/60 pr-1 pl-4">
   {
     club.website ? (
-      <a
-        href={club.website}
-        target="_blank"
-        rel="noopener"
-        class="group flex min-w-0 items-center gap-1.5 font-semibold text-brand hover:underline"
-      >
-        <span class="truncate">{club.naam}</span>
-        <Icon name="extern" size={14} stroke={2} class="shrink-0" />
+      <a href={club.website} target="_blank" rel="noopener" class:list={[inhoudKlasse, 'group']} title={club.naam}>
+        <span class="flex min-w-0 items-center gap-1.5 font-semibold text-brand group-hover:underline">
+          <span class="truncate">{club.naam}</span>
+          <Icon name="extern" size={14} stroke={2} class="shrink-0" />
+        </span>
         <span class="sr-only">(website, nieuw venster)</span>
+        <span class="mt-0.5 flex min-w-0 items-center gap-1.5 text-sm text-muted">
+          <span class:list={['teken shrink-0', club.type]} aria-hidden="true" />
+          <span class="truncate">{[type.label, plaats].filter(Boolean).join(' · ')}</span>
+        </span>
       </a>
     ) : (
-      <span class="truncate font-semibold">{club.naam}</span>
+      <div class={inhoudKlasse} title={club.naam}>
+        <span class="truncate font-semibold">{club.naam}</span>
+        <span class="mt-0.5 flex min-w-0 items-center gap-1.5 text-sm text-muted">
+          <span class:list={['teken shrink-0', club.type]} aria-hidden="true" />
+          <span class="truncate">{[type.label, plaats].filter(Boolean).join(' · ')}</span>
+        </span>
+      </div>
     )
   }
-  <span
-    class:list={[
-      'shrink-0 rounded-full px-2 py-0.5 text-[11px] font-bold tracking-[0.04em] uppercase',
-      club.type === 'competitie' ? 'bg-accent-soft text-ink' : 'bg-wash text-muted',
-    ]}
-  >
-    {type.label}
-  </span>
+  {
+    route && (
+      <a
+        href={route}
+        target="_blank"
+        rel="noopener"
+        class="grid size-11 shrink-0 place-items-center rounded-full text-muted transition-colors hover:bg-paper hover:text-brand"
+        title="Route"
+      >
+        <Icon name="route" size={20} stroke={2} />
+        <span class="sr-only">Route naar {club.naam} (Google Maps, nieuw venster)</span>
+      </a>
+    )
+  }
 </div>

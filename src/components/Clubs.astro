@@ -1,26 +1,44 @@
 ---
 import ClubKaart from './ClubKaart.astro';
 import Icon from './Icon.astro';
-import { alleClubs, clubTypes } from '../lib/clubs';
+import { alleClubs, clubTypes, gemeenten, routeLink, zoekTekst } from '../lib/clubs';
 
 /**
  * "Clubs in Oost-Vlaanderen" op de home (Clubs in het beheer → src/content/clubs/clubs.yaml).
- * Zonder JavaScript staan alle clubs op alfabet. Met JavaScript komen er filters (soort club), een zoekveld en,
- * op de telefoon, een ingeklapte lijst van de eerste acht clubs.
+ * Zonder JavaScript staan alle clubs op alfabet. Met JavaScript komen er filters (soort club), een zoekveld (naam, gemeente,
+ * postcode of sporthal), een kaart en, op de telefoon, een ingeklapte lijst van de eerste acht clubs.
+ * Telefoon en tablet: lijst, dan kaart (wie zoekt, ziet de treffers meteen onder het zoekveld). Desktop: kaart boven, lijst eronder
+ * in twee kolommen (de lijst scrolt).
  */
 const SICHTBAAR = 8;
 
 const clubs = await alleClubs();
 const metLocatie = clubs.filter((c) => c.lat != null && c.lng != null);
-const kaartData = metLocatie.map((c) => ({ naam: c.naam, type: c.type, website: c.website, lat: c.lat, lng: c.lng }));
+const zonderLocatie = clubs.length - metLocatie.length;
+const kaartData = metLocatie.map((c) => ({
+  naam: c.naam,
+  type: c.type,
+  website: c.website,
+  plaats: gemeenten(c).join(', '),
+  route: routeLink(c),
+  lat: c.lat,
+  lng: c.lng,
+}));
 const types = clubTypes.filter((t) => clubs.some((c) => c.type === t.id));
 const pill =
   'inline-flex min-h-11 items-center rounded-full border-[1.5px] border-edge bg-paper px-5 text-[15px] font-semibold transition-colors hover:border-ink aria-pressed:border-ink aria-pressed:bg-ink aria-pressed:text-white';
+const zachteKnop =
+  'inline-flex min-h-11 items-center rounded-full border-[1.5px] border-edge bg-paper px-4 text-[15px] font-semibold transition-colors hover:border-ink';
 ---
 
 {
   clubs.length > 0 && (
-    <section class="min-w-0 rounded-card bg-paper px-6 pt-7 pb-6 lg:absolute lg:inset-0 lg:flex lg:flex-col lg:px-10 lg:pt-9 lg:pb-8" aria-labelledby="clubs-oost-vlaanderen" data-clubs data-zichtbaar={SICHTBAAR}>
+    <section
+      class="min-w-0 rounded-card bg-paper px-6 pt-7 pb-6 lg:px-10 lg:pt-9 lg:pb-8"
+      aria-labelledby="clubs-oost-vlaanderen"
+      data-clubs
+      data-zichtbaar={SICHTBAAR}
+    >
       <h2 id="clubs-oost-vlaanderen" class="text-[28px] leading-[1.1] font-extrabold lg:text-4xl">
         Clubs in Oost-Vlaanderen
       </h2>
@@ -49,58 +67,191 @@ const pill =
             id="zoek-club"
             type="search"
             autocomplete="off"
-            placeholder="Naam van je club"
+            enterkeyhint="search"
+            placeholder="Naam of gemeente"
             class="min-h-12 rounded-full border-[1.5px] border-edge bg-paper px-5 text-base placeholder:text-muted focus:border-ink"
           />
         </div>
       </div>
 
-      {
-        metLocatie.length > 0 && (
-          <div class="mt-6" data-clubs-kaartvak hidden>
-            <div
-              data-clubs-kaart
-              data-clubs-data={JSON.stringify(kaartData)}
-              role="region"
-              aria-label="Kaart van de clubs in Oost-Vlaanderen. Dezelfde clubs staan ook in de lijst eronder."
-              class="relative z-0 h-72 overflow-hidden rounded-2xl border border-wash bg-ground md:h-96"
-            />
-            <p class="mt-2 flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-muted">
-              <span class="inline-flex items-center gap-1.5"><span class="inline-block size-3 rounded-full border-2 border-white bg-brand opacity-80 shadow" aria-hidden="true"></span>Competitie</span>
-              <span class="inline-flex items-center gap-1.5"><span class="inline-block size-3 rounded-full border-2 border-white bg-[#6B7570] opacity-80 shadow" aria-hidden="true"></span>Recreanten</span>
-              Kaart: © OpenStreetMap. {clubs.length - metLocatie.length > 0 && 'Clubs zonder vaste locatie staan enkel in de lijst.'}
-            </p>
+      <div class="mt-6 grid gap-6">
+        <div class="min-w-0">
+          <ul
+            id="clubs-lijst"
+            class="grid grid-cols-1 content-start gap-2 sm:grid-cols-2 md:max-h-[32rem] md:overflow-y-auto md:pr-2 md:[scrollbar-width:thin] lg:max-h-[26rem]"
+            data-clubs-lijst
+            aria-label="Lijst van clubs"
+          >
+            {clubs.map((c) => (
+              <li class="min-w-0" data-naam={c.naam} data-type={c.type} data-zoek={zoekTekst(c)}>
+                <ClubKaart club={c} />
+              </li>
+            ))}
+          </ul>
+
+          <div data-clubs-niets hidden class="rounded-2xl bg-ground p-5 leading-normal">
+            <p data-clubs-niets-tekst>Geen club gevonden.</p>
+            <div class="mt-3 flex flex-wrap gap-2">
+              <button type="button" class={zachteKnop} data-clubs-alle hidden>
+                Zoek in alle clubs
+              </button>
+              <button type="button" class={zachteKnop} data-clubs-wis>
+                Wis de zoekterm
+              </button>
+            </div>
           </div>
-        )
-      }
 
-      {/* Desktop: de sectie is even hoog als de kolom ernaast (Competitie en Partners), de lijst scrolt erin. Tablet: vaste hoogte. */}
-      <ul
-        class="mt-4 grid content-start gap-2 sm:grid-cols-2 md:max-h-[32rem] md:overflow-y-auto md:pr-2 lg:max-h-none lg:min-h-0 lg:flex-1"
-        data-clubs-lijst
-        tabindex="0"
-        aria-label="Lijst van clubs"
-      >
-        {clubs.map((c) => (
-          <li data-naam={c.naam} data-type={c.type}>
-            <ClubKaart club={c} />
-          </li>
-        ))}
-      </ul>
+          <div class="mt-5 flex justify-center md:hidden" data-clubs-meer hidden>
+            <button type="button" class="group btn border-[1.5px] border-line bg-paper text-ink hover:border-ink" aria-expanded="false" aria-controls="clubs-lijst">
+              <span data-clubs-meer-tekst>Toon alle {clubs.length} clubs</span>
+              <Icon name="omlaag" size={18} stroke={2} class="transition-transform group-aria-expanded:rotate-180" />
+            </button>
+          </div>
+        </div>
 
-      <p data-clubs-niets hidden class="mt-6 rounded-2xl bg-ground p-5 leading-normal">
-        Geen club gevonden. Probeer een deel van de naam, bijvoorbeeld "gentse" of "mintons".
-      </p>
-
-      <div class="mt-5 flex justify-center md:hidden" data-clubs-meer hidden>
-        <button type="button" class="btn border-[1.5px] border-line bg-paper text-ink hover:border-ink" aria-expanded="false">
-          <span>Toon alle {clubs.length} clubs</span>
-          <Icon name="pijl" size={18} stroke={2} />
-        </button>
+        {
+          metLocatie.length > 0 && (
+            <div class="min-w-0 lg:order-first" data-clubs-kaartvak hidden>
+              <div
+                data-clubs-kaart
+                data-clubs-data={JSON.stringify(kaartData)}
+                role="region"
+                aria-label="Kaart van de clubs. Dezelfde clubs staan ook in de lijst."
+                class="relative z-0 h-80 overflow-hidden rounded-2xl border border-wash bg-ground md:h-96 lg:h-[28rem]"
+              />
+              <p class="mt-2.5 flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-muted">
+                <span class="inline-flex items-center gap-1.5">
+                  <span class="teken competitie" aria-hidden="true" />
+                  Competitie
+                </span>
+                <span class="inline-flex items-center gap-1.5">
+                  <span class="teken recreanten" aria-hidden="true" />
+                  Recreanten
+                </span>
+                {zonderLocatie > 0 && (
+                  <span>
+                    {zonderLocatie === 1 ? 'Eén club zonder vaste plaats staat' : `${zonderLocatie} clubs zonder vaste plaats staan`} enkel in de
+                    lijst.
+                  </span>
+                )}
+              </p>
+            </div>
+          )
+        }
       </div>
     </section>
   )
 }
+
+<style is:global>
+  /* Soort club: volle bol (competitie) of ring (recreanten), zoals op de kaart. Niet enkel kleur. */
+  .teken {
+    display: inline-block;
+    flex-shrink: 0;
+    width: 0.75rem;
+    height: 0.75rem;
+    border-radius: 9999px;
+  }
+  .teken.competitie {
+    background: var(--color-brand);
+  }
+  .teken.recreanten {
+    background: var(--color-paper);
+    box-shadow: inset 0 0 0 3px var(--color-muted);
+  }
+
+  /* Leaflet in de huisstijl: lettertype, achtergrond, knoppen van 44px, popup met ronde hoeken. */
+  [data-clubs-kaart].leaflet-container {
+    font-family: var(--font-sans);
+    background: var(--color-ground);
+  }
+  [data-clubs-kaart] .clubs-marker {
+    display: grid;
+    place-items: center;
+  }
+  [data-clubs-kaart] .clubs-punt {
+    display: grid;
+    place-items: center;
+    box-sizing: border-box;
+    border-radius: 9999px;
+    font: 700 12px/1 var(--font-sans);
+    box-shadow:
+      0 0 0 1.5px #fff,
+      0 1px 3px rgb(12 42 32 / 0.4);
+    transition: transform 0.15s var(--ease-out-expo);
+  }
+  [data-clubs-kaart] .clubs-marker:hover .clubs-punt {
+    transform: scale(1.15);
+  }
+  [data-clubs-kaart].leaflet-container .leaflet-bar {
+    border: 0;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 1px 4px rgb(12 42 32 / 0.25);
+    transition: opacity 0.15s;
+  }
+  [data-clubs-kaart].popup-open .leaflet-control-zoom {
+    opacity: 0;
+    pointer-events: none;
+  }
+  [data-clubs-kaart].leaflet-container .leaflet-bar a {
+    width: 44px;
+    height: 44px;
+    line-height: 44px;
+    font-size: 22px;
+    color: var(--color-ink);
+  }
+  [data-clubs-kaart].leaflet-container .leaflet-bar a:hover {
+    background: var(--color-ground);
+  }
+  [data-clubs-kaart].leaflet-container .leaflet-bar a.leaflet-disabled {
+    color: var(--color-line);
+    background: var(--color-paper);
+  }
+  [data-clubs-kaart] .leaflet-popup-content-wrapper {
+    border-radius: 16px;
+    box-shadow: 0 6px 20px rgb(12 42 32 / 0.2);
+  }
+  [data-clubs-kaart] .leaflet-popup-content {
+    margin: 12px 40px 6px 16px;
+    font-size: 15px;
+    line-height: 1.4;
+    color: var(--color-ink);
+  }
+  [data-clubs-kaart].leaflet-container a.leaflet-popup-close-button {
+    width: 44px;
+    height: 44px;
+    font: 400 24px/44px var(--font-sans);
+    color: var(--color-muted);
+  }
+  [data-clubs-kaart] .clubs-popup + .clubs-popup {
+    margin-top: 6px;
+    padding-top: 8px;
+    border-top: 1px solid var(--color-wash);
+  }
+  [data-clubs-kaart] .clubs-popup strong {
+    display: block;
+    font-weight: 600;
+  }
+  [data-clubs-kaart] .clubs-popup span {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 14px;
+    color: var(--color-muted);
+  }
+  [data-clubs-kaart] .clubs-popup nav {
+    display: flex;
+    gap: 16px;
+  }
+  [data-clubs-kaart].leaflet-container .clubs-popup a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    font-weight: 600;
+    color: var(--color-brand);
+  }
+</style>
 
 <script>
   const wortel = document.querySelector<HTMLElement>('[data-clubs]');
@@ -110,50 +261,88 @@ const pill =
     const bediening = wortel.querySelector<HTMLElement>('[data-clubs-bediening]')!;
     const status = wortel.querySelector<HTMLElement>('[data-clubs-status]')!;
     const niets = wortel.querySelector<HTMLElement>('[data-clubs-niets]')!;
+    const nietsTekst = niets.querySelector<HTMLElement>('[data-clubs-niets-tekst]')!;
+    const alleKnop = niets.querySelector<HTMLButtonElement>('[data-clubs-alle]')!;
+    const wisKnop = niets.querySelector<HTMLButtonElement>('[data-clubs-wis]')!;
     const meer = wortel.querySelector<HTMLElement>('[data-clubs-meer]')!;
     const meerKnop = meer.querySelector('button')!;
+    const meerTekst = meer.querySelector<HTMLElement>('[data-clubs-meer-tekst]')!;
     const invoer = wortel.querySelector<HTMLInputElement>('#zoek-club')!;
     const filters = bediening.querySelectorAll<HTMLButtonElement>('button[data-type]');
     const telefoon = matchMedia('(max-width: 767px)');
     const kernWeg = (s: string) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ']/g, '');
     const zichtbaar = Number(wortel.dataset.zichtbaar);
+    const zoekIn = new Map(items.map((li) => [li, kernWeg(li.dataset.zoek ?? li.dataset.naam!)]));
 
     let kaart: { toon: (namen: Set<string>) => void } | undefined;
     let type = '';
     let zoek = '';
     let open = false;
 
+    // "competitieclubs", "1 recreantenclub", "clubs"
+    const clubs = (n: number, t = type) => `${t}club${n === 1 ? '' : 's'}`;
+
+    // Enkel een tabstop als de lijst echt scrolt (tablet en desktop), anders is het een lege stop.
+    const scrolbaar = () => {
+      if (lijst.scrollHeight > lijst.clientHeight + 1) lijst.tabIndex = 0;
+      else lijst.removeAttribute('tabindex');
+    };
+
     function toon() {
-      const treffers = items.filter((li) => (!type || li.dataset.type === type) && kernWeg(li.dataset.naam!).includes(zoek));
+      const vanType = items.filter((li) => !type || li.dataset.type === type);
+      const treffers = vanType.filter((li) => zoekIn.get(li)!.includes(zoek));
       // Ingeklapt enkel op de telefoon, zonder filter of zoekterm: wie zoekt, wil alles zien.
-      const inklapbaar = telefoon.matches && !type && !zoek && !open && treffers.length > zichtbaar;
-      const getoond = new Set(inklapbaar ? treffers.slice(0, zichtbaar) : treffers);
+      const inklapbaar = telefoon.matches && !type && !zoek && treffers.length > zichtbaar;
+      const getoond = new Set(inklapbaar && !open ? treffers.slice(0, zichtbaar) : treffers);
       items.forEach((li) => (li.hidden = !getoond.has(li)));
+      lijst.hidden = treffers.length === 0;
       niets.hidden = treffers.length > 0;
-      meer.hidden = !(telefoon.matches && !type && !zoek && !open && treffers.length > zichtbaar);
+      meer.hidden = !inklapbaar;
+      meerKnop.setAttribute('aria-expanded', String(open));
+      meerTekst.textContent = open ? 'Toon minder' : `Toon alle ${items.length} clubs`;
       kaart?.toon(new Set(treffers.map((li) => li.dataset.naam!)));
-      status.textContent = treffers.length === items.length ? `${items.length} clubs` : `${treffers.length} van ${items.length} clubs`;
+
+      if (zoek) status.textContent = `${treffers.length} van ${vanType.length} ${clubs(vanType.length)}`;
+      else status.textContent = `${treffers.length} ${clubs(treffers.length)}`;
+
+      if (!treffers.length) {
+        const term = `"${invoer.value.trim()}"`;
+        nietsTekst.textContent = type
+          ? `Geen ${clubs(1)} gevonden met ${term}.`
+          : `Geen club gevonden met ${term}. Zoek op een deel van de naam of op de gemeente, bijvoorbeeld "gentse" of "lokeren".`;
+        alleKnop.hidden = !type || !items.some((li) => zoekIn.get(li)!.includes(zoek));
+      }
+      scrolbaar();
+    }
+
+    function kiesType(nieuw: string) {
+      type = nieuw;
+      filters.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.type === type)));
+      toon();
     }
 
     bediening.hidden = false;
-    filters.forEach((knop) =>
-      knop.addEventListener('click', () => {
-        type = knop.dataset.type ?? '';
-        filters.forEach((b) => b.setAttribute('aria-pressed', String(b === knop)));
-        toon();
-      }),
-    );
+    filters.forEach((knop) => knop.addEventListener('click', () => kiesType(knop.dataset.type ?? '')));
     invoer.addEventListener('input', () => {
       zoek = kernWeg(invoer.value.trim());
       toon();
     });
-    meerKnop.addEventListener('click', () => {
-      open = true;
+    alleKnop.addEventListener('click', () => kiesType(''));
+    wisKnop.addEventListener('click', () => {
+      invoer.value = '';
+      zoek = '';
       toon();
-      // Het eerste nieuwe blok in beeld, niet de knop die verdwijnt.
-      items[zichtbaar]?.querySelector('a, h3')?.scrollIntoView({ block: 'center', behavior: 'smooth' });
+      invoer.focus();
+    });
+    meerKnop.addEventListener('click', () => {
+      open = !open;
+      toon();
+      // Open: het eerste nieuwe blok in beeld. Dicht: de knop, die nu hoger staat.
+      if (open) items[zichtbaar]?.querySelector('a, div')?.scrollIntoView({ block: 'center', behavior: 'smooth' });
+      else meerKnop.scrollIntoView({ block: 'center', behavior: 'smooth' });
     });
     telefoon.addEventListener('change', toon);
+    new ResizeObserver(scrolbaar).observe(lijst);
     toon();
 
     // De kaart (Leaflet) laadt pas als ze bijna in beeld komt: tegels komen van OpenStreetMap, dus geen verkeer voor wie ze niet ziet.

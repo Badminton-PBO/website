@@ -64,5 +64,18 @@ const indexeren = Astro.site?.hostname === 'www.badminton-pbo.be';
         }
       }
     </script>
+    <!--
+      Tijdelijk: badminton-pbo.be toont de site nog in een frame (doorverwijzing met frame bij de registrar).
+      Sites als tournamentsoftware weigeren in een frame te laden, dus links naar andere sites gaan dan naar
+      een nieuw tabblad. Zonder frame doet dit niets; na de domeinswitch (docs/domeinswitch.md) mag het weg.
+    -->
+    <script is:inline>
+      if (window.top !== window.self) {
+        document.addEventListener('click', (e) => {
+          const a = e.target instanceof Element && e.target.closest('a[href]');
+          if (a && /^https?:$/.test(a.protocol) && a.origin !== location.origin) a.target = '_blank';
+        });
+      }
+    </script>
   </body>
 </html>
