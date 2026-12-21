@@ -308,6 +308,10 @@ clubs:
   - naam: "Snaar Af"
     type: recreanten
     website: "https://www.snaaraf.be"
+    lat: 51.10273
+    lng: 4.13553
+    zalen:
+      - "Sporthal Meulenbroek, Kaaiplein 32, 9220 Hamme"
   - naam: "Snoase Smashers"
     type: recreanten
   - naam: "Stekene BC"
