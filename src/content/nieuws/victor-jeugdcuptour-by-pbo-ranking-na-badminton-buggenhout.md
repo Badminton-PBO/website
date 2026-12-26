@@ -15,7 +15,7 @@ excerpt: >-
   Gebruik de snelkoppeling om eenvoudig en tijdig in te schrijven voor de aankomende jeugdcups.
 
   🏸Mis deze jeugdontmoetingen niet en schrijf tijdig in! 🏸
-uitgelicht: false
+uitgelicht: true
 ---
 De ranking na Badminton Buggenhout staat online.
 
@@ -25,4 +25,4 @@ Raadpleeg zeker de PBO jeugdcuptour kalender en zet de toernooien alvast in jull
 
 🏸Mis deze jeugdontmoetingen niet en schrijf tijdig in! 🏸
 
-Fijne feestdagen en gelukkig nieuwjaar!
+Fijne feestdagen en een sportief nieuwjaar!
