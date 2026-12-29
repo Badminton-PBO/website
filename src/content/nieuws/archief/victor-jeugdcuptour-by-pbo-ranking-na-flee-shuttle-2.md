@@ -6,7 +6,7 @@ excerpt: Na de, op één na, laatste jeugdcup van 2023 bij Flee Shuttle is er ee
 legacyUrl: /2023/11/29/victor-jeugdcuptour-by-pbo-ranking-na-flee-shuttle-2/
 ---
 
-Na de, op één na, laatste jeugdcup van 2023 bij Flee Shuttle is er een nieuwe ranking. Deze vinden jullie [hier](/wp-content/uploads/2023/11/10.-Jeugdcuptour-2023-ranking-na-Flee-Shuttle.pdf).
+Na de, op één na, laatste jeugdcup van 2023 bij Flee Shuttle is er een nieuwe ranking. Deze vinden jullie hier.
 
 Vergeet niet in te schrijven voor de laatste ontmoeting én prijsuitreiking bij Badminton Buggenhout op 23 december! Dit kan via onderstaande link.
 

@@ -10,4 +10,4 @@ Op zondag 8 april 2018 organiseert Badminton Hoge Wal Ertvelde hun recreantenont
 
 In de voormiddag worden dubbel dames en heren gespeeld, in de namiddag dubbel gemengd.
 
-Meer info kan je terugvinden in [deze flyer](/wp-content/uploads/2018/03/Flyer.pdf).
+Meer info kan je terugvinden in deze flyer.

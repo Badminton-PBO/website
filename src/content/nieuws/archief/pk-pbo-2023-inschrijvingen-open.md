@@ -14,4 +14,4 @@ De enkel reeksen worden gespeeld op zaterdag 4 november met (halve) finales op z
 
 De dubbel wedstrijden worden gespeeld op zaterdag 5 november en gemengd dubbel wedstrijden op zondag 6 november, in poule
 
-De flyer voor dit PK vinden jullie via [deze link](/wp-content/uploads/2023/10/Provinciaal.pdf).
+De flyer voor dit PK vinden jullie via deze link.

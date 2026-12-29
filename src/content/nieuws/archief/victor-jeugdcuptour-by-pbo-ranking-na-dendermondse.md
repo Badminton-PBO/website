@@ -6,4 +6,4 @@ excerpt: Ook op de Jeugdcup van Dendermondse BC rondden we de kaap van 100 spele
 legacyUrl: /2021/11/17/victor-jeugdcuptour-by-pbo-ranking-na-dendermondse/
 ---
 
-Ook op de Jeugdcup van Dendermondse BC rondden we de kaap van 100 spelers. De nieuwe ranking na deze ontmoeting vinden jullie [hier](/wp-content/uploads/2021/11/2021-Victor-Jeugdcuptour-by-PBO-ranking-Dendermondse-BC.pdf).
+Ook op de Jeugdcup van Dendermondse BC rondden we de kaap van 100 spelers. De nieuwe ranking na deze ontmoeting vinden jullie hier.

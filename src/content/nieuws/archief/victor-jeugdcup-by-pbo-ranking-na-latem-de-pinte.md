@@ -6,7 +6,7 @@ excerpt: "Na de Jeugdcup van Latem-De Pinte vinden jullie hier de meest recente 
 legacyUrl: /2024/05/02/victor-jeugdcup-by-pbo-ranking-na-latem-de-pinte/
 ---
 
-Na de Jeugdcup van Latem-De Pinte vinden jullie [hier](/wp-content/uploads/2024/04/03.-Jeugdcuptour-2024-ranking-na-Latem-De-Pinte.pdf) de meest recente ranking.
+Na de Jeugdcup van Latem-De Pinte vinden jullie hier de meest recente ranking.
 
 Je kan momenteel inschrijven voor de volgende jeugdcups:
 

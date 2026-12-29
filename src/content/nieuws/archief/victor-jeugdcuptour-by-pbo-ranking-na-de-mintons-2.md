@@ -6,7 +6,7 @@ excerpt: Na de eerste ontmoeting na de zomervakantie bij de Mintons is er ook ee
 legacyUrl: /2022/09/27/victor-jeugdcuptour-by-pbo-ranking-na-de-mintons-2/
 ---
 
-Na de eerste ontmoeting na de zomervakantie bij de Mintons is er ook een nieuwe ranking. Deze vinden jullie [hier](/wp-content/uploads/2022/09/06.-Jeugdcuptour-2022-ranking-na-De-Mintons.pdf).
+Na de eerste ontmoeting na de zomervakantie bij de Mintons is er ook een nieuwe ranking. Deze vinden jullie hier.
 
 Na onze ontmoeting resteren er nog 5 ontmoetingen plaats om punten te scoren voor de eindranking van 2022! De komende 4 staan reeds open om in te schrijven, maar wees er snel bij.. sommige zalen hebben minder velden en volzet = volzet!
 

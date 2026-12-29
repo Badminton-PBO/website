@@ -6,7 +6,7 @@ excerpt: Vanaf 6 februari 2012 werkt Badminton Vlaanderen met een nieuw systeem 
 legacyUrl: /2012/02/07/ledenbeheer-badminton-vlaanderen/
 ---
 
-[![](/wp-content/uploads/2012/02/Badminton-Vlaanderen-270-breed.png "Badminton Vlaanderen 270 breed")](/wp-content/uploads/2012/02/Badminton-Vlaanderen-270-breed.png)Vanaf 6 februari 2012 werkt Badminton Vlaanderen met een nieuw systeem om de leden te verwerken. Dit laat de clubs toe om zelf leden online in te geven. Dit zal de ledenverwerking versnellen en vereenvoudigen. Daarnaast is het voor de clubs ook mogelijk om zelf de gegevens te beheren. Je kan elk moment adresgegevens wijzigen en je kan ook de nodige exports bekomen van jouw ledenbestand.
+Vanaf 6 februari 2012 werkt Badminton Vlaanderen met een nieuw systeem om de leden te verwerken. Dit laat de clubs toe om zelf leden online in te geven. Dit zal de ledenverwerking versnellen en vereenvoudigen. Daarnaast is het voor de clubs ook mogelijk om zelf de gegevens te beheren. Je kan elk moment adresgegevens wijzigen en je kan ook de nodige exports bekomen van jouw ledenbestand.
 
 Om de overgang van het oude naar het nieuwe ledenbestand vlot te laten verlopen aanvaarden wij vanaf deze datum geen inschrijvingen meer die aan ons worden opgezonden op de oude manier, via de aansluitlijst. Gegevens van al jullie leden moeten vanaf heden ingegeven worden op de website [http://www.badmintonvlaanderen.be/ledenbeheer](http://www.badmintonvlaanderen.be/ledenbeheer). De handleiding van deze procedure vind je als bijlage.
 

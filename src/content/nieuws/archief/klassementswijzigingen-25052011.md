@@ -6,7 +6,7 @@ excerpt: 30001 DE MINTONS BC Baeyens Sander 50092877 B2 30/05/2011 Bernaert Maxi
 legacyUrl: /2011/05/26/klassementswijzigingen-25052011/
 ---
 
-[![](/wp-content/uploads/2011/05/klassementicon.png "klassementicon")](http://pbo.cubbit.eu/wp/?attachment_id=276)30001 DE MINTONS BC
+30001 DE MINTONS BC
 
 Baeyens Sander 50092877 B2 30/05/2011
 

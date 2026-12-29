@@ -18,4 +18,3 @@ De dubbel en gemengd dubbel wedstrijden worden maximaal in poule gespeeld. De du
 
 Inschrijven kan tot en met 22 oktober via [deze link](https://www.badmintonvlaanderen.be/sport/tournament?id=356851DB-4370-4703-BB6B-A9AC532C040C).
 
-![](/wp-content/uploads/2021/10/PK-PBO-2021.jpg)

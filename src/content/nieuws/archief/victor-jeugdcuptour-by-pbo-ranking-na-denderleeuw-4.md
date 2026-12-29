@@ -6,7 +6,7 @@ excerpt: "De eerste 2 jeugdcups van 2025 zijn intussen afgewerkt. De ranking is 
 legacyUrl: /2025/01/29/victor-jeugdcuptour-by-pbo-ranking-na-denderleeuw-4/
 ---
 
-De eerste 2 jeugdcups van 2025 zijn intussen afgewerkt. De ranking is opgemaakt en deze vinden jullie [hier](/wp-content/uploads/2025/01/02.-Jeugdcuptour-2025-ranking-na-Denderleeuw.pdf).
+De eerste 2 jeugdcups van 2025 zijn intussen afgewerkt. De ranking is opgemaakt en deze vinden jullie hier.
 
 Je kan nog inschrijven voor volgende jeugdcups:
 

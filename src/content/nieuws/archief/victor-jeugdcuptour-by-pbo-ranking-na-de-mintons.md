@@ -10,7 +10,7 @@ De jeugdcuptour is afgelopen weekend bij gastclub De Mintons echt van start gega
 
 85 inschrijvingen kwamen binnen met zelfs Waalse spelers die per ongeluk hun weg vonden naar ons circuit. Na wat opkuis van verkeerd ingeschreven spelers en wat afzeggingen speelden afgelopen een 70-tal van onze Oost-Vlaamse jeugdspelers mee voor een plaats in de eindranking.
 
-Deze eerste tussenstand van de “eindranking” vind je via [deze link](/wp-content/uploads/2021/09/2021-Victor-Jeugdcuptour-by-PBO-ra_nking-De-Mintons.pdf), deel deze zeker lokaal en zet jullie eigen spelers hun prestaties in de verf!
+Deze eerste tussenstand van de “eindranking” vind je via deze link, deel deze zeker lokaal en zet jullie eigen spelers hun prestaties in de verf!
 
 Herinner de spelers aan de kans op mooie prijzen van Victor (t.w.v. €250) als ze 3 x **deelnemen** in 2021!  
 We hopen jullie (jeugd) massaal aanwezig te zien in;  

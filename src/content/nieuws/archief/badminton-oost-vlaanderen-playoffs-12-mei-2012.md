@@ -6,7 +6,7 @@ excerpt: Op zaterdag 12 mei 2012 gaan de eerste Badminton Oost-Vlaanderen Playof
 legacyUrl: /2012/04/16/badminton-oost-vlaanderen-playoffs-12-mei-2012/
 ---
 
-[![](/wp-content/uploads/2012/04/playoffs.png "playoffs")](/wp-content/uploads/2012/04/playoffs.png)Op zaterdag 12 mei 2012 gaan de eerste Badminton Oost-Vlaanderen Playoffs door  
+Op zaterdag 12 mei 2012 gaan de eerste Badminton Oost-Vlaanderen Playoffs door  
 in de sporthal van Beveren, Klapperstraat 103 in 9120 Beveren-Waas.
 
 De playoffs zijn voor de voorlaatste ploegen uit de 3e heren provinciale en de vice-kampioenen uit 4e provinciale bij de heren.

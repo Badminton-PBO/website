@@ -6,7 +6,7 @@ excerpt: Er staan nog twee Jeugdcups op het programma van de Jeugdcuptour 2011-2
 legacyUrl: /2012/04/01/ranking-jeugdcup-na-lokerse/
 ---
 
-[![](/wp-content/uploads/2011/07/jeugdicon1.png "jeugdicon")](/wp-content/uploads/2011/07/jeugdicon1.png)Er staan nog twee Jeugdcups op het programma van de Jeugdcuptour 2011-2012. Ook bij de doortocht van de Jeugdcuptour in Lokerse mochtten we een goede 100 jeugdspelers verwelkomen. Het resultaat waren mooie wedstrijden, terwijl buiten de zon iedereen trakteerde op fijne voorjaarsstralen.
+Er staan nog twee Jeugdcups op het programma van de Jeugdcuptour 2011-2012. Ook bij de doortocht van de Jeugdcuptour in Lokerse mochtten we een goede 100 jeugdspelers verwelkomen. Het resultaat waren mooie wedstrijden, terwijl buiten de zon iedereen trakteerde op fijne voorjaarsstralen.
 
 Uiteraard werden de resultaten van deze Jeugdcup van Lokerse ook verwerkt in het klassement. Het resultaat ervan kan je hier vinden.
 

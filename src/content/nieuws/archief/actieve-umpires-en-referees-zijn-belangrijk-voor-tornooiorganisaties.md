@@ -6,7 +6,7 @@ excerpt: In januari 2011 nam de raad van bestuur een belangrijke beslissing in v
 legacyUrl: /2011/07/29/actieve-umpires-en-referees-zijn-belangrijk-voor-tornooiorganisaties/
 ---
 
-[![](/wp-content/uploads/2011/05/cardref.png "cardref")](/wp-content/uploads/2011/05/cardref.png)In januari 2011 nam de raad van bestuur een belangrijke beslissing in verband met de organisatievoorwaarden van tornooien vanaf het  seizoen 2013-14. Wie een beetje thuis is in de organisatie van een tornooi en tegelijk  weet hoe umpires en referees hierin betrokken partij zijn, weet hoe ( vooral financiëel ) belangrijk het is om een actieve umpire of referee als lid te hebben.
+In januari 2011 nam de raad van bestuur een belangrijke beslissing in verband met de organisatievoorwaarden van tornooien vanaf het  seizoen 2013-14. Wie een beetje thuis is in de organisatie van een tornooi en tegelijk  weet hoe umpires en referees hierin betrokken partij zijn, weet hoe ( vooral financiëel ) belangrijk het is om een actieve umpire of referee als lid te hebben.
 
 Concreet stelt een actieve umpire of referee zijn eigen club vrij van het betalen van een tornooibijdrage.  Deze vrijstelling bedraagt  voor het seizoen 2011-12  270 euro.
 

@@ -6,7 +6,7 @@ excerpt: "De ranking na de Jeugdcupontmoeting bij Dendermondse vinden jullie hie
 legacyUrl: /2024/11/20/victor-jeugdcuptour-by-pbo-ranking-na-dendermondse-3/
 ---
 
-De ranking na de Jeugdcupontmoeting bij Dendermondse vinden jullie [hier](/wp-content/uploads/2024/11/09.-Jeugdcuptour-2024-ranking-na-Dendermondse.pdf).
+De ranking na de Jeugdcupontmoeting bij Dendermondse vinden jullie hier.
 
 Je kan binnenkort inschrijven voor de laatste ontmoeting van 2024:
 
@@ -16,4 +16,4 @@ Dit is meteen de afsluiter van de Jeugdcup van 2024 en in Buggenhout zal ook de 
 
 Tevens zijn er door onze sponsor VICTOR prijzen voorzien die zullen verloot worden onder alle spelers die 3 of meer keer deelnamen aan een jeugdcup gedurende het voorbije jaar.
 
-De flyer met data voor de eerste helft van 2025, vinden jullie [hier](/wp-content/uploads/2024/09/Doc8.pdf).
+De flyer met data voor de eerste helft van 2025, vinden jullie hier.

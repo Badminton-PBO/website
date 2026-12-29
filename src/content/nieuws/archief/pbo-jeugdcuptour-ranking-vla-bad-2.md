@@ -10,4 +10,4 @@ Omwille van technische problemen met onze website, verschijnt nu pas de ranking 
 
 Helaas vond slechts een zeer beperkt aantal spelers de weg naar De Ruffel en werden er onder hen veel punten verdeeld.
 
-De meest recente versie van de ranking kan je [hier](/wp-content/uploads/2018/02/02-Raking-na-VLA-BAD.pdf) vinden.
+De meest recente versie van de ranking kan je hier vinden.

@@ -6,7 +6,7 @@ excerpt: De ranking na Gentse BC vinden jullie hier.De inschrijvingen voor de vo
 legacyUrl: /2025/10/13/victor-jeugdcuptour-by-pbo-ranking-na-gentse-bc/
 ---
 
-De ranking na Gentse BC vinden jullie [hier](/wp-content/uploads/2025/10/09.-Jeugdcuptour-2025-ranking-na-Gentse-BC.pdf).  
+De ranking na Gentse BC vinden jullie hier.  
 De inschrijvingen voor de volgende drie jeugdcups staan open. Zet ze alvast in jullie agenda!
 
 🏸 **Lokerse BC** – Enkel & Dubbel  

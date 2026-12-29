@@ -19,4 +19,4 @@ Activiteiten voor de jeugd:
 
 Op zondagmorgen zijn er ontbijtpakketten die kunnen afgehaald worden in de sporthal.
 
-Alle inzamelingen zijn ten voordele van de ALS-LIGA. Meer informatie vind je in [deze flyer](/wp-content/uploads/2019/09/Affiche-25uur-badminton-BC-VLABAD.pdf).
+Alle inzamelingen zijn ten voordele van de ALS-LIGA. Meer informatie vind je in deze flyer.

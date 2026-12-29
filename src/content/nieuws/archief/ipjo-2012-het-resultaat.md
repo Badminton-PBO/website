@@ -12,4 +12,4 @@ We kunnen terugkijken op een mooie editie, een prachtige organisatie door Limbur
 
 Wil je meer weten, dan kan je op [deze website](http://www.ipjo2012.be/). Hier staan foto’s, uitslagen,  en zoveel meer.
 
-De details van de uitslagen kan je [hier](/wp-content/uploads/2012/02/IPJO-2012-uitslagen.xls) terugvinden.
+De details van de uitslagen kan je hier terugvinden.

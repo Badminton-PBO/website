@@ -6,7 +6,7 @@ excerpt: Op zondag 27 november was de jeugdcuptour te gast bij Flee Shuttle BC. 
 legacyUrl: /2022/12/05/victor-jeugcuptour-by-pbo-ranking-na-flee-shuttle/
 ---
 
-Op zondag 27 november was de jeugdcuptour te gast bij Flee Shuttle BC. [In bijlage](/wp-content/uploads/2022/12/10.-Jeugdcuptour-2022-ranking-na-Flee-Shuttle.pdf) vind je de laatste upgedate ranking na de 10 gespeelde ontmoetingen van dit jaar.
+Op zondag 27 november was de jeugdcuptour te gast bij Flee Shuttle BC. In bijlage vind je de laatste upgedate ranking na de 10 gespeelde ontmoetingen van dit jaar.
 
 Vergeet niet in te schrijven voor de laatste ontmoeting bij BC Buggenhout! Hier zal ook de prijsuitreiking voor het kalenderjaar 2022 doorgaan. Inschrijven kan tem 9 december.
 

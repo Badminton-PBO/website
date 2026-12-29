@@ -28,4 +28,4 @@ Je kan nog inschrijven voor de volgende ontmoetingen:
 📅 Zondag 15 maart  
 📝 Inschrijven tot **zondag 8 maart** via [deze link .](https://www.badmintonvlaanderen.be/sport/tournament?id=989AD270-967E-41E8-B123-D8E6730E8FC8)
 
-Alle overige data voor de jeugdcups in het eerste deel van 2026 vinden jullie [hier](/wp-content/uploads/2025/08/eindresultaat-flyer2526.png).
+Alle overige data voor de jeugdcups in het eerste deel van 2026 vinden jullie hier.

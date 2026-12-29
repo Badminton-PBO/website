@@ -6,7 +6,7 @@ excerpt: Na de ontmoeting in Ronse op 18 februari, volgde snel de ontmoeting in 
 legacyUrl: /2023/03/10/victor-jeugdcuptour-by-pbo-ranking-na-denderleeuw-2/
 ---
 
-Na de ontmoeting in Ronse op 18 februari, volgde snel de ontmoeting in Denderleeuw op zaterdag 4 maart. De ranking na deze eerste 2 ontmoetingen van dit jaar [vind je hier](/wp-content/uploads/2023/03/02.-Jeugdcuptour-2023-ranking-na-Denderleeuw.pdf).
+Na de ontmoeting in Ronse op 18 februari, volgde snel de ontmoeting in Denderleeuw op zaterdag 4 maart. De ranking na deze eerste 2 ontmoetingen van dit jaar vind je hier.
 
 Je kan ook reeds inschrijven voor de volgende ontmoeting bij BC Latem-De Pinte, via de link hieronder.
 

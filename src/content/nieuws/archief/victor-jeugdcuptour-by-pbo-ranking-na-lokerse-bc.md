@@ -6,7 +6,7 @@ excerpt: De ranking na Lokerse BC vinden jullie hier.De inschrijvingen voor de v
 legacyUrl: /2025/10/27/victor-jeugdcuptour-by-pbo-ranking-na-lokerse-bc/
 ---
 
-De ranking na Lokerse BC vinden jullie [hier](/wp-content/uploads/2025/10/10.-Jeugdcuptour-2025-ranking-na-Lokerse-BC-.pdf).  
+De ranking na Lokerse BC vinden jullie hier.  
 De inschrijvingen voor de volgende 2 jeugdcups staan open. Zet ze alvast in jullie agenda!
 
 🏸 **Dendermondse BC**  

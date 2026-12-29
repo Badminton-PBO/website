@@ -6,7 +6,7 @@ excerpt: Op zaterdag 10 november gaat het Yonex Belgian Junior Masters Brons Tor
 legacyUrl: /2018/10/16/ybjm-brons-danlie-op-zaterdag-10-november/
 ---
 
-![](/wp-content/uploads/2018/10/BCDanlie-300x120.png)Op zaterdag 10 november gaat het Yonex Belgian Junior Masters Brons Tornooi door in Hamme, sporthal Meulenbroek.
+Op zaterdag 10 november gaat het Yonex Belgian Junior Masters Brons Tornooi door in Hamme, sporthal Meulenbroek.
 
 De geplande disciplines zijn Minibad, U11, U13 en U15, zowel voor enkel als dubbel.
 

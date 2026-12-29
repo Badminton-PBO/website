@@ -10,4 +10,4 @@ Afgelopen weekend vond de ontmoeting van de PBO Jeugdcuptour bij Lokerse plaats.
 
 De ranking is op sommige plaatsen flink door elkaar geschud.
 
-De meest recente ranking kan u [hier](/wp-content/uploads/2016/10/Ranking-na-Lokerse.pdf) terugvinden.
+De meest recente ranking kan u hier terugvinden.

@@ -6,7 +6,7 @@ excerpt: Van 4 tot en met 12 maart is het week van de vrijwilliger. Traditioneel
 legacyUrl: /2017/03/05/week-van-de-vrijwilliger-2/
 ---
 
-![weekvdvrijwilliger](/wp-content/uploads/2017/03/weekvdvrijwilliger-300x228.png)Van 4 tot en met 12 maart is het week van de vrijwilliger. Traditioneel het moment om al onze vrijwilligers binnen onze clubs in de bloemetjes te zetten.
+Van 4 tot en met 12 maart is het week van de vrijwilliger. Traditioneel het moment om al onze vrijwilligers binnen onze clubs in de bloemetjes te zetten.
 
 Veelal werken ze achter de schermen zodat het voor de schermen perfect verloopt. Ze doen hun vrijwilligerswerk, bovenop hun dagtaak, geheel belangeloos en steeds met evenveel enthousiasme. Veel van onze vrijwilligers doen dit al jaren en zijn gelukkig niet van plan om de fakkel door te geven.
 

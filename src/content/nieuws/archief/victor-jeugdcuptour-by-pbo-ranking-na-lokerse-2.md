@@ -8,7 +8,7 @@ legacyUrl: /2022/10/24/victor-jeugdcuptour-by-pbo-ranking-na-lokerse-2/
 
 Afgelopen weekend was de Victor Jeugdcuptour by PBO te gast in Lokerse. Met 113 spelers was er alweer een mooie opkomst.
 
-**[In bijlage](/wp-content/uploads/2022/10/08.-Jeugdcuptour-2022-ranking-na-Lokerse-BCbis.pdf)** vinden jullie de **tussentijdse ranking** waar je ziet waar je staat in het totaal klassement na de eerste 8 gespeelde ontmoetingen van dit jaar.
+**In bijlage** vinden jullie de **tussentijdse ranking** waar je ziet waar je staat in het totaal klassement na de eerste 8 gespeelde ontmoetingen van dit jaar.
 
 Weet dat je naam bij **3 deelnames** in 2022, in een tombola terecht komt. Eind dit jaar delen we **€750(**!!!) aan prijzen uit dankzij sponsor Victor. De kalender voor september tot december wordt de komende weken finaal gemaakt plaats ook deze tijdig in de gezinsagenda’s! Deze verschijnt op “[www.badminton-pbo.be](/)“. Of op de [NIEUWE FACEBOOKPAGINA!](https://www.facebook.com/PBO.Badminton)
 

@@ -6,4 +6,4 @@ excerpt: De ontmoeting van de PBO Jeugdcuptour bij BC Vlabad kende een vlot verl
 legacyUrl: /2020/01/30/pbo-jeugcuptour-2020-ranking-na-vlabad/
 ---
 
-De ontmoeting van de PBO Jeugdcuptour bij BC Vlabad kende een vlot verloop. De eerste ranking van het nieuwe jaar vinden jullie [hier](/wp-content/uploads/2020/01/1.-Jeugdcuptour-2020-na-vlabad.pdf).
+De ontmoeting van de PBO Jeugdcuptour bij BC Vlabad kende een vlot verloop. De eerste ranking van het nieuwe jaar vinden jullie hier.

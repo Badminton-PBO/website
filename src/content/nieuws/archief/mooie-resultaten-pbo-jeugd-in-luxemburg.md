@@ -10,4 +10,3 @@ Onze PBO jeugd pakte afgelopen weekend uit met enkele knappe resultaten: 2x goud
 
 Zie ook dit [FB bericht](https://www.facebook.com/PBO.Badminton/posts/pfbid0VhWfnA4JD8c4bMmEezdD7vidXaWTphS39Scg3hvNj1yv2k9ZhR99hTqne8ossSw8l) voor alle foto’s.
 
-[![](/wp-content/uploads/2022/10/groep3.jpg)](/wp-content/uploads/2022/10/groep3.jpg)

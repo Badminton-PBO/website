@@ -6,7 +6,7 @@ excerpt: Op zaterdag 12 november was de jeugdcuptour te gast bij Dendermondse BC
 legacyUrl: /2022/11/15/victor-jeugcuptour-by-pbo-ranking-na-dendermondse/
 ---
 
-Op zaterdag 12 november was de jeugdcuptour te gast bij Dendermondse BC. [In bijlage](/wp-content/uploads/2022/11/09.-Jeugdcuptour-2022-ranking-na-Dendermondse-BC.pdf) vind je de laatste upgedate ranking na de 9 gespeelde ontmoetingen van dit jaar. Nog slechts 2 te gaan!
+Op zaterdag 12 november was de jeugdcuptour te gast bij Dendermondse BC. In bijlage vind je de laatste upgedate ranking na de 9 gespeelde ontmoetingen van dit jaar. Nog slechts 2 te gaan!
 
 De komende 2 ontmoetingen staan open om in te schrijven, maar wees er snel bij.. sommige zalen hebben minder velden en volzet = volzet!
 

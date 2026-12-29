@@ -8,4 +8,4 @@ legacyUrl: /2018/05/02/pbo-jeugdcuptour-ranking-badmintonclub-latem-pinte-2/
 
 Afgelopen weekend vond de ontmoeting van de PBO Jeugdcuptour bij Badmintonclub Latem-De Pinte plaats.
 
-De meest recente ranking kan je [hier](/wp-content/uploads/2018/05/07-Ranking-na-Latem-De-Pinte.pdf) vinden.
+De meest recente ranking kan je hier vinden.

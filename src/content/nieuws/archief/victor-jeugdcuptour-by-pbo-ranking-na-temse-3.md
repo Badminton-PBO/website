@@ -6,7 +6,7 @@ excerpt: "De ranking na Temse is opgemaakt en deze vinden jullie hier. Je kan no
 legacyUrl: /2025/05/06/victor-jeugdcuptour-by-pbo-ranking-na-temse-3/
 ---
 
-De ranking na Temse is opgemaakt en deze vinden jullie [hier](/wp-content/uploads/2025/05/07.-Jeugdcuptour-2025-ranking-na-Temse.pdf).
+De ranking na Temse is opgemaakt en deze vinden jullie hier.
 
 Je kan nog tot 16 mei inschrijven voor de laatste jeugdcup van dit seizoen:
 

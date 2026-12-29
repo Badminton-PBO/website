@@ -6,7 +6,7 @@ excerpt: Badminton Vlaanderen werkt al geruime tijd samen met Visual Reality voo
 legacyUrl: /2012/02/07/badminton-vlaanderen-op-toernooi-nl/
 ---
 
-[![](/wp-content/uploads/2012/02/Badminton-Vlaanderen-270-breed.png "Badminton Vlaanderen 270 breed")](/wp-content/uploads/2012/02/Badminton-Vlaanderen-270-breed.png)Badminton Vlaanderen werkt al geruime tijd samen met Visual Reality voor de verwerking van de tornooien en competities. Tot op heden konden jullie alle tornooien en competities terugvinden op [www.toernooi.nl](http://www.toernooi.nl).
+Badminton Vlaanderen werkt al geruime tijd samen met Visual Reality voor de verwerking van de tornooien en competities. Tot op heden konden jullie alle tornooien en competities terugvinden op [www.toernooi.nl](http://www.toernooi.nl).
 
 Omdat dit een site is met tornooien uit 10-tallen landen en uit verschillende sporttakken, was het soms even zoeken alvorens je de nodige informatie terug kon vinden. Daar komt vanaf vandaag verandering in. Samen met Visual Reality presenteert Badminton Vlaanderen [badmintonvlaanderen.toernooi.nl](http://badmintonvlaanderen.toernooi.nl).
 

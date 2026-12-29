@@ -10,4 +10,3 @@ Het schooljaar is alweer begonnen en zoals elk jaar organiseert de Stichting Vla
 
 Hieronder vindt u de kalender voor provincie Oost-Vlaanderen, welke eveneens te vinden is op de website van SVS. De instuiven gaan telkens door op woensdagnamiddag van 13u30 tot 15u45.
 
-[![](/wp-content/uploads/2011/09/image001.png "image001")](/wp-content/uploads/2011/09/image001.png)

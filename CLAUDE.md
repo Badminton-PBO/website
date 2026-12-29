@@ -84,7 +84,7 @@ src/content/
 - Nieuws: WordPress-berichten (ca. 80 pagina's, 2011–2026) omzetten naar Markdown met `node scripts/migreer-wordpress.mjs` (WP REST API), of via de workflow "Nieuws migreren uit WordPress" (GitHub Actions kan wel aan de WordPress-site). Het script schrijft `scripts/uitvoer/migratie-rapport.md`; categorieën en paginalinks mappen in het script (`CATEGORIE_REGELS`, `PAGINA_MAP`).
 - Oude URL's `/YYYY/MM/DD/<slug>/` → `/nieuws/<slug>` via `public/.htaccess` (301).
 - `/jeugd/jeugdcup/pbo-jeugdcuptour-ranking/` → `/jeugd/jeugdcuptour/ranking`, idem voor `pbo-jeugdcuptour-kalender`.
-- Pdf's uit `wp-content/uploads/` **op hetzelfde pad** bewaren in `public/`, zodat externe links blijven werken. Archiefrankings 2011–2025 blijven voorlopig pdf.
+- Uit `wp-content/uploads/` staan in `public/` enkel 2026 en de oudere bestanden waar een vaste pagina naar verwijst, **op hetzelfde pad** (december 2026: de rest geschrapt, ze zitten nog in de git-geschiedenis). Oudere berichten hebben daardoor geen afbeeldingen en bijlagen meer. De migratie opnieuw draaien haalt alles terug. Archiefrankings 2011–2025 blijven voorlopig pdf.
 - Oude links naar `pbo.kwal.org` (paden onder `/pbo/wp/`) zijn dood: van die site is er geen back-up. `node scripts/dode-links.mjs` toont dode interne links en afbeeldingen in `src/content`; met `--verwijder` haalt het ze weg (de linktekst blijft) en schrijft het `scripts/uitvoer/dode-links.md`. Na een nieuwe migratie opnieuw draaien.
 - De WordPress-site zelf niet aanpassen.
 - `dist/.htaccess` wordt bij elke build gegenereerd door `scripts/htaccess.mjs` (301's, https/www, 404). Na een deploy: `node scripts/controleer-redirects.mjs --site <url>`.
@@ -118,7 +118,7 @@ De ontwerpen gebruiken nog voorlopige kleuren (donkerblauw). De site gebruikt de
 | mist | `#BFD3C8` | secundaire tekst op diepgroen |
 | line / wash | `#D3D9CF` / `#ECEEE6` | randen, scheidingslijnen |
 
-- Logo: `src/assets/logo/pbo-mark.png` (kleur, transparant) en `pbo-mark-light.png` (wit en limoen, voor diepgroen). Gemaakt uit `wp-content/uploads/2011/05/LOGOKLEU.jpg`.
+- Logo: `src/assets/logo/pbo-mark.png` (kleur, transparant) en `pbo-mark-light.png` (wit en limoen, voor diepgroen). Gemaakt uit `wp-content/uploads/2011/05/LOGOKLEU.jpg` (enkel nog in de git-geschiedenis).
 - Sponsors staan in de header van elke pagina (`src/components/Sponsors.astro`), zoals op de oude site: vanaf tablet rechts naast het PBO-logo, op de telefoon als strook onder het menu. Het hoofdmenu staat op desktop op een eigen rij eronder. Niet meer in de footer.
 - Home, onder de hero: links de rankingkaart (twee derde), rechts een kolom met de kaart "Competitie" (competitieagenda, uitslagen en standen, Badman App) en eronder de kaart "Partners". Op de telefoon staan ze onder elkaar, boven Nieuws.
 - Partners (Badminton Vlaanderen, Sport Vlaanderen: federatie en overheid, geen sponsors) staan enkel op de home, als witte kaart onder "Competitie" (`src/components/Partners.astro`; onderaan de pagina vond de klant te laag): per partner de naam met rechts het logo, in hun eigen kleuren. De breedte van elk logo volgt uit zijn verhouding, zodat een vierkant en een breed logo even zwaar wegen.
@@ -154,7 +154,7 @@ De ontwerpen gebruiken nog voorlopige kleuren (donkerblauw). De site gebruikt de
 - Login: GitHub-account voor iedereen. Gewone users publiceren rechtstreeks, zonder goedkeuring (geen editorial workflow). Het team is klein en niet technisch: geen complexe flows.
 - Meerdere beheerders met dezelfde rechten beheren nieuws en vaste pagina's.
 - Recreanten & G-sport: inhoud van de huidige site, herschreven.
-- Alle nieuws 2011–2026 migreren; alle gelinkte uploads (pdf's en afbeeldingen) op hetzelfde pad.
+- Alle nieuws 2011–2026 migreren. Van de uploads blijven enkel 2026 en de bestanden van de vaste pagina's in de repo (december 2026).
 - Wat er met WordPress gebeurt bij de domeinswitch is nog open (zie `docs/domeinswitch.md`).
 
 ## Persoonlijke voorkeuren

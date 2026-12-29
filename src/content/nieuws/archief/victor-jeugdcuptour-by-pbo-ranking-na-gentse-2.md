@@ -8,7 +8,7 @@ legacyUrl: /2023/10/16/victor-jeugdcuptour-by-pbo-ranking-na-gentse-2/
 
 Op de Jeugdcup van Gentse streden 103 jeugdspelers voor de prijzen. We hopen alvast dat deze trend zich doorzet in de komende ontmoetingen.
 
-De nieuwe ranking vinden jullie [hier](/wp-content/uploads/2023/10/07.-Jeugdcuptour-2023-ranking-na-Gentse.pdf).
+De nieuwe ranking vinden jullie hier.
 
 Je kan momenteel inschrijven voor deze jeugdcups:
 

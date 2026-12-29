@@ -14,4 +14,4 @@ Gentse BC op zondag 13 oktober: inschrijven voor enkel en dubbel, kan via [deze 
 
 Lokerse BC op zondag 27 oktober: inschrijven voor enkel en dubbel kan via [deze link](https://www.badmintonvlaanderen.be/sport/tournament?id=82C7C1A5-B9BA-419E-BC4C-A6FF002DDA80) tem zondag 20 oktober
 
-De flyer met data voor het tweede deel van 2024 en de eerste helft van 2025, vinden jullie [hier](/wp-content/uploads/2024/09/Doc8.pdf).
+De flyer met data voor het tweede deel van 2024 en de eerste helft van 2025, vinden jullie hier.

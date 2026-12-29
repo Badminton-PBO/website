@@ -12,4 +12,3 @@ De enkels starten op zaterdag met (halve) finales op zondag. Dubbel wordt volled
 
 Inschrijven kan **tem vrijdag 17 oktober** via [deze link](https://www.badmintonvlaanderen.be/sport/tournament?id=0AE05F2D-128F-410D-B3CB-458C29973C15)
 
-[![](/wp-content/uploads/2025/10/PK2025-flyer-819x1024.png)](/wp-content/uploads/2025/10/PK2025-flyer.png)

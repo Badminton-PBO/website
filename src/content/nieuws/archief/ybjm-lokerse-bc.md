@@ -6,8 +6,6 @@ excerpt: Op zaterdag 7 september gaat het Yonex Belgian Junior Masters Brons Tor
 legacyUrl: /2019/08/01/ybjm-lokerse-bc/
 ---
 
-![](/wp-content/uploads/2019/07/LokerseBC.jpg)
-
 Op zaterdag 7 september gaat het Yonex Belgian Junior Masters Brons Tornooi door in Lokeren, sporthal Durmehal.
 
 De geplande disciplines zijn Minibad (alleen enkel), U11, U13, U15 en U17, zowel voor enkel als dubbel.

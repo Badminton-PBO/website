@@ -10,4 +10,4 @@ Het heeft even geduurd, maar de ranking na de Jeugdupontmoeting bij Pluimplukker
 
 We willen alvast alle spelers en ouders bedanken voor de deelnames voor dit eerste deel van het jaar. We hopen jullie talrijk terug te zien na de welverdiende zomervakantie.
 
-De ranking vinden jullie [hier](/wp-content/uploads/2023/07/05.-Jeugdcuptour-2023-ranking-na-Pluipmplukkers.pdf).
+De ranking vinden jullie hier.

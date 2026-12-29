@@ -6,7 +6,7 @@ excerpt: De ranking na Flee shuttle vinden jullie hier.De inschrijvingen voor de
 legacyUrl: /2025/11/27/victor-jeugdcuptour-by-pbo-ranking-na-flee-shuttle-4/
 ---
 
-De ranking na Flee shuttle vinden jullie  [hier](/wp-content/uploads/2025/12/12.-Jeugdcuptour-2025-ranking-na-Flee-shuttle.pdf).  
+De ranking na Flee shuttle vinden jullie  hier.  
 De inschrijvingen voor de laatste jeugdcup van 2025 staat open. Zet deze alvast in jullie agenda!
 
 🏸 **Badminton Buggenhout**  

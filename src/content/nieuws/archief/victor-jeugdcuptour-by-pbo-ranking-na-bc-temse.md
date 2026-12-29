@@ -16,4 +16,4 @@ Hieronder de link om in te schrijven voor het volgende toernooi en meteen ook de
 
 Naar goede gewoonte kunnen jullie opnieuw inschrijven in de 3 disciplines.
 
-Alle data voor de jeugdcups in het eerste deel van 2026 vinden jullie [hier](/wp-content/uploads/2025/08/eindresultaat-flyer2526.png). Zodra de exacte data gekend is voor het tweede deel kunnen jullie deze terugvinden via de link.
+Alle data voor de jeugdcups in het eerste deel van 2026 vinden jullie hier. Zodra de exacte data gekend is voor het tweede deel kunnen jullie deze terugvinden via de link.

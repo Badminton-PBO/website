@@ -6,4 +6,4 @@ excerpt: Op zondag 14 oktober vond de ontmoeting van de PBO jeugdcuptour plaats 
 legacyUrl: /2018/10/15/pbo-jeugdcuptour-ranking-na-gentse-4/
 ---
 
-Op zondag 14 oktober vond de ontmoeting van de PBO jeugdcuptour plaats bij Gentse BC. De nieuwe ranking vind je [hier](/wp-content/uploads/2018/10/11-Ranking-na-Gentse-1.pdf).
+Op zondag 14 oktober vond de ontmoeting van de PBO jeugdcuptour plaats bij Gentse BC. De nieuwe ranking vind je hier.

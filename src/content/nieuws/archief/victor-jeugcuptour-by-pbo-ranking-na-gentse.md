@@ -8,7 +8,7 @@ legacyUrl: /2022/10/17/victor-jeugcuptour-by-pbo-ranking-na-gentse/
 
 Afgelopen weekend ging de ontmoeting van de Victor Jeugdcuptour by PBO in Gentse door. Reeds 241 spelers namen deel aan de ontmoetingen van dit kalenderjaar!
 
-**[In bijlage](/wp-content/uploads/2022/10/07.-Jeugdcuptour-2022-ranking-na-Gentse-bc.pdf)** vind je de **tussentijdse ranking** waar je ziet waar je staat in het totaal klassement na de eerste 7 gespeelde ontmoetingen van dit jaar.
+**In bijlage** vind je de **tussentijdse ranking** waar je ziet waar je staat in het totaal klassement na de eerste 7 gespeelde ontmoetingen van dit jaar.
 
 Weet dat je naam bij **3 deelnames** in 2022, in een tombola terecht komt. Eind dit jaar delen we **€750(**!!!) aan prijzen uit dankzij sponsor Victor. De kalender voor september tot december wordt de komende weken finaal gemaakt plaats ook deze tijdig in de gezinsagenda’s! Deze verschijnt op “[www.badminton-pbo.be](/)“. Of op de [NIEUWE FACEBOOKPAGINA!](https://www.facebook.com/PBO.Badminton)
 

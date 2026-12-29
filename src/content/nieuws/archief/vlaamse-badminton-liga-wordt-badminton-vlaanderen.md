@@ -6,7 +6,7 @@ excerpt: Op 1 februari 2012 is de Vlaamse Badminton Liga van naam verandert en h
 legacyUrl: /2012/02/07/vlaamse-badminton-liga-wordt-badminton-vlaanderen/
 ---
 
-[![](/wp-content/uploads/2012/02/Badminton-Vlaanderen-270-breed.png "Badminton Vlaanderen 270 breed")](/wp-content/uploads/2012/02/Badminton-Vlaanderen-270-breed.png)Op 1 februari 2012 is de Vlaamse Badminton Liga van naam verandert en heet nu Badminton Vlaanderen.
+Op 1 februari 2012 is de Vlaamse Badminton Liga van naam verandert en heet nu Badminton Vlaanderen.
 
 “We hadden al een tijdje het gevoel dat de Vlaamse Badminton Liga vzw haar activiteiten niet volledig meer dekte en dat het nodig was om van het imago van een eenzijdige competitieve liga af te komen”, aldus Bart Verschueren, Sporttechnisch Coördinator van Badminton Vlaanderen.
 

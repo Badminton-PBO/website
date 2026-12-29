@@ -6,7 +6,7 @@ excerpt: ICT en sport staan soms ver uit elkaar. Als we dan toch schoorvoetend d
 legacyUrl: /2012/02/11/nascholing-videofeedback-19-februari-2012/
 ---
 
-[![](/wp-content/uploads/2011/05/info.png "info")](/wp-content/uploads/2011/05/info.png)ICT en sport staan soms ver uit elkaar. Als we dan toch schoorvoetend de computer in de sporthal willen toelaten, willen we resultaat.
+ICT en sport staan soms ver uit elkaar. Als we dan toch schoorvoetend de computer in de sporthal willen toelaten, willen we resultaat.
 
 Op 19 februari, van 15 tot 17u organiseren Werner Broos (leraar LO en trainer A) en Wim Bensch (leraar LO) een opleiding videofeedback. De opleiding gaat door in sporthal Houtemveld in de Sporthalstraat 1 te Tienen.
 

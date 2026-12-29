@@ -10,4 +10,4 @@ Op de Bijzondere Algemene Vergadering van PBO vzw van 18 januari 2013 werd door 
 
 Om deze aandachtspunten beter te kunnen controleren, heeft WFC van PBO vzw besloten om vanaf nu periodiek ontmoetingsformulieren op te vragen van gespeelde ontmoetingen en dit aan beide teams.
 
-Omdat we de wedstrijdleiders willen helpen in hun taak, kan je [hier](/wp-content/uploads/2013/02/C320-Wedstrijdleider.pdf) een beknopte samenvatting vinden van de taken en verplichtingen van wedstrijdleiders tijdens ontmoetingen in de competitie.
+Omdat we de wedstrijdleiders willen helpen in hun taak, kan je hier een beknopte samenvatting vinden van de taken en verplichtingen van wedstrijdleiders tijdens ontmoetingen in de competitie.

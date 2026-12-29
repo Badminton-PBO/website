@@ -6,4 +6,4 @@ excerpt: Na de jeugdcup van Gentse BC, vinden jullie hier al meteen de nieuwe ra
 legacyUrl: /2019/10/13/pbo-jeugdcuptour-ranking-na-gentse-5/
 ---
 
-Na de jeugdcup van Gentse BC, vinden jullie [hier](/wp-content/uploads/2019/10/8.-Ranking-na-Gentse-.pdf) al meteen de nieuwe ranking.
+Na de jeugdcup van Gentse BC, vinden jullie hier al meteen de nieuwe ranking.

@@ -6,7 +6,7 @@ excerpt: De ranking na Dendermondse BC vinden jullie hier.De inschrijvingen voor
 legacyUrl: /2025/11/15/victor-jeugdcuptour-by-pbo-ranking-na-dendermondse-bc/
 ---
 
-De ranking na Dendermondse BC vinden jullie [hier](/wp-content/uploads/2025/11/11.-Jeugdcuptour-2025-ranking-na-Dendermondse-BC.pdf).  
+De ranking na Dendermondse BC vinden jullie hier.  
 De inschrijvingen voor de volgende 2 jeugdcups staan open. Zet ze alvast in jullie agenda!
 
 🏸 **Flee Shuttle Knesselare**  

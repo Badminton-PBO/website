@@ -6,7 +6,7 @@ excerpt: "Na de jeugdcup ontmoeting bij De Mintons, vinden jullie hier de nieuwe
 legacyUrl: /2023/10/08/victor-jeugdcuptour-by-pbo-ranking-na-de-mintons-3/
 ---
 
-Na de jeugdcup ontmoeting bij De Mintons, vinden jullie [hier](/wp-content/uploads/2023/10/06.-Jeugdcuptour-2023-ranking-na-Mintons.pdf) de nieuwe ranking.
+Na de jeugdcup ontmoeting bij De Mintons, vinden jullie hier de nieuwe ranking.
 
 Je kan nog steeds inschrijven voor de volgende jeugdcups, via onderstaande links:
 

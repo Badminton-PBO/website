@@ -18,4 +18,3 @@ Je kan nog inschrijven voor de volgende ontmoetingen van de Jeugdcup:
 
 **Denderleeuw** op zaterdag 18 januari, inschrijven voor enkel kan via [deze link](https://www.badmintonvlaanderen.be/sport/tournament?id=503C515A-E3AA-4755-BA1D-8C8A10E12A95) tem zondag 12 januari.
 
-[![](/wp-content/uploads/2025/01/PK-jeugd-2025.jpeg)](https://www.badmintonvlaanderen.be/sport/tournament?id=7EA01572-1867-448F-9172-14B9AE926FF7)

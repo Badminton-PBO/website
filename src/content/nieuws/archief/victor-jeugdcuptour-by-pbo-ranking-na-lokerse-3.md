@@ -8,7 +8,7 @@ legacyUrl: /2023/10/27/victor-jeugdcuptour-by-pbo-ranking-na-lokerse-3/
 
 Ook op de jeugdcup van Lokerse mochten we jullie talrijk verwelkomen!
 
-De ranking na deze ontmoeting vinden jullie [hier](/wp-content/uploads/2023/10/08.-Jeugdcuptour-2023-ranking-na-Lokerse.pdf).
+De ranking na deze ontmoeting vinden jullie hier.
 
 Je kan momenteel nog inschrijven voor deze jeugdcups:
 

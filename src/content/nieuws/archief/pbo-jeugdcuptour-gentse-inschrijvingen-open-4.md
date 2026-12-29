@@ -6,7 +6,7 @@ excerpt: Op zondag 15 oktober 2017 staat de ontmoeting van de PBO Jeugdcuptour b
 legacyUrl: /2017/08/31/pbo-jeugdcuptour-gentse-inschrijvingen-open-4/
 ---
 
-![02-Gentse](/wp-content/uploads/2017/08/02-Gentse-300x167.jpg)Op zondag 15 oktober 2017 staat de ontmoeting van de PBO Jeugdcuptour bij Gentse op  het programma.
+Op zondag 15 oktober 2017 staat de ontmoeting van de PBO Jeugdcuptour bij Gentse op  het programma.
 
 In sporthal Bourgoyen kunnen onze jeugdspelers die dag opnieuw veel punten verzamelen voor de ranking van 2017.
 

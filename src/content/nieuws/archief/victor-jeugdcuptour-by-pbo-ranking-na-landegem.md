@@ -6,7 +6,7 @@ excerpt: "De ranking na Landegem is opgemaakt en deze vinden jullie hier. Je kan
 legacyUrl: /2025/03/23/victor-jeugdcuptour-by-pbo-ranking-na-landegem/
 ---
 
-De ranking na Landegem is opgemaakt en deze vinden jullie [hier](/wp-content/uploads/2025/03/05.-Jeugdcuptour-2025-ranking-na-Landegem.pdf).
+De ranking na Landegem is opgemaakt en deze vinden jullie hier.
 
 Je kan nog inschrijven voor volgende jeugdcups:
 

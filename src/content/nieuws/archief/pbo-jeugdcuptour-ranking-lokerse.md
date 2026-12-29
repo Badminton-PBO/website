@@ -10,4 +10,4 @@ Afgelopen zondag waren onze jeugdspelers, samen met hun supporters, te gast bij 
 
 Er werd gestreden in enkel en dubbel. Uiteraard telt alleen de beste score van beide disciplines.
 
-De nieuwste ranking kan je alvast [hier](/wp-content/uploads/2017/10/PBO-Jeugdcuptour-2017-na-Lokerse.pdf) terugvinden.
+De nieuwste ranking kan je alvast hier terugvinden.

@@ -12,4 +12,3 @@ Vergeet ook zeker niet in te schrijven voor de jeudcups in 2022. De eerste jeugd
 
 Noteer alvast de data in jullie agenda, je vindt ze op de flyer hieronder en ook op deze [pagina](/jeugd/jeugdcuptour/kalender)
 
-![](/wp-content/uploads/2021/08/IMG-20210715-WA0000.jpg)

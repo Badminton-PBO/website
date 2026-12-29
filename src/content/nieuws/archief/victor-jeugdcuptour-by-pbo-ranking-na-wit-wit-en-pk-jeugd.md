@@ -6,7 +6,7 @@ excerpt: "De ranking na Wit-Wit en PK Jeugd is opgemaakt en deze vinden jullie h
 legacyUrl: /2025/03/11/victor-jeugdcuptour-by-pbo-ranking-na-wit-wit-en-pk-jeugd/
 ---
 
-De ranking na Wit-Wit en PK Jeugd is opgemaakt en deze vinden jullie [hier](/wp-content/uploads/2025/03/04.-Jeugdcuptour-2025-ranking-na-WitWit-en-PK.pdf).
+De ranking na Wit-Wit en PK Jeugd is opgemaakt en deze vinden jullie hier.
 
 Je kan nog inschrijven voor volgende jeugdcups:
 

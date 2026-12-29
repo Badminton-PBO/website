@@ -6,7 +6,7 @@ excerpt: Vanaf maandag 6 februari start de Vlaamse Badmintonliga met een nieuw o
 legacyUrl: /2012/01/25/nieuwe-ledenverwerking-vbl/
 ---
 
-[![](/wp-content/uploads/2011/05/info.png "info")](/wp-content/uploads/2011/05/info.png)Vanaf maandag 6 februari start de Vlaamse Badmintonliga met een nieuw online ledenbeheersysteem. Door de omschakeling naar het nieuwe systeem zullen vanaf dan de gegevens van de club en van de leden door de club zelf beheerd worden. Ook is het mogelijk voor de clubs om diverse overzichten te exporteren.
+Vanaf maandag 6 februari start de Vlaamse Badmintonliga met een nieuw online ledenbeheersysteem. Door de omschakeling naar het nieuwe systeem zullen vanaf dan de gegevens van de club en van de leden door de club zelf beheerd worden. Ook is het mogelijk voor de clubs om diverse overzichten te exporteren.
 
 Door de omschakeling zullen de officiële ledenaccounts ook gekoppeld worden aan de spelersaccounts die nu al op toernooi.nl terug te vinden zijn. Op die manier zullen de spelers enkel nog kunnen inschrijven voor een tornooi met hun officiële account.
 

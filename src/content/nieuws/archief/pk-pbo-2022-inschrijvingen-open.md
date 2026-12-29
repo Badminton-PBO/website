@@ -14,4 +14,4 @@ De enkel reeksen worden gespeeld op zaterdag 5 november met (halve) finales op z
 
 De dubbel wedstrijden worden gespeeld op zaterdag 5 november en gemengd dubbel wedstrijden op zondag 6 november.
 
-De flyer voor dit PK vinden jullie via [deze link](/wp-content/uploads/2022/10/flyer.png).
+De flyer voor dit PK vinden jullie via deze link.

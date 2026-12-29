@@ -6,4 +6,4 @@ excerpt: Badminton Buggenhout organiseert een herfstkamp voor jeugdspelers van 6
 legacyUrl: /2018/09/17/badminton-herfstkamp-in-buggenhout/
 ---
 
-Badminton Buggenhout organiseert een herfstkamp voor jeugdspelers van 6 tot 16 jaar. Dit gaat door van 28 tem 31 oktober. Meer info kan je terugvinden in [deze flyer](/wp-content/uploads/2018/09/Flyer-Herfstkamp-2018.pdf).
+Badminton Buggenhout organiseert een herfstkamp voor jeugdspelers van 6 tot 16 jaar. Dit gaat door van 28 tem 31 oktober. Meer info kan je terugvinden in deze flyer.

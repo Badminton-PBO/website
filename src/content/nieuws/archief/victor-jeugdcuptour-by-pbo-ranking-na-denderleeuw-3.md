@@ -6,7 +6,7 @@ excerpt: "Na de Jeugdcup van Denderleeuw vinden jullie hier de meest recente ran
 legacyUrl: /2024/03/14/victor-jeugdcuptour-by-pbo-ranking-na-denderleeuw-3/
 ---
 
-Na de Jeugdcup van Denderleeuw vinden jullie [hier](/wp-content/uploads/2024/03/02.-Jeugdcuptour-2024-ranking-na-Denderleeuw.pdf) de meest recente ranking. Ook de extra te verdienen punten van het PK Jeugd werden mee opgenomen.
+Na de Jeugdcup van Denderleeuw vinden jullie hier de meest recente ranking. Ook de extra te verdienen punten van het PK Jeugd werden mee opgenomen.
 
 Je kan momenteel inschrijven voor de volgende jeugdcups:
 

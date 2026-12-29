@@ -6,7 +6,7 @@ excerpt: "Op zondag 19 april is de PBO Jeugdcuptour te gast bij BC Latem-De Pint
 legacyUrl: /2020/03/08/pbo-jeugdcuptour-bc-latem-de-pinte-inschrijvingen-open/
 ---
 
-Op zondag 19 april is de PBO Jeugdcuptour te gast bij BC Latem-De Pinte.![](/wp-content/uploads/2020/03/Jeugdcups-2020-wijziging-latem-200x300.jpg)
+Op zondag 19 april is de PBO Jeugdcuptour te gast bij BC Latem-De Pinte.
 
 Je kan er deelnemen in enkel van Minibad tem de U17+U19 reeks.
 

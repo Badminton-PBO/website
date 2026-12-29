@@ -6,6 +6,6 @@ excerpt: Op 16 februari 2012 keurde de Raad van Bestuur van Badminton Vlaanderen
 legacyUrl: /2012/03/09/aangepaste-reglementering-c925-en-c950/
 ---
 
-[![](/wp-content/uploads/2011/05/info.png "info")](/wp-content/uploads/2011/05/info.png)Op 16 februari 2012 keurde de Raad van Bestuur van Badminton Vlaanderen een aanpassing goed van de reglementen C925 (inclusief bijlage) en C950. Concreet wil dit zeggen dat er wijzigingen gebeurd zijn in de vrijheidsregeling van spelers, de formulieren van de transferaanvraag en in de reglementering voor het uitlenen van spelers.
+Op 16 februari 2012 keurde de Raad van Bestuur van Badminton Vlaanderen een aanpassing goed van de reglementen C925 (inclusief bijlage) en C950. Concreet wil dit zeggen dat er wijzigingen gebeurd zijn in de vrijheidsregeling van spelers, de formulieren van de transferaanvraag en in de reglementering voor het uitlenen van spelers.
 
 De aangepaste versie van C925 kan je hier vinden, de bijlage hier en de meest recente versie van de C950 kan je hier vinden.

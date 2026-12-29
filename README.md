@@ -65,7 +65,7 @@ De velden van elk type inhoud staan in `src/content.config.ts`. Het contentmodel
 - Interne links en bestanden uit `public/` gaan altijd door `u('/pad')` uit `src/lib/url.ts`. De testversie draait in een submap, en zonder `u()` breken de links daar.
 - De velden van het beheerscherm staan in `src/lib/cms.ts`, die van de site in `src/content.config.ts`. Pas je het ene aan, pas dan ook het andere aan.
 - Wat van de datum afhangt (de volgende halte, "Inschrijven tot", "Wedstrijden", "Uitslagen") moet ook kloppen als er dagen geen build is. De build zet daarom elke toestand in de HTML en de browser toont die van vandaag. Gebruik daarvoor `Periode.astro`.
-- Pdf's en afbeeldingen van de oude site staan in `public/wp-content/uploads/` op hun oude pad. Zo blijven links van clubs en van Badminton Vlaanderen werken. Verplaats ze niet.
+- In `public/wp-content/uploads/` staan de bestanden van 2026 en de oudere documenten van de vaste pagina's, op hun oude pad. Zo blijven links van clubs en van Badminton Vlaanderen werken. Verplaats ze niet.
 - Na elke wijziging moet `npm run build` slagen. Een halte met een toernooilink maar zonder inschrijfdatum houdt de build tegen, en dan blijft de vorige versie online.
 
 ## Online zetten

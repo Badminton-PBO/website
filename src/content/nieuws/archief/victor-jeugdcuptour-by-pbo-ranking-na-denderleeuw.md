@@ -6,7 +6,7 @@ excerpt: Met bijna 100 deelnemers zat de zaal in Denderleeuw bom-vol, een 130-ta
 legacyUrl: /2022/03/17/victor-jeugdcuptour-by-pbo-ranking-na-denderleeuw/
 ---
 
-Met bijna 100 deelnemers zat de zaal in Denderleeuw bom-vol, een 130-tal spelers verzamelden na de eerste 2 ontmoetingen hun eerste punten voor de eindranking. De tussentijdse ranking vind je [hier](/wp-content/uploads/2022/03/02.-Jeugdcuptour-2022-ranking-na-Denderleeuw.pdf).  
+Met bijna 100 deelnemers zat de zaal in Denderleeuw bom-vol, een 130-tal spelers verzamelden na de eerste 2 ontmoetingen hun eerste punten voor de eindranking. De tussentijdse ranking vind je hier.  
   
 Inschrijven voor Latem kan reeds via [deze link](https://www.badmintonvlaanderen.be/sport/tournament?id=1A31A993-77BA-49E7-A8E4-D0AD99190362) wees er snel bij want de ontmoeting van Denderleeuw zat bijna té vol… en volzet = volzet!  
   

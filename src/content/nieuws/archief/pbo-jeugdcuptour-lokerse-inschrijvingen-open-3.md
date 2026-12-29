@@ -6,7 +6,7 @@ excerpt: Vanaf nu is het mogelijk om in te schrijven voor de derde ontmoeting na
 legacyUrl: /2017/09/14/pbo-jeugdcuptour-lokerse-inschrijvingen-open-3/
 ---
 
-![03-Lokerse](/wp-content/uploads/2017/09/03-Lokerse-300x167.jpg)Vanaf nu is het mogelijk om in te schrijven voor de derde ontmoeting na de grote vakantie van de PBO Jeugdcuptour.
+Vanaf nu is het mogelijk om in te schrijven voor de derde ontmoeting na de grote vakantie van de PBO Jeugdcuptour.
 
 Op zondag 22 oktober 2017 zijn onze jeugdspelers te gast bij de Lokerse Badmintonclub en ze kunnen daar hun kunsten tonen in enkel en dubbel.
 

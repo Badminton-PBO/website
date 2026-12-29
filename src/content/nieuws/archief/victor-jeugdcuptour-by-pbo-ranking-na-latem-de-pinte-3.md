@@ -6,7 +6,7 @@ excerpt: "De ranking na Latem-De Pinte is opgemaakt en deze vinden jullie hier. 
 legacyUrl: /2025/04/09/victor-jeugdcuptour-by-pbo-ranking-na-latem-de-pinte-3/
 ---
 
-De ranking na Latem-De Pinte is opgemaakt en deze vinden jullie [hier](/wp-content/uploads/2025/04/06.-Jeugdcuptour-2025-ranking-na-Latem-De-Pinte.pdf).
+De ranking na Latem-De Pinte is opgemaakt en deze vinden jullie hier.
 
 Je kan nog inschrijven voor volgende jeugdcups:
 

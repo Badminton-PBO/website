@@ -1087,3 +1087,928 @@ in `public/wp-content/uploads/...` en zet de link of afbeelding terug in het ber
 ### nieuws/archief/zomerkamp-vla-bad.md
 
 - link verwijderd: "hier" → `/pbo/wp/wp-content/uploads/2015/04/2015-INFOBRIEF-zomerkamp-Vlabad.docx`
+
+## Uploads van 2011–2025 geschrapt (december 2026)
+
+Deze bestanden staan niet meer in de repo, behalve die waar een vaste pagina naar verwijst. Ze zitten nog in de git-geschiedenis.
+
+### nieuws/archief/2018-staat-deur.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2017/12/Eindejaar-2017-2018-300x167.jpg`
+
+### nieuws/archief/25-uur-badminton-bij-bc-vlabad-voor-de-warmste-week.md
+
+- link verwijderd: "deze flyer" → `/wp-content/uploads/2019/09/Affiche-25uur-badminton-BC-VLABAD.pdf`
+
+### nieuws/archief/2e-editie-badminton-4-life.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2017/11/Flyer01-200x300.jpg`
+- afbeelding verwijderd: `/wp-content/uploads/2017/11/Flyer02-200x300.jpg`
+
+### nieuws/archief/a-kern-selecties.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2011/07/jeugdicon1.png`
+
+### nieuws/archief/aangepaste-reglementering-c925-en-c950.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2011/05/info.png`
+
+### nieuws/archief/actieve-umpires-en-referees-zijn-belangrijk-voor-tornooiorganisaties.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2011/05/cardref.png`
+
+### nieuws/archief/av-13-05-te-st-gillis-dendermonde.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2011/05/info.png`
+
+### nieuws/archief/badminton-en-omnisportkamp-badminton-buggenhout.md
+
+- link verwijderd: "deze flyer" → `/wp-content/uploads/2019/07/Flyer-Badmintonkamp-2019.pdf`
+
+### nieuws/archief/badminton-herfstkamp-in-buggenhout.md
+
+- link verwijderd: "deze flyer" → `/wp-content/uploads/2018/09/Flyer-Herfstkamp-2018.pdf`
+
+### nieuws/archief/badminton-oost-vlaanderen-playoffs-12-mei-2012.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2012/04/playoffs.png`
+
+### nieuws/archief/badminton-opnieuw-toegelaten-vanaf-08-06.md
+
+- link verwijderd: "deze link" → `/wp-content/uploads/2020/06/Protocol-COVID-19-badminton.pdf`
+
+### nieuws/archief/badminton-sporttak-in-de-kijker-2012.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2012/02/BadmintonMedium.jpg`
+- afbeelding verwijderd: `/wp-content/uploads/2012/02/Bloso_mascotte_HR-aangepast.png`
+
+### nieuws/archief/badminton-the-picture.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2017/11/Deze-Week-Badminton-O-VL-11-2017-300x182.png`
+- link verwijderd: "hier" → `/wp-content/uploads/2017/11/Deze-Week-Badminton-O-VL-11-2017.png`
+
+### nieuws/archief/badminton-vlaanderen-op-toernooi-nl.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2012/02/Badminton-Vlaanderen-270-breed.png`
+
+### nieuws/archief/badmintonbasics-actieve-fun-omgeving.md
+
+- link verwijderd: "deze flyer" → `/wp-content/uploads/2017/12/Bijscholing-Getsmartandfit_Badmintonbasics.pdf`
+
+### nieuws/archief/badmintonkamp-badminton-buggenhout.md
+
+- link verwijderd: "deze flyer" → `/wp-content/uploads/2017/06/Flyer-Badmintonkamp-2017.pdf`
+
+### nieuws/archief/bijscholing-blessurebehandeling-jeugdspelers-workshop.md
+
+- link verwijderd: "deze flyer" → `/wp-content/uploads/2017/10/Bijscholing-2017-badminton-Buggenhout.pdf`
+
+### nieuws/archief/bijscholing-core-stability-in-buggenhout.md
+
+- link verwijderd: "deze flyer" → `/wp-content/uploads/2018/10/Bijscholing-2018.pdf`
+
+### nieuws/archief/bijscholing-en-training-leonard-van-velzen.md
+
+- link verwijderd: "deze folder" → `/wp-content/uploads/2016/10/Bijscholing-en-training-Van-Velzen.docx`
+
+### nieuws/archief/bijscholing-g-badminton-op-299.md
+
+- link verwijderd: "deze flyer" → `/wp-content/uploads/2017/08/gbad_bijscholing4.pdf`
+
+### nieuws/archief/bijscholing-get-fit-2-badminton-herinnering.md
+
+- link verwijderd: "deze flyer" → `/wp-content/uploads/2017/12/Aankondiging-bijscholingen-Get-Fit-2-Sport.pdf`
+
+### nieuws/archief/bijscholing-get-fit-2-badminton.md
+
+- link verwijderd: "deze flyer" → `/wp-content/uploads/2017/12/Aankondiging-bijscholingen-Get-Fit-2-Sport.pdf`
+
+### nieuws/archief/bijscholing-groepstrainingen-individualiseren.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2011/05/info.png`
+
+### nieuws/archief/bijscholing-slagtechniek-badminton-buggenhout.md
+
+- link verwijderd: "deze flyer" → `/wp-content/uploads/2019/11/Bijscholing-2019.pdf`
+
+### nieuws/archief/bijscholing-trainers.md
+
+- link verwijderd: "deze flyer" → `/wp-content/uploads/2017/07/PPL_BijschTrainers_2017_A53314.pdf`
+
+### nieuws/archief/classificatie-g-badmintonners.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2011/05/info.png`
+
+### nieuws/archief/clinic-positief-coachen-in-gent.md
+
+- link verwijderd: "flyer" → `/wp-content/uploads/2018/11/PPL_Coachen_Flyer_A4_2018.pdf`
+
+### nieuws/archief/eindranking-yyc-tornooien.md
+
+- link verwijderd: "klik hier" → `/wp-content/uploads/2012/05/YYC-13.xls`
+- link verwijderd: "klik hier" → `/wp-content/uploads/2012/05/YYC-15-.xls`
+
+### nieuws/archief/g-badminton-klaar-voor-de-start.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2012/02/BadmintonMedium.jpg`
+
+### nieuws/archief/gratis-training-recreanten.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2011/05/info.png`
+
+### nieuws/archief/herfstkamp-badminton-buggenhout.md
+
+- link verwijderd: "deze flyer" → `/wp-content/uploads/2021/09/Herfstkamp-Buggenhout.png`
+
+### nieuws/archief/herfststage-drive-bc.md
+
+- link verwijderd: "deze flyer" → `/wp-content/uploads/2019/10/Drive-BC-Herfst-stage.pdf`
+
+### nieuws/archief/initiatiecursus-badminton-dendermonde.md
+
+- link verwijderd: "bijlage 1" → `/wp-content/uploads/2021/08/Initiatiecursus-september-2021-verstandelijke-beperking.pdf`
+- link verwijderd: "bijlage 2" → `/wp-content/uploads/2021/08/Initiatiecursus-september-2021-rolstoel-.pdf`
+
+### nieuws/archief/internationaal-jeugdtornooi-bc-polderbos.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2011/07/jeugdicon.png`
+
+### nieuws/archief/internationaal-tornooi-bc-beveren.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2011/05/info.png`
+
+### nieuws/archief/ipjo-2012-het-resultaat.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2012/02/IPJO-2012-uitslagen.xls`
+
+### nieuws/archief/ipjo-2019.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2019/05/20190519_164059-300x225.jpg`
+- afbeelding verwijderd: `/wp-content/uploads/2019/05/CIMG8478-300x225.jpg`
+
+### nieuws/archief/jeugdbadminton.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2011/05/info.png`
+
+### nieuws/archief/jeugdcup-einde-seizoen.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2011/07/jeugdicon1.png`
+
+### nieuws/archief/kartingcompetitie-vlaamse-badmintonclubs.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2016/07/Snelste-badmintonclub-204x300.jpg`
+
+### nieuws/archief/kerststage-lokerse-badmintonschool.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2022/10/kerststage2023-affiche-724x1024-1.png`
+- link verwijderd: "deze flyer" → `/wp-content/uploads/2022/10/Kerststage-2023-3-tem-5-januari.pdf`
+
+### nieuws/archief/klassementswijzigingen-25052011.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2011/05/klassementicon.png`
+
+### nieuws/archief/krokusstage-badminton-bc-polderbos.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2011/07/jeugdicon1.png`
+
+### nieuws/archief/kwaliteitsvolle-organisatie-provinciale-competitie.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2013/02/C320-Wedstrijdleider.pdf`
+
+### nieuws/archief/ledenbeheer-badminton-vlaanderen-2.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2011/05/info.png`
+
+### nieuws/archief/ledenbeheer-badminton-vlaanderen.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2012/02/Badminton-Vlaanderen-270-breed.png`
+
+### nieuws/archief/logingegevens-toernooi-nl.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2011/05/info.png`
+
+### nieuws/archief/mooie-resultaten-pbo-jeugd-in-luxemburg.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2022/10/groep3.jpg`
+
+### nieuws/archief/mooie-resultaten-pbo-jeugd-op-toernooi-hem-badminton.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2022/02/IMG-20220221-WA0000.jpg`
+- afbeelding verwijderd: `/wp-content/uploads/2022/02/274235294_10224274088831752_3189398252867237632_n.jpg`
+
+### nieuws/archief/nascholing-videofeedback-19-februari-2012.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2011/05/info.png`
+
+### nieuws/archief/nationaal-kwalificatietornooi-buggenhout.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2011/05/info.png`
+
+### nieuws/archief/nieuwe-kledij-umpires-beschikbaar.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2011/05/cardref.png`
+
+### nieuws/archief/nieuwe-ledenverwerking-vbl.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2011/05/info.png`
+
+### nieuws/archief/nieuwe-ranking-youth-cup.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2011/07/jeugdicon1.png`
+
+### nieuws/archief/opleiding-referee.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2011/05/cardref.png`
+- link verwijderd: "dit formulier" → `/wp-content/uploads/2012/04/REF-OPLEIDING-2012-GRAAD-1-UITNODIGING.doc`
+
+### nieuws/archief/opleiding-umpires-badminton-vlaanderen.md
+
+- link verwijderd: "dit document" → `/wp-content/uploads/2016/01/OPLEIDING-KANDIDAAT-UMPIRES.doc`
+
+### nieuws/archief/opleiding-wedstrijdleiders.md
+
+- link verwijderd: "deze link" → `/wp-content/uploads/2012/10/WL-DEC-2012-PROCEDURE.doc`
+
+### nieuws/archief/paastornooi-sentse-badminton.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2018/02/A4_Paastornooi-212x300.jpg`
+
+### nieuws/archief/pal-des-plumes.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2017/09/Bal-des-Plumes-224x300.jpg`
+
+### nieuws/archief/pbo-jeugcuptour-2020-ranking-na-vlabad.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2020/01/1.-Jeugdcuptour-2020-na-vlabad.pdf`
+
+### nieuws/archief/pbo-jeugdcuptour-2016-ranking-na-gentse.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2016/09/Ranking-na-Gentse.pdf`
+
+### nieuws/archief/pbo-jeugdcuptour-2017-eindstand.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2017/12/06-Einduitslag-2017-300x167.jpg`
+
+### nieuws/archief/pbo-jeugdcuptour-2017-vla-bad-inschrijvingen-open.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2016/11/08-VLABAD-300x167.jpg`
+
+### nieuws/archief/pbo-jeugdcuptour-2018-inschrijvingen-aalsterse-nu-open.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2018/02/11-Aalsterse-300x167.jpg`
+
+### nieuws/archief/pbo-jeugdcuptour-2018-inschrijvingen-drive-nu-open.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2017/11/07-Drive-300x167.jpg`
+
+### nieuws/archief/pbo-jeugdcuptour-2018-inschrijvingen-vla-bad-nu-open.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2017/11/08-VLA-BAD-300x167.jpg`
+
+### nieuws/archief/pbo-jeugdcuptour-2018-inschrijvingen-wit-wit-nu-open.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2018/01/09-Wit-Wit-300x167.jpg`
+
+### nieuws/archief/pbo-jeugdcuptour-2018-ranking-denderleeuw.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2018/03/04-Ranking-na-Denderleeuw.pdf`
+
+### nieuws/archief/pbo-jeugdcuptour-2018-ranking-drive.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2018/01/01-Ranking-na-Drive.pdf`
+
+### nieuws/archief/pbo-jeugdcuptour-2018-vla-bad.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2017/11/08-VLA-BAD-300x167.jpg`
+
+### nieuws/archief/pbo-jeugdcuptour-2019-eindranking.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2019/12/Jeugdcups-enkel-2020-200x300.jpg`
+
+### nieuws/archief/pbo-jeugdcuptour-2020-ranking-na-denderleeuw.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2020/03/3.-Jeugdcuptour-2020-na-Denderleeuw.pdf`
+
+### nieuws/archief/pbo-jeugdcuptour-2020-ranking-na-wit-wit-ronse.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2020/03/2.-Jeugdcuptour-2020-na-Ronse.pdf`
+
+### nieuws/archief/pbo-jeugdcuptour-badminton-buggenhout-inschrijvingen-open-2.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2017/11/05-Buggenhout-300x167.jpg`
+
+### nieuws/archief/pbo-jeugdcuptour-bc-latem-de-pinte-inschrijvingen-open.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2020/03/Jeugdcups-2020-wijziging-latem-200x300.jpg`
+
+### nieuws/archief/pbo-jeugdcuptour-bc-oudegem-inschrijvingen-open.md
+
+- link verwijderd: "deze flyer" → `/wp-content/uploads/2019/10/Jeugdcup-Oudegem.jpg`
+
+### nieuws/archief/pbo-jeugdcuptour-de-wallabies-inschrijvingen-open-3.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2016/10/05-De-Wallabies-300x167.jpg`
+
+### nieuws/archief/pbo-jeugdcuptour-einduitslag-2016.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2016/11/06-Einduitslag-2016-300x167.jpg`
+
+### nieuws/archief/pbo-jeugdcuptour-gentse-inschrijvingen-open-4.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2017/08/02-Gentse-300x167.jpg`
+
+### nieuws/archief/pbo-jeugdcuptour-inschrijvingen-drive-nu-open.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2017/02/10-Drive-300x167.jpg`
+
+### nieuws/archief/pbo-jeugdcuptour-inschrijvingen-latem-de-pinte-nu-open.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2016/11/07-Latem-De-Pinte-300x167.jpg`
+
+### nieuws/archief/pbo-jeugdcuptour-inschrijvingen-lokerse-open.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2016/09/04-Lokerse-300x167.jpg`
+
+### nieuws/archief/pbo-jeugdcuptour-inschrijvingen-pluimplukkers-open-2.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2017/04/12-Pluimplukkers-300x167.jpg`
+
+### nieuws/archief/pbo-jeugdcuptour-inschrijvingen-wit-wit-open.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2017/01/09-Wit-Wit-300x167.jpg`
+
+### nieuws/archief/pbo-jeugdcuptour-latem-pinte-inschrijvingen-nu-open.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2018/02/15-Latem-De-Pinte-300x167.jpg`
+
+### nieuws/archief/pbo-jeugdcuptour-lokerse-inschrijvingen-open-3.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2017/09/03-Lokerse-300x167.jpg`
+
+### nieuws/archief/pbo-jeugdcuptour-mintons-inschrijvingen-open.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2017/08/01-De-Mintons-300x167.jpg`
+
+### nieuws/archief/pbo-jeugdcuptour-pluimplukkers-inschrijvingen-open.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2018/04/13-Pluimplukkers-300x167.jpg`
+
+### nieuws/archief/pbo-jeugdcuptour-ranking-aalsterse.md
+
+- link verwijderd: "Hier" → `/wp-content/uploads/2018/04/05-Ranking-na-Aalsterse.pdf`
+
+### nieuws/archief/pbo-jeugdcuptour-ranking-badmintonclub-latem-pinte-2.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2018/05/07-Ranking-na-Latem-De-Pinte.pdf`
+
+### nieuws/archief/pbo-jeugdcuptour-ranking-badmintonclub-latem-pinte.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2017/01/Ranking-na-Latem-De-Pinte.pdf`
+
+### nieuws/archief/pbo-jeugdcuptour-ranking-drive.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2017/03/PBO-Jeugdcuptour-2017-Ranking-na-Drive.pdf`
+
+### nieuws/archief/pbo-jeugdcuptour-ranking-gentse.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2017/10/PBO-Jeugdcuptour-2017-na-Gentse.pdf`
+
+### nieuws/archief/pbo-jeugdcuptour-ranking-lokerse.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2017/10/PBO-Jeugdcuptour-2017-na-Lokerse.pdf`
+
+### nieuws/archief/pbo-jeugdcuptour-ranking-mintons.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2017/09/PBO-Jeugdcuptour-2017-na-De-Mintons.pdf`
+
+### nieuws/archief/pbo-jeugdcuptour-ranking-na-badminton-buggenhout-2.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2016/09/Ranking-na-Badminton-Buggenhout.pdf`
+
+### nieuws/archief/pbo-jeugdcuptour-ranking-na-de-mintons-5.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2016/09/Ranking-na-De-Mintons.pdf`
+
+### nieuws/archief/pbo-jeugdcuptour-ranking-na-de-mintons-6.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2018/09/09-Ranking-na-de-Mintons.pdf`
+
+### nieuws/archief/pbo-jeugdcuptour-ranking-na-de-mintons-7.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2019/09/7.-Ranking-na-De-mintons-2019.pdf`
+
+### nieuws/archief/pbo-jeugdcuptour-ranking-na-de-pluimplukkers.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2019/05/6.-Ranking-na-Pluimplukkers-2019a.pdf`
+
+### nieuws/archief/pbo-jeugdcuptour-ranking-na-denderleeuw.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2019/04/4.-Ranking-na-Denderleeuw2019.pdf`
+
+### nieuws/archief/pbo-jeugdcuptour-ranking-na-drive-3.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2019/02/2.-Ranking-na-Drive2019.pdf`
+
+### nieuws/archief/pbo-jeugdcuptour-ranking-na-gentse-4.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2018/10/11-Ranking-na-Gentse-1.pdf`
+
+### nieuws/archief/pbo-jeugdcuptour-ranking-na-gentse-5.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2019/10/8.-Ranking-na-Gentse-.pdf`
+
+### nieuws/archief/pbo-jeugdcuptour-ranking-na-latem-de-pinte-4.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2019/05/5.-Ranking-na-Latem-de-Pinte-2019a.pdf`
+
+### nieuws/archief/pbo-jeugdcuptour-ranking-na-lokerse-4.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2016/10/Ranking-na-Lokerse.pdf`
+
+### nieuws/archief/pbo-jeugdcuptour-ranking-na-lokerse-5.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2018/10/12-Ranking-na-Lokerse.pdf`
+
+### nieuws/archief/pbo-jeugdcuptour-ranking-na-lokerse-6.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2019/10/9.-Ranking-na-Lokerse.pdf`
+
+### nieuws/archief/pbo-jeugdcuptour-ranking-na-oudegem.md
+
+- link verwijderd: "link" → `/wp-content/uploads/2019/11/10.-Ranking-na-Oudegem.pdf`
+
+### nieuws/archief/pbo-jeugdcuptour-ranking-na-temse-4.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2019/03/3.-Ranking-na-Temse-2019.pdf`
+
+### nieuws/archief/pbo-jeugdcuptour-ranking-na-vlabad.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2019/01/1.-Ranking-na-Vlabad-2019.pdf`
+
+### nieuws/archief/pbo-jeugdcuptour-ranking-na-wit-wit-3.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2018/09/10-Ranking-na-Wit-wit.pdf`
+
+### nieuws/archief/pbo-jeugdcuptour-ranking-pluimplukkers-2.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2018/05/08-Ranking-na-de-Pluimplukkers.pdf`
+
+### nieuws/archief/pbo-jeugdcuptour-ranking-pluimplukkers.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2017/05/06-PBO-Jeugdcuptour-2017-Ranking-na-Pluimplukkers.pdf`
+
+### nieuws/archief/pbo-jeugdcuptour-ranking-temse-2.md
+
+- link verwijderd: "Dit" → `/wp-content/uploads/2018/04/06-Ranking-na-Temse.pdf`
+
+### nieuws/archief/pbo-jeugdcuptour-ranking-temse.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2017/04/PBO-Jeugdcuptour-2017-Ranking-na-Temse.pdf`
+
+### nieuws/archief/pbo-jeugdcuptour-ranking-vla-bad-2.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2018/02/02-Raking-na-VLA-BAD.pdf`
+
+### nieuws/archief/pbo-jeugdcuptour-ranking-vla-bad.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2017/01/PBO-Jeugdcuptour-2017-Ranking-na-VLA-BAD.pdf`
+
+### nieuws/archief/pbo-jeugdcuptour-ranking-wallabies.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2017/11/PBO-Jeugdcuptour-2017-na-De-Wallabies.pdf`
+
+### nieuws/archief/pbo-jeugdcuptour-ranking-wit-wit-2.md
+
+- link verwijderd: "Hier" → `/wp-content/uploads/2018/03/03-Ranking-na-Wit-Wit.pdf`
+
+### nieuws/archief/pbo-jeugdcuptour-ranking-wit-wit.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2017/02/PBO-Jeugdcuptour-2017-Ranking-na-Wit-Wit.pdf`
+
+### nieuws/archief/pbo-jeugdcuptour-temse-inschrijvingen-nu-open-2.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2017/02/11-Temse-300x167.jpg`
+
+### nieuws/archief/pbo-jeugdcuptour-temse-inschrijvingen-open-4.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2018/02/12-Temse-300x167.jpg`
+
+### nieuws/archief/pbo-jeugdcuptour-wallabies-inschrijvingen-open.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2017/10/04-De-Wallabies-300x167.jpg`
+
+### nieuws/archief/pbo-jeugdcuptour-witwit-inschrijven-tot-zondag-26-9.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2018/08/02-Wit-Wit-300x167.jpg`
+
+### nieuws/archief/pbo-verlengt-sponsoring-met-badmintonplanet.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2016/10/Badmintonplanet.be-250.jpg`
+
+### nieuws/archief/pk-jeugd-en-veteranen-2018-inschrijvingen-open.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2018/01/Banner-Jeugd-en-veteranen-2018-inschrijven-300x163.jpg`
+
+### nieuws/archief/pk-jeugd-en-veteranen-2019-inschrijvingen-open.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2018/10/BCDanlie-300x120.png`
+- afbeelding verwijderd: `/wp-content/uploads/2011/05/LOGOKLEU-300x238.jpg`
+
+### nieuws/archief/pk-jeugd-en-veteranen-2020-inschrijvingen-open.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2019/12/logo-300x94.png`
+- afbeelding verwijderd: `/wp-content/uploads/2011/05/LOGOKLEU-300x238.jpg`
+
+### nieuws/archief/pk-pbo-2018-meer-info.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2018/10/DigitaleFolderPK2018.22-300x225.jpg`
+
+### nieuws/archief/pk-pbo-2021-inschrijvingen-open.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2021/10/PK-PBO-2021.jpg`
+
+### nieuws/archief/pk-pbo-2022-inschrijvingen-open.md
+
+- link verwijderd: "deze link" → `/wp-content/uploads/2022/10/flyer.png`
+
+### nieuws/archief/pk-pbo-2022-praktische-mededelingen.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2022/11/Parkeermogelijkheden-rond-sporthal-Nevele-scaled.jpg`
+- link verwijderd: "in bijlage" → `/wp-content/uploads/2022/11/Parkeermogelijkheden-rond-sporthal-Nevele-scaled.jpg`
+
+### nieuws/archief/pk-pbo-2023-inschrijvingen-open.md
+
+- link verwijderd: "deze link" → `/wp-content/uploads/2023/10/Provinciaal.pdf`
+
+### nieuws/archief/pk-pbo-2024-stekene-inschrijvingen-open.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2024/10/PK-2024-Stekene.png`
+
+### nieuws/archief/pk-pbo-2025-maldegem.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2025/10/PK2025-flyer-819x1024.png`
+
+### nieuws/archief/pk-pbo-inschrijvingen-open.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2016/10/Banner-PK-inschrijven-300x167.jpg`
+
+### nieuws/archief/pk-pbo-jeugd-en-veteranen-2025-inschrijvingen-open.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2025/01/PK-jeugd-2025.jpeg`
+
+### nieuws/archief/pk-pbo-reminder.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2016/10/Banner-PK-inschrijven-300x167.jpg`
+
+### nieuws/archief/pk-pbo-vzw-inschrijvingen-open-vanaf-229.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2017/09/Banner-inschrijving-300x166.jpg`
+
+### nieuws/archief/planning-pbo-jeugdcuptour-2020-2021.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2020/05/PBO-Jeugdcuptour-2020-2021-300x114.png`
+
+### nieuws/archief/provinciaal-kampioenschap-2018-inschrijven-tot-en-met-19-oktober.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2018/10/Logo-Landegem1-277x300.png`
+
+### nieuws/archief/ranking-jeugdcup-na-de-mintons-online.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2011/07/jeugdicon1.png`
+
+### nieuws/archief/ranking-jeugdcup-na-latem-online.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2011/07/jeugdicon1.png`
+
+### nieuws/archief/ranking-jeugdcup-na-lokerse.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2011/07/jeugdicon1.png`
+
+### nieuws/archief/ranking-jeugdcup-na-temse-online.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2011/07/jeugdicon1.png`
+
+### nieuws/archief/ranking-jeugdcup-na-wit-wit-online.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2011/07/jeugdicon1.png`
+
+### nieuws/archief/ranking-youth-cup-na-polderbos-online.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2011/07/jeugdicon1.png`
+
+### nieuws/archief/ranking-youth-cup-online.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2011/07/jeugdicon1.png`
+
+### nieuws/archief/recreantenontmoeting-badmintonclub-hoge-wal.md
+
+- link verwijderd: "deze flyer" → `/wp-content/uploads/2018/03/Flyer.pdf`
+
+### nieuws/archief/recreantenontmoeting-bc-stekene-2.md
+
+- link verwijderd: "deze flyer" → `/wp-content/uploads/2017/10/Open-recreantentornooi-BC-Stekene-26-november-2017.docx`
+
+### nieuws/archief/recreantenontmoeting-bc-stekene.md
+
+- link verwijderd: "deze flyer" → `/wp-content/uploads/2016/11/Open-recreantentornooi-BC-Stekene-27-november-2016.docx`
+
+### nieuws/archief/recreantentornooi-bc-smash-appels-op-29-september.md
+
+- link verwijderd: "deze flyer" → `/wp-content/uploads/2019/08/2019-09-29-Appels.pdf`
+
+### nieuws/archief/rol-van-de-wedstrijdleider.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2013/11/C-320-ROL-VAN-DE-WEDSTRIJDLEIDER-..doc`
+
+### nieuws/archief/sportvoeding-bij-jeugdspelers.md
+
+- link verwijderd: "deze flyer" → `/wp-content/uploads/2016/11/Bijscholing-Badminton-Buggenhout-22-nov-2016.pdf`
+
+### nieuws/archief/start-seizoen-pbo-2025-woord-van-de-voorzitter.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2025/10/YBI-2025-1024x768.jpg`
+
+### nieuws/archief/svs-van-start-in-ovl-data-instuiven-online.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2011/09/image001.png`
+
+### nieuws/archief/toptraining-in-sint-laureins.md
+
+- link verwijderd: "deze flyer" → `/wp-content/uploads/2018/08/Flyer-Leonard-KLASseBAD-3punt0-FB-versie.docx`
+
+### nieuws/archief/trainen-bij-pbo-vzw-gratis-in-september.md
+
+- link verwijderd: "klik hier" → `/wp-content/uploads/2013/08/PJW-PBO-13-14-OPSTART-SEPT-13-WEKEL-TR-WBEKE-SUPPL-TR-D.doc`
+
+### nieuws/archief/vacatures-pbo-vzw.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2017/12/Banner-vacatures-300x168.jpg`
+
+### nieuws/archief/victor-jeugcuptour-by-pbo-ranking-na-dendermondse.md
+
+- link verwijderd: "In bijlage" → `/wp-content/uploads/2022/11/09.-Jeugdcuptour-2022-ranking-na-Dendermondse-BC.pdf`
+
+### nieuws/archief/victor-jeugcuptour-by-pbo-ranking-na-flee-shuttle.md
+
+- link verwijderd: "In bijlage" → `/wp-content/uploads/2022/12/10.-Jeugdcuptour-2022-ranking-na-Flee-Shuttle.pdf`
+
+### nieuws/archief/victor-jeugcuptour-by-pbo-ranking-na-gentse.md
+
+- link verwijderd: "In bijlage" → `/wp-content/uploads/2022/10/07.-Jeugdcuptour-2022-ranking-na-Gentse-bc.pdf`
+
+### nieuws/archief/victor-jeugdcup-by-pbo-eindranking-2021.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2021/08/IMG-20210715-WA0000.jpg`
+
+### nieuws/archief/victor-jeugdcup-by-pbo-ranking-na-latem-de-pinte.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2024/04/03.-Jeugdcuptour-2024-ranking-na-Latem-De-Pinte.pdf`
+
+### nieuws/archief/victor-jeugdcup-by-pbo-ranking-na-temse.md
+
+- link verwijderd: "hier bekijken" → `/wp-content/uploads/2024/05/04.-Jeugdcuptour-2024-ranking-na-Temse_n.pdf`
+
+### nieuws/archief/victor-jeugdcuptour-by-pbo-eindranking-2025.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2025/08/eindresultaat-flyer2526.png`
+
+### nieuws/archief/victor-jeugdcuptour-by-pbo-gentse-bc-en-lokerse-bc-inschrijvingen-open-2.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2024/09/Doc8.pdf`
+
+### nieuws/archief/victor-jeugdcuptour-by-pbo-kalender-online-victor-jeugdcup-de-mintons.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2021/08/IMG-20210715-WA0000.jpg`
+
+### nieuws/archief/victor-jeugdcuptour-by-pbo-ranking-na-bc-denderleeuw.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2025/08/eindresultaat-flyer2526.png`
+
+### nieuws/archief/victor-jeugdcuptour-by-pbo-ranking-na-bc-landegem.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2025/08/eindresultaat-flyer2526.png`
+
+### nieuws/archief/victor-jeugdcuptour-by-pbo-ranking-na-bc-temse.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2025/08/eindresultaat-flyer2526.png`
+
+### nieuws/archief/victor-jeugdcuptour-by-pbo-ranking-na-de-mintons-2.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2022/09/06.-Jeugdcuptour-2022-ranking-na-De-Mintons.pdf`
+
+### nieuws/archief/victor-jeugdcuptour-by-pbo-ranking-na-de-mintons-3.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2023/10/06.-Jeugdcuptour-2023-ranking-na-Mintons.pdf`
+
+### nieuws/archief/victor-jeugdcuptour-by-pbo-ranking-na-de-mintons-4.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2024/10/06.-Jeugdcuptour-2024-ranking-na-Mintons.pdf`
+- link verwijderd: "hier" → `/wp-content/uploads/2024/09/Reglement-Jeugdcup-2024.pdf`
+
+### nieuws/archief/victor-jeugdcuptour-by-pbo-ranking-na-de-mintons-5.md
+
+- link verwijderd: "kijkje" → `/wp-content/uploads/2025/08/eindresultaat-flyer2526.png`
+- link verwijderd: "hier" → `/wp-content/uploads/2025/09/08.-Jeugdcuptour-2025-ranking-na-de-Mintons.pdf`
+
+### nieuws/archief/victor-jeugdcuptour-by-pbo-ranking-na-de-mintons.md
+
+- link verwijderd: "deze link" → `/wp-content/uploads/2021/09/2021-Victor-Jeugdcuptour-by-PBO-ra_nking-De-Mintons.pdf`
+
+### nieuws/archief/victor-jeugdcuptour-by-pbo-ranking-na-de-pluimplukkers.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2025/05/07.-Jeugdcuptour-2025-ranking-na-De-Pluimplukkers.pdf`
+
+### nieuws/archief/victor-jeugdcuptour-by-pbo-ranking-na-denderleeuw-2.md
+
+- link verwijderd: "vind je hier" → `/wp-content/uploads/2023/03/02.-Jeugdcuptour-2023-ranking-na-Denderleeuw.pdf`
+
+### nieuws/archief/victor-jeugdcuptour-by-pbo-ranking-na-denderleeuw-3.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2024/03/02.-Jeugdcuptour-2024-ranking-na-Denderleeuw.pdf`
+
+### nieuws/archief/victor-jeugdcuptour-by-pbo-ranking-na-denderleeuw-4.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2025/01/02.-Jeugdcuptour-2025-ranking-na-Denderleeuw.pdf`
+
+### nieuws/archief/victor-jeugdcuptour-by-pbo-ranking-na-denderleeuw.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2022/03/02.-Jeugdcuptour-2022-ranking-na-Denderleeuw.pdf`
+
+### nieuws/archief/victor-jeugdcuptour-by-pbo-ranking-na-dendermondse-2.md
+
+- link verwijderd: "hier." → `/wp-content/uploads/2023/11/09.-Jeugdcuptour-2023-ranking-na-Dendermondse.pdf`
+
+### nieuws/archief/victor-jeugdcuptour-by-pbo-ranking-na-dendermondse-3.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2024/11/09.-Jeugdcuptour-2024-ranking-na-Dendermondse.pdf`
+- link verwijderd: "hier" → `/wp-content/uploads/2024/09/Doc8.pdf`
+
+### nieuws/archief/victor-jeugdcuptour-by-pbo-ranking-na-dendermondse-bc.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2025/11/11.-Jeugdcuptour-2025-ranking-na-Dendermondse-BC.pdf`
+
+### nieuws/archief/victor-jeugdcuptour-by-pbo-ranking-na-dendermondse.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2021/11/2021-Victor-Jeugdcuptour-by-PBO-ranking-Dendermondse-BC.pdf`
+
+### nieuws/archief/victor-jeugdcuptour-by-pbo-ranking-na-flee-shuttle-2.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2023/11/10.-Jeugdcuptour-2023-ranking-na-Flee-Shuttle.pdf`
+
+### nieuws/archief/victor-jeugdcuptour-by-pbo-ranking-na-flee-shuttle-3.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2024/12/10.-Jeugdcuptour-2024-ranking-na-Flee-Shuttle2.pdf`
+
+### nieuws/archief/victor-jeugdcuptour-by-pbo-ranking-na-flee-shuttle-4.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2025/12/12.-Jeugdcuptour-2025-ranking-na-Flee-shuttle.pdf`
+
+### nieuws/archief/victor-jeugdcuptour-by-pbo-ranking-na-flee-shuttle.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2021/11/2021-Victor-Jeugdcuptour-by-PBO-ranking-Flee-Shuttle-BK.pdf`
+
+### nieuws/archief/victor-jeugdcuptour-by-pbo-ranking-na-gentse-2.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2023/10/07.-Jeugdcuptour-2023-ranking-na-Gentse.pdf`
+
+### nieuws/archief/victor-jeugdcuptour-by-pbo-ranking-na-gentse-3.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2024/10/07.-Jeugdcuptour-2024-ranking-na-Gentse.pdf`
+- link verwijderd: "hier" → `/wp-content/uploads/2024/09/Doc8.pdf`
+
+### nieuws/archief/victor-jeugdcuptour-by-pbo-ranking-na-gentse-bc.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2025/10/09.-Jeugdcuptour-2025-ranking-na-Gentse-BC.pdf`
+
+### nieuws/archief/victor-jeugdcuptour-by-pbo-ranking-na-gentse.md
+
+- link verwijderd: "deze link" → `/wp-content/uploads/2021/10/2021-Victor-Jeugdcuptour-by-PBO-ranking-Genste-bc-correctie-minibad.pdf`
+
+### nieuws/archief/victor-jeugdcuptour-by-pbo-ranking-na-landegem.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2025/03/05.-Jeugdcuptour-2025-ranking-na-Landegem.pdf`
+
+### nieuws/archief/victor-jeugdcuptour-by-pbo-ranking-na-latem-de-pinte-2.md
+
+- link verwijderd: "vind je hier." → `/wp-content/uploads/2023/05/03.-Jeugdcuptour-2023-ranking-na-Latem-De-Pinte.pdf`
+
+### nieuws/archief/victor-jeugdcuptour-by-pbo-ranking-na-latem-de-pinte-3.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2025/04/06.-Jeugdcuptour-2025-ranking-na-Latem-De-Pinte.pdf`
+
+### nieuws/archief/victor-jeugdcuptour-by-pbo-ranking-na-latem-de-pinte-4.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2025/08/eindresultaat-flyer2526.png`
+
+### nieuws/archief/victor-jeugdcuptour-by-pbo-ranking-na-latem-de-pinte.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2022/05/logo-stad-Gent.png`
+- link verwijderd: "deze link" → `/wp-content/uploads/2022/05/03.-Jeugdcuptour-2022-ranking-na-Latem-De-Pinte.pdf`
+
+### nieuws/archief/victor-jeugdcuptour-by-pbo-ranking-na-lokerse-2.md
+
+- link verwijderd: "In bijlage" → `/wp-content/uploads/2022/10/08.-Jeugdcuptour-2022-ranking-na-Lokerse-BCbis.pdf`
+
+### nieuws/archief/victor-jeugdcuptour-by-pbo-ranking-na-lokerse-3.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2023/10/08.-Jeugdcuptour-2023-ranking-na-Lokerse.pdf`
+
+### nieuws/archief/victor-jeugdcuptour-by-pbo-ranking-na-lokerse-4.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2024/11/08.-Jeugdcuptour-2024-ranking-na-Lokerse.pdf`
+- link verwijderd: "hier" → `/wp-content/uploads/2024/09/Doc8.pdf`
+
+### nieuws/archief/victor-jeugdcuptour-by-pbo-ranking-na-lokerse-bc.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2025/10/10.-Jeugdcuptour-2025-ranking-na-Lokerse-BC-.pdf`
+
+### nieuws/archief/victor-jeugdcuptour-by-pbo-ranking-na-lokerse.md
+
+- link verwijderd: "deze link" → `/wp-content/uploads/2021/10/2021-Victor-Jeugdcuptour-by-PBO-ranking-Lokerse-BC.pdf`
+
+### nieuws/archief/victor-jeugdcuptour-by-pbo-ranking-na-pk-jeugd.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2025/08/eindresultaat-flyer2526.png`
+
+### nieuws/archief/victor-jeugdcuptour-by-pbo-ranking-na-pluimplukkers-2.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2023/07/05.-Jeugdcuptour-2023-ranking-na-Pluipmplukkers.pdf`
+
+### nieuws/archief/victor-jeugdcuptour-by-pbo-ranking-na-pluimplukkers.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2022/05/PBO-jeugdcuptour-2023-poster-finaalbis.png`
+- link verwijderd: "hier" → `/wp-content/uploads/2022/05/05.-Jeugdcuptour-2022-ranking-na-PLPLbis.pdf`
+
+### nieuws/archief/victor-jeugdcuptour-by-pbo-ranking-na-temse-2.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2023/05/04.-Jeugdcuptour-2023-ranking-na-Temse.pdf`
+
+### nieuws/archief/victor-jeugdcuptour-by-pbo-ranking-na-temse-3.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2025/05/07.-Jeugdcuptour-2025-ranking-na-Temse.pdf`
+
+### nieuws/archief/victor-jeugdcuptour-by-pbo-ranking-na-temse.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2022/05/04.-Jeugdcuptour-2022-ranking-na-Temse.pdf`
+
+### nieuws/archief/victor-jeugdcuptour-by-pbo-ranking-na-wit-wit-en-pk-jeugd.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2025/03/04.-Jeugdcuptour-2025-ranking-na-WitWit-en-PK.pdf`
+
+### nieuws/archief/victor-jeugdcuptour-by-pbo-ranking-na-wit-wit-ronse.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2025/08/eindresultaat-flyer2526.png`
+
+### nieuws/archief/victor-jeugdcuptour-by-pbo-ranking-na-wit-wit.md
+
+- link verwijderd: "hier" → `/wp-content/uploads/2022/02/01.-Jeugdcuptour-2022-ranking-na-Wit-Wit-Ronse.pdf`
+
+### nieuws/archief/victor-jeugdcuptour-by-pbo.md
+
+- link verwijderd: "kijkje" → `/wp-content/uploads/2025/08/eindresultaat-flyer2526.png`
+- link verwijderd: "hier" → `/wp-content/uploads/2025/08/07.-Jeugdcuptour-2025-ranking-na-De-Pluimplukkers-.pdf`
+
+### nieuws/archief/vlaamse-badminton-liga-wordt-badminton-vlaanderen.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2012/02/Badminton-Vlaanderen-270-breed.png`
+
+### nieuws/archief/week-van-de-vrijwilliger-2.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2017/03/weekvdvrijwilliger-300x228.png`
+
+### nieuws/archief/week-van-de-vrijwilliger.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2016/03/2544815991-300x150.jpg`
+
+### nieuws/archief/workshop-multiskillz.md
+
+- link verwijderd: "deze flyer" → `/wp-content/uploads/2016/11/Workshop-multiskillZ.pdf`
+
+### nieuws/archief/ybjm-brons-danlie-op-zaterdag-10-november.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2018/10/BCDanlie-300x120.png`
+
+### nieuws/archief/ybjm-in-hamme.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2018/10/BCDanlie-300x120.png`
+
+### nieuws/archief/ybjm-lokerse-bc.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2019/07/LokerseBC.jpg`
+
+### nieuws/archief/ybjmc-brons-in-verviers.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2014/09/YonexBJMC_logo-300x136.jpg`
+
+### nieuws/archief/yonex-belgian-junior-master-circuit-brons-de-bokkerijder.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2014/09/YonexBJMC_logo-300x136.jpg`
+
+### nieuws/archief/yonex-belgian-junior-masters-circuit-brons-danlie.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2014/09/YonexBJMC_logo-300x136.jpg`
+
+### nieuws/archief/zomerkamp-bc-de-pluimplukkers-2.md
+
+- afbeelding verwijderd: `/wp-content/uploads/2019/06/Zomerkamp20192-214x300.png`
+- link verwijderd: "deze flyer" → `/wp-content/uploads/2019/06/PPL_Zomerkamp_Flyer_A4_2019_A.pdf`

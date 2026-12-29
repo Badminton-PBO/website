@@ -6,7 +6,7 @@ excerpt: "Hierbij bezorgen we jullie de ranking na de Jeugdcupontmoeting bij Fle
 legacyUrl: /2024/12/10/victor-jeugdcuptour-by-pbo-ranking-na-flee-shuttle-3/
 ---
 
-Hierbij bezorgen we jullie de ranking na de Jeugdcupontmoeting bij Flee Shuttle, deze staat [hier](/wp-content/uploads/2024/12/10.-Jeugdcuptour-2024-ranking-na-Flee-Shuttle2.pdf).
+Hierbij bezorgen we jullie de ranking na de Jeugdcupontmoeting bij Flee Shuttle, deze staat hier.
 
 Je kan nog inschrijven voor de finale en laatste ontmoeting van 2024:
 

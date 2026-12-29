@@ -16,4 +16,4 @@ Op de workshop leer je:
 -   Motorische competenties effectiever bereiken op een creatieve manier
 -   Unieke oefenstof die je direct kan toepassen in je lessen.
 
-Meer info kan je terugvinden in [deze flyer](/wp-content/uploads/2016/11/Workshop-multiskillZ.pdf).
+Meer info kan je terugvinden in deze flyer.

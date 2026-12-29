@@ -38,4 +38,3 @@ Wil je jouw limieten eens testen ? PBO is er voor alle getalenteerde spelers van
 
 Thierry
 
-![](/wp-content/uploads/2025/10/YBI-2025-1024x768.jpg)
