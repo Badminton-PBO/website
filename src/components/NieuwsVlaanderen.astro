@@ -1,0 +1,118 @@
+---
+import Icon from './Icon.astro';
+
+/**
+ * De drie laatste berichten van Badminton Vlaanderen op de home, rechts onder "Competitie".
+ * De browser van de bezoeker haalt ze op uit de publieke WordPress-API van die site, pas als de kaart bijna in beeld komt.
+ * Zonder JavaScript of als de site niet antwoordt, blijft de link naar hun nieuwspagina over.
+ */
+const NIEUWSPAGINA = 'https://badminton.vlaanderen/nieuws/';
+const AANTAL = 3;
+const api = `https://badminton.vlaanderen/wp-json/wp/v2/posts?per_page=${AANTAL}&_embed=wp:term&_fields=date,link,title,_links.wp:term,_embedded.wp:term`;
+---
+
+<section class="rounded-card bg-paper px-6 pt-7 pb-3 lg:px-10 lg:pt-9" aria-labelledby="nieuws-vlaanderen-titel" data-nieuws-vlaanderen={api}>
+  <h2 id="nieuws-vlaanderen-titel" class="text-[28px] leading-[1.1] font-extrabold">Badminton Vlaanderen</h2>
+  <!-- Lege rijen tot de berichten er zijn, zodat de pagina niet verspringt. -->
+  <ul class="mt-4" data-lijst aria-busy="true" hidden>
+    {
+      Array.from({ length: AANTAL }, () => (
+        <li class="flex min-h-22 flex-col justify-center gap-2 border-b border-wash py-3" aria-hidden="true">
+          <span class="h-3 w-20 rounded-full bg-wash" />
+          <span class="h-4 w-full rounded-full bg-wash" />
+        </li>
+      ))
+    }
+  </ul>
+  <p class="mt-4 text-[15px] text-muted" data-fout hidden>De berichten zijn nu niet te laden.</p>
+  <template>
+    <li class="border-b border-wash">
+      <a class="group flex min-h-22 flex-col justify-center py-3" target="_blank" rel="noopener">
+        <span class="flex flex-wrap items-center gap-x-2.5 gap-y-1">
+          <!-- Het paars van badminton.vlaanderen, een tint donkerder voor genoeg contrast met de witte tekst. -->
+          <span class="rounded-full bg-[#aa54b7] px-2.5 py-0.5 text-xs font-semibold text-white" data-label></span>
+          <time class="num text-sm text-muted"></time>
+        </span>
+        <span class="mt-1 leading-snug font-semibold wrap-anywhere group-hover:text-brand" data-titel></span>
+        <span class="sr-only">(andere website, nieuw venster)</span>
+      </a>
+    </li>
+  </template>
+  <a href={NIEUWSPAGINA} target="_blank" rel="noopener" class="group flex min-h-14 items-center justify-between gap-3 font-semibold hover:text-brand">
+    Alle berichten
+    <span class="sr-only">van Badminton Vlaanderen (andere website, nieuw venster)</span>
+    <Icon name="extern" size={18} stroke={2} class="shrink-0 text-muted group-hover:text-brand" />
+  </a>
+</section>
+
+<script>
+  import { lang } from '../lib/datum';
+
+  interface Bericht {
+    date: string;
+    link: string;
+    title: { rendered: string };
+    _embedded?: { 'wp:term'?: { id: number; name: string; taxonomy: string }[][] };
+  }
+
+  /** "Geen onderdeel van een categorie" op badminton.vlaanderen: geen label. */
+  const GEEN_CATEGORIE = 1;
+
+  const vak = document.querySelector<HTMLElement>('[data-nieuws-vlaanderen]');
+  if (vak) {
+    const lijst = vak.querySelector<HTMLElement>('[data-lijst]')!;
+    const fout = vak.querySelector<HTMLElement>('[data-fout]')!;
+    const sjabloon = vak.querySelector('template')!;
+    // De titel is HTML (&#8217; ...): enkel de tekst overnemen, nooit HTML van een andere site in de pagina zetten.
+    const tekst = (html: string) => new DOMParser().parseFromString(html, 'text/html').body.textContent!.trim();
+
+    // Een bericht kan meer categorieën hebben; hun nieuwspagina toont de eerste.
+    const categorie = (b: Bericht) => {
+      const eerste = b._embedded?.['wp:term']?.flat().find((t) => t.taxonomy === 'category');
+      if (!eerste || eerste.id === GEEN_CATEGORIE) return undefined;
+      const naam = tekst(eerste.name);
+      return naam.charAt(0).toUpperCase() + naam.slice(1);
+    };
+
+    const rij = (b: Bericht) => {
+      if (new URL(b.link).origin !== 'https://badminton.vlaanderen') throw new Error(`Onverwachte link: ${b.link}`);
+      const li = sjabloon.content.cloneNode(true) as DocumentFragment;
+      const dag = b.date.slice(0, 10);
+      const tijd = li.querySelector('time')!;
+      li.querySelector('a')!.href = b.link;
+      tijd.dateTime = dag;
+      tijd.textContent = lang(dag);
+      const label = li.querySelector('[data-label]')!;
+      const naam = categorie(b);
+      if (naam) label.textContent = naam;
+      else label.remove();
+      li.querySelector('[data-titel]')!.textContent = tekst(b.title.rendered);
+      return li;
+    };
+
+    lijst.hidden = false;
+    new IntersectionObserver(
+      async (e, waarnemer) => {
+        if (!e.some((x) => x.isIntersecting)) return;
+        waarnemer.disconnect();
+        try {
+          const antwoord = await fetch(vak.dataset.nieuwsVlaanderen!, {
+            credentials: 'omit',
+            referrerPolicy: 'no-referrer',
+            signal: AbortSignal.timeout(10_000),
+          });
+          if (!antwoord.ok) throw new Error(`Antwoord ${antwoord.status}`);
+          const rijen = ((await antwoord.json()) as Bericht[]).map(rij);
+          if (!rijen.length) throw new Error('Geen berichten');
+          lijst.replaceChildren(...rijen);
+          lijst.removeAttribute('aria-busy');
+        } catch (reden) {
+          console.warn('Nieuws van Badminton Vlaanderen niet geladen:', reden);
+          lijst.hidden = true;
+          fout.hidden = false;
+        }
+      },
+      { rootMargin: '300px' },
+    ).observe(vak);
+  }
+</script>

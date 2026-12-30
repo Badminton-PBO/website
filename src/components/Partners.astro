@@ -3,49 +3,34 @@ import { Image } from 'astro:assets';
 import { partners } from '../data/site';
 
 /**
- * Partners (federatie, overheid) op de home, als kaart onder "Competitie". Geen sponsors: die staan in de header (Sponsors.astro).
- * Op wit, in hun eigen kleuren: de logo's hebben een lichte achtergrond nodig.
+ * Partners (federatie, overheid) als kolom in de footer, naast "Volg ons". Geen sponsors: die staan in de header (Sponsors.astro).
+ * Per partner een klein logo en de naam. Het logo staat in zijn eigen kleuren op een wit vlakje: op het diepgroen van de
+ * footer is het niet leesbaar. Alle vlakjes zijn even groot, zodat de namen onder elkaar staan.
  */
-
-/**
- * Logo's wegen even zwaar, wat hun vorm ook is: de breedte volgt de verhouding breedte/hoogte tot de macht 0,6.
- * Bij 0,5 heeft elk logo dezelfde oppervlakte, maar een breed woordmerk oogt dan lichter dan een vol vierkant.
- * Begrensd, voor een heel breed of heel smal logo.
- */
-const logos = partners.map((p) => ({
-  ...p,
-  schaal: Math.min(2.4, Math.max(0.75, (p.logo.width / p.logo.height) ** 0.6)),
-}));
 ---
 
 {
-  logos.length > 0 && (
-    <section aria-labelledby="partners-titel">
-      <div class="rounded-card bg-paper px-6 pt-7 pb-3 lg:px-10 lg:pt-9">
-        <h2 id="partners-titel" class="text-[28px] leading-[1.1] font-extrabold lg:text-4xl">
-          Partners
-        </h2>
-        <ul class="mt-4">
-          {logos.map((p) => (
-            <li class="border-b border-wash">
-              <a href={p.link} class="group flex min-h-18 items-center justify-between gap-4 py-3" target="_blank" rel="noopener">
-                <span class="min-w-0 text-lg font-semibold group-hover:text-brand">{p.naam}</span>
-                <span class="flex shrink-0 items-center gap-4">
-                  <Image
-                    src={p.logo}
-                    alt=""
-                    width={Math.round(78 * p.schaal)}
-                    densities={[1, 2, 3]}
-                    class="h-auto w-[calc(var(--schaal)*48px)] lg:w-[calc(var(--schaal)*56px)]"
-                    style={`--schaal:${p.schaal.toFixed(3)}`}
-                  />
-                </span>
-                <span class="sr-only">(andere website, nieuw venster)</span>
-              </a>
-            </li>
-          ))}
-        </ul>
-      </div>
-    </section>
+  partners.length > 0 && (
+    <div>
+      <h2 class="label mb-1 font-sans text-accent">Partners</h2>
+      <ul>
+        {partners.map((p) => (
+          <li>
+            <a
+              href={p.link}
+              class="inline-flex min-h-11 items-center gap-2.5 wrap-anywhere hover:text-accent md:min-h-8"
+              target="_blank"
+              rel="noopener"
+            >
+              <span class="grid h-7 w-13 shrink-0 place-items-center rounded-md bg-paper p-0.5">
+                <Image src={p.logo} alt="" height={24} densities={[1, 2, 3]} class="h-full max-h-6 w-full object-contain" />
+              </span>
+              {p.naam}
+              <span class="sr-only"> (andere website, nieuw venster)</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
   )
 }

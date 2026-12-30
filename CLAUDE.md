@@ -98,7 +98,7 @@ src/content/
 - Mail: `secretariaat@badminton-pbo.be`, `jeugdcup@badminton-pbo.be`
 - Facebook `PBO.Badminton`, Instagram `pbobadminton`, X `pbo_badm`
 - Sponsor: Mobi-sports (logo in huidige header)
-- Badminton Vlaanderen RSS-widget schrappen (feed geeft 404)
+- Nieuws van Badminton Vlaanderen op de home (`src/components/NieuwsVlaanderen.astro`): de browser van de bezoeker haalt de drie laatste berichten op uit hun WordPress-API (`badminton.vlaanderen/wp-json/wp/v2/posts`), alle categorieën, zoals op hun nieuwspagina. Antwoordt die site niet, dan blijft de link naar hun nieuwspagina over. Vermeld op `/cookies`.
 
 ## Design
 
@@ -120,8 +120,8 @@ De ontwerpen gebruiken nog voorlopige kleuren (donkerblauw). De site gebruikt de
 
 - Logo: `src/assets/logo/pbo-mark.png` (kleur, transparant) en `pbo-mark-light.png` (wit en limoen, voor diepgroen). Gemaakt uit `wp-content/uploads/2011/05/LOGOKLEU.jpg` (enkel nog in de git-geschiedenis).
 - Sponsors staan in de header van elke pagina (`src/components/Sponsors.astro`), zoals op de oude site: vanaf tablet rechts naast het PBO-logo, op de telefoon als strook onder het menu. Het hoofdmenu staat op desktop op een eigen rij eronder. Niet meer in de footer.
-- Home, onder de hero: links de rankingkaart (twee derde), rechts een kolom met de kaart "Competitie" (competitieagenda, uitslagen en standen, Badman App) en eronder de kaart "Partners". Op de telefoon staan ze onder elkaar, boven Nieuws.
-- Partners (Badminton Vlaanderen, Sport Vlaanderen: federatie en overheid, geen sponsors) staan enkel op de home, als witte kaart onder "Competitie" (`src/components/Partners.astro`; onderaan de pagina vond de klant te laag): per partner de naam met rechts het logo, in hun eigen kleuren. De breedte van elk logo volgt uit zijn verhouding, zodat een vierkant en een breed logo even zwaar wegen.
+- Home, onder de hero: links de rankingkaart (twee derde), rechts een kolom met de kaart "Competitie" (competitieagenda, uitslagen en standen, Badman App) en daaronder "Nieuws van Badminton Vlaanderen". Op de telefoon staan ze onder elkaar, boven Nieuws.
+- Partners (Badminton Vlaanderen, Sport Vlaanderen: federatie en overheid, geen sponsors) staan in de footer van elke pagina, als kolom naast "Volg ons" (`src/components/Partners.astro`; niet meer op de home): een klein logo in de eigen kleuren op een wit vlakje, met de naam ernaast.
 - Footer (`src/components/SiteFooter.astro`): "Contact" (de mailadressen met `contact`, met hun naam), "Juridisch" (`/privacy`, `/cookies`) en "Volg ons" (sociale media, met een icoon voor Facebook, Instagram en X). Bestuur, Vacatures, PBO-kalender en de competitielinks staan er niet meer: Vacatures bereik je via `/bestuur` en `/recreanten`.
 
 - Fonts: Bricolage Grotesque (titels, 700/800), Instrument Sans (tekst, 400–600)

@@ -3,7 +3,7 @@ import { u } from '../lib/url';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Icon from '../components/Icon.astro';
 import Clubs from '../components/Clubs.astro';
-import Partners from '../components/Partners.astro';
+import NieuwsVlaanderen from '../components/NieuwsVlaanderen.astro';
 import Periode from '../components/Periode.astro';
 import ToernooiKnop from '../components/ToernooiKnop.astro';
 import {
@@ -396,7 +396,7 @@ const voorClubs = [
   }
 
   <div class="wrap mt-3 grid gap-3 lg:mt-5 lg:grid-cols-[minmax(0,2fr)_minmax(0,1fr)] lg:gap-5">
-    <!-- Middenblok: de clubs van PBO (Clubs in het beheer). Desktop links naast "Competitie" en Partners, telefoon eronder.
+    <!-- Middenblok: de clubs van PBO (Clubs in het beheer). Desktop links naast "Competitie" en het nieuws van Badminton Vlaanderen, telefoon eronder.
          De ranking staat op /jeugd/jeugdcuptour/ranking (knop in de hero). -->
 
     <!-- Telefoon: de haltes na de volgende, als lijn onder elkaar -->
@@ -490,11 +490,11 @@ const voorClubs = [
       </ul>
     </section>
 
-    <!-- Partners: Badminton Vlaanderen, Sport Vlaanderen (Site-instellingen → Partners), onder "Competitie". -->
-    <Partners />
+    <!-- De laatste berichten van badminton.vlaanderen, opgehaald in de browser. -->
+    <NieuwsVlaanderen />
     </div>
 
-    <!-- Clubs: links in het middenblok (desktop; kaart boven, lijst eronder, de lijst scrolt). Telefoon: na Partners -->
+    <!-- Clubs: links in het middenblok (desktop; kaart boven, lijst eronder, de lijst scrolt). Telefoon: na het nieuws van Badminton Vlaanderen -->
     <div class="min-w-0 lg:col-start-1 lg:row-start-1">
       <Clubs />
     </div>

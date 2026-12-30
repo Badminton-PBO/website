@@ -1,5 +1,6 @@
 ---
 import { Image } from 'astro:assets';
+import Partners from './Partners.astro';
 import markLight from '../assets/logo/pbo-mark-light.png';
 import { u } from '../lib/url';
 import { contactMailadressen, social } from '../data/site';
@@ -40,8 +41,8 @@ const columns: { title: string; links: { href: string; label: string; icon?: str
 
 <footer class="wrap mt-12 pb-6 md:mt-12">
   <div class="on-ink rounded-[28px] bg-ink px-6 py-6 text-white md:rounded-panel md:px-12 md:py-8">
-    <div class="grid gap-5 md:grid-cols-2 md:gap-6 lg:grid-cols-[minmax(0,1fr)_auto_auto_auto] lg:gap-x-10">
-      <div class="flex items-start gap-4">
+    <div class="grid gap-5 md:grid-cols-2 md:gap-6 lg:grid-cols-4 xl:grid-cols-[minmax(0,1fr)_auto_auto_auto_auto] xl:gap-x-10">
+      <div class="flex items-start gap-4 md:col-span-full xl:col-span-1">
         <Image src={markLight} alt="" height={64} densities={[1, 2]} class="h-12 w-auto md:h-14" />
         <div>
           <div class="font-display text-2xl font-extrabold md:text-[28px]">PBO vzw</div>
@@ -78,6 +79,7 @@ const columns: { title: string; links: { href: string; label: string; icon?: str
           </div>
         ))
       }
+      <Partners />
     </div>
   </div>
   <p class="pt-4 text-center text-sm text-muted">PBO vzw · Badminton Oost-Vlaanderen</p>

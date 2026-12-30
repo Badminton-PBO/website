@@ -517,7 +517,7 @@ const instellingenCollectie = {
           widget: 'list',
           required: false,
           summary: '{{fields.naam}}',
-          hint: 'Op de home, in de kaart "Partners" onder "Competitie": de federatie en de overheid, geen sponsors. De naam staat naast het logo. De volgorde hier is de volgorde op de site. Leeg = geen blok.',
+          hint: 'In de footer van elke pagina, naast "Volg ons": de federatie en de overheid, geen sponsors. Een klein logo op een wit vlakje, met de naam ernaast. De volgorde hier is de volgorde op de site. Leeg = geen blok.',
           fields: [
             { label: 'Naam', name: 'naam', widget: 'string' },
             { label: 'Website', name: 'link', widget: 'string', ...https },
