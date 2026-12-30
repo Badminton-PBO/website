@@ -6,12 +6,11 @@ import { alleClubs, clubTypes, gemeenten, routeLink, zoekTekst } from '../lib/cl
 /**
  * "Clubs in Oost-Vlaanderen" op de home (Clubs in het beheer → src/content/clubs/clubs.yaml).
  * Zonder JavaScript staan alle clubs op alfabet. Met JavaScript komen er filters (soort club), een zoekveld (naam, gemeente,
- * postcode of sporthal), een kaart en, op de telefoon, een ingeklapte lijst van de eerste acht clubs.
+ * postcode of sporthal) en een kaart, en is de lijst ingeklapt achter een knop. Wie zoekt, ziet de treffers meteen; zonder
+ * zoekterm staat de lijst weer zoals ze stond.
  * Telefoon en tablet: lijst, dan kaart (wie zoekt, ziet de treffers meteen onder het zoekveld). Desktop: kaart boven, lijst eronder
  * in twee kolommen (de lijst scrolt).
  */
-const SICHTBAAR = 8;
-
 const clubs = await alleClubs();
 const metLocatie = clubs.filter((c) => c.lat != null && c.lng != null);
 const zonderLocatie = clubs.length - metLocatie.length;
@@ -37,7 +36,6 @@ const zachteKnop =
       class="min-w-0 rounded-card bg-paper px-6 pt-7 pb-6 lg:px-10 lg:pt-9 lg:pb-8"
       aria-labelledby="clubs-oost-vlaanderen"
       data-clubs
-      data-zichtbaar={SICHTBAAR}
     >
       <h2 id="clubs-oost-vlaanderen" class="text-[28px] leading-[1.1] font-extrabold lg:text-4xl">
         Clubs in Oost-Vlaanderen
@@ -76,6 +74,18 @@ const zachteKnop =
 
       <div class="mt-6 grid gap-6">
         <div class="min-w-0">
+          <button
+            type="button"
+            class="group flex min-h-13 w-full items-center justify-between gap-3 rounded-2xl border-[1.5px] border-line px-5 text-left font-semibold transition-colors hover:border-ink aria-expanded:mb-3"
+            aria-expanded="false"
+            aria-controls="clubs-lijst"
+            data-clubs-knop
+            hidden
+          >
+            <span data-clubs-knop-tekst>Toon de lijst van {clubs.length} clubs</span>
+            <Icon name="omlaag" size={18} stroke={2} class="shrink-0 transition-transform group-aria-expanded:rotate-180" />
+          </button>
+
           <ul
             id="clubs-lijst"
             class="grid grid-cols-1 content-start gap-2 sm:grid-cols-2 md:max-h-[32rem] md:overflow-y-auto md:pr-2 md:[contain:paint] md:[scrollbar-width:thin] lg:max-h-[26rem]"
@@ -99,13 +109,6 @@ const zachteKnop =
                 Wis de zoekterm
               </button>
             </div>
-          </div>
-
-          <div class="mt-5 flex justify-center md:hidden" data-clubs-meer hidden>
-            <button type="button" class="group btn border-[1.5px] border-line bg-paper text-ink hover:border-ink" aria-expanded="false" aria-controls="clubs-lijst">
-              <span data-clubs-meer-tekst>Toon alle {clubs.length} clubs</span>
-              <Icon name="omlaag" size={18} stroke={2} class="transition-transform group-aria-expanded:rotate-180" />
-            </button>
           </div>
         </div>
 
@@ -144,6 +147,13 @@ const zachteKnop =
 }
 
 <style is:global>
+  /* Tot het script de lijst inklapt: niet tonen, anders verspringt de pagina. Zonder JavaScript staat ze er gewoon. */
+  @media (scripting: enabled) {
+    [data-clubs]:not([data-klaar]) [data-clubs-lijst] {
+      display: none;
+    }
+  }
+
   /* Soort club: volle bol (competitie) of ring (recreanten), zoals op de kaart. Niet enkel kleur. */
   .teken {
     display: inline-block;
@@ -264,14 +274,11 @@ const zachteKnop =
     const nietsTekst = niets.querySelector<HTMLElement>('[data-clubs-niets-tekst]')!;
     const alleKnop = niets.querySelector<HTMLButtonElement>('[data-clubs-alle]')!;
     const wisKnop = niets.querySelector<HTMLButtonElement>('[data-clubs-wis]')!;
-    const meer = wortel.querySelector<HTMLElement>('[data-clubs-meer]')!;
-    const meerKnop = meer.querySelector('button')!;
-    const meerTekst = meer.querySelector<HTMLElement>('[data-clubs-meer-tekst]')!;
+    const knop = wortel.querySelector<HTMLButtonElement>('[data-clubs-knop]')!;
+    const knopTekst = knop.querySelector<HTMLElement>('[data-clubs-knop-tekst]')!;
     const invoer = wortel.querySelector<HTMLInputElement>('#zoek-club')!;
     const filters = bediening.querySelectorAll<HTMLButtonElement>('button[data-type]');
-    const telefoon = matchMedia('(max-width: 767px)');
     const kernWeg = (s: string) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ']/g, '');
-    const zichtbaar = Number(wortel.dataset.zichtbaar);
     const zoekIn = new Map(items.map((li) => [li, kernWeg(li.dataset.zoek ?? li.dataset.naam!)]));
 
     let kaart: { toon: (namen: Set<string>) => void } | undefined;
@@ -291,15 +298,14 @@ const zachteKnop =
     function toon() {
       const vanType = items.filter((li) => !type || li.dataset.type === type);
       const treffers = vanType.filter((li) => zoekIn.get(li)!.includes(zoek));
-      // Ingeklapt enkel op de telefoon, zonder filter of zoekterm: wie zoekt, wil alles zien.
-      const inklapbaar = telefoon.matches && !type && !zoek && treffers.length > zichtbaar;
-      const getoond = new Set(inklapbaar && !open ? treffers.slice(0, zichtbaar) : treffers);
+      const getoond = new Set(treffers);
       items.forEach((li) => (li.hidden = !getoond.has(li)));
-      lijst.hidden = treffers.length === 0;
+      // Ingeklapt tot iemand de lijst opent of zoekt; bij een zoekterm is de knop niet nodig.
+      lijst.hidden = treffers.length === 0 || !(open || zoek);
       niets.hidden = treffers.length > 0;
-      meer.hidden = !inklapbaar;
-      meerKnop.setAttribute('aria-expanded', String(open));
-      meerTekst.textContent = open ? 'Toon minder' : `Toon alle ${items.length} clubs`;
+      knop.hidden = !!zoek;
+      knop.setAttribute('aria-expanded', String(open));
+      knopTekst.textContent = `${open ? 'Verberg' : 'Toon'} de lijst van ${treffers.length} ${clubs(treffers.length)}`;
       kaart?.toon(new Set(treffers.map((li) => li.dataset.naam!)));
 
       if (zoek) status.textContent = `${treffers.length} van ${vanType.length} ${clubs(vanType.length)}`;
@@ -322,7 +328,7 @@ const zachteKnop =
     }
 
     bediening.hidden = false;
-    filters.forEach((knop) => knop.addEventListener('click', () => kiesType(knop.dataset.type ?? '')));
+    filters.forEach((b) => b.addEventListener('click', () => kiesType(b.dataset.type ?? '')));
     invoer.addEventListener('input', () => {
       zoek = kernWeg(invoer.value.trim());
       toon();
@@ -334,16 +340,13 @@ const zachteKnop =
       toon();
       invoer.focus();
     });
-    meerKnop.addEventListener('click', () => {
+    knop.addEventListener('click', () => {
       open = !open;
       toon();
-      // Open: het eerste nieuwe blok in beeld. Dicht: de knop, die nu hoger staat.
-      if (open) items[zichtbaar]?.querySelector('a, div')?.scrollIntoView({ block: 'center', behavior: 'smooth' });
-      else meerKnop.scrollIntoView({ block: 'center', behavior: 'smooth' });
     });
-    telefoon.addEventListener('change', toon);
     new ResizeObserver(scrolbaar).observe(lijst);
     toon();
+    wortel.dataset.klaar = '';
 
     // De kaart (Leaflet) laadt pas als ze bijna in beeld komt: tegels komen van OpenStreetMap, dus geen verkeer voor wie ze niet ziet.
     const vak = wortel.querySelector<HTMLElement>('[data-clubs-kaartvak]');
