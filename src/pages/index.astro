@@ -15,7 +15,7 @@ import {
   tijdlijn,
   type Toernooi,
 } from '../lib/jeugdcup';
-import { routeUrl } from '../lib/toernooi';
+import { routeUrl, toernooiLinks } from '../lib/toernooi';
 import { alleBerichten, categorieNaam } from '../lib/nieuws';
 import { dag, dag2, dagMaand, maandKort, plusDagen, weekdag, weekdagDagMaand, lang, vandaag } from '../lib/datum';
 import { competitie } from '../data/site';
@@ -37,6 +37,7 @@ const recentNieuws = berichten.filter((b) => b !== uitgelicht).slice(0, 4);
 const momenten = tijdlijn(toernooien).map((m) => ({
   ...m,
   route: m.volgende && routeUrl({ ...m.volgende, bij: m.volgende.club }),
+  links: m.volgende ? toernooiLinks(m.volgende, m.volgende.club) : [],
   inschrijvenTot: m.inschrijven
     .map((t) => t.inschrijvenTot)
     .sort()
@@ -54,6 +55,16 @@ const daarnaBlokken = momenten.filter((m) => m.daarna.length > 0).map((m) => ({ 
 
 const nieuwJaar = (lijst: Toernooi[], i: number) => i > 0 && rankingJaar(lijst[i]) !== rankingJaar(lijst[i - 1]);
 const halte = (t: Toernooi) => u(`/jeugd/jeugdcuptour/kalender#halte-${t.id}`);
+
+// Hero: het ronde icoon bij een latere halte (de volgende halte heeft een gevuld icoon), en wat er na de clubnaam van de volgende halte staat
+// (de sporthal laatst: daar volgt Route op).
+const rondIcoon =
+  'grid size-10 shrink-0 place-items-center rounded-full border-[1.5px] border-accent/60 text-accent transition-colors group-hover:border-accent group-hover:bg-accent group-hover:text-ink';
+const halteInfo = (t: Toernooi) =>
+  [`${dag(t.datum)} ${maandKort(t.datum)}`, t.start && `vanaf ${t.start}`, t.prijsuitreiking && 'met prijsuitreiking', t.sporthal]
+    .filter(Boolean)
+    .map((x) => ` · ${x}`)
+    .join('');
 
 const ranking = await laatsteRanking();
 // Geboortejaren bij de categorieën: die van de lopende ranking, anders van dit jaar.
@@ -73,70 +84,92 @@ const voorClubs = [
   <section class="wrap">
     <div class="on-ink overflow-hidden rounded-[28px] bg-ink text-white lg:rounded-panel">
       {
-        momenten.map(({ van, tot, volgende, seizoen, route, inschrijven, inschrijvenTot }) => (
-          <Periode as="div" van={van} tot={tot} class="relative px-6 pt-6 pb-6 md:px-10 md:pt-8 md:pb-7 lg:px-16 lg:pt-9 lg:pb-8">
+        momenten.map(({ van, tot, volgende, seizoen, route, inschrijven, inschrijvenTot, links }) => (
+          <Periode as="div" van={van} tot={tot} class="px-6 py-5 md:px-10 md:py-6 xl:px-16">
             {volgende ? (
-              // Desktop, met open inschrijvingen voor latere haltes: twee kolommen. De datum loopt over beide, de open
-              // inschrijvingen staan rechts naast titel, plaats en knoppen (subgrid: de h1 deelt de rijen van het raster).
-              <div class:list={['min-w-0', inschrijven.length > 0 && 'lg:grid lg:grid-cols-[minmax(0,1fr)_auto] lg:gap-x-12']}>
-                {/* Eerst wanneer, dan wat: de datum in limoen, net als de volgende halte op de lijn eronder. */}
-                {/* Rechtsboven in de hero; op de telefoon boven de titel. */}
-                <a
-                  class="btn mb-4 border-[1.5px] border-white/40 text-white hover:bg-white/5 max-md:w-full md:absolute md:top-8 md:right-10 lg:top-9 lg:right-16"
-                  href={u('/jeugd/jeugdcuptour/ranking')}
-                >
-                  <Icon name="ranking" size={20} stroke={2} />
-                  <span>{ranking ? `Ranking ${ranking.jaar}` : 'Ranking'}</span>
-                </a>
-                <h1 class="font-display text-[32px] leading-[1.1] font-extrabold tracking-[-0.02em] md:text-[40px] lg:col-start-1 lg:row-start-1 lg:text-[48px]">
-                  Victor Jeugdcuptour by&nbsp;PBO
-                </h1>
-                <p class="mt-3 max-w-[60ch] text-base leading-normal text-mist md:mt-4 md:text-lg lg:col-start-1">
-                  <span class="font-semibold text-white">{volgende.club}</span>
-                  {[volgende.sporthal, volgende.start && `vanaf ${volgende.start}`, volgende.prijsuitreiking && 'met prijsuitreiking']
-                    .filter(Boolean)
-                    .map((x) => ` · ${x}`)
-                    .join('')}
-                  {/* Zolang inschrijven kan, zegt de knop het; daarna staat het hier. */}
-                  {volgende.toernooilink && volgende.inschrijvenTot && (
-                    <Periode as="span" van={plusDagen(volgende.inschrijvenTot, 1)}>
-                      {' '}
-                      · inschrijvingen afgesloten
-                    </Periode>
-                  )}
-                </p>
-                <div class="mt-6 flex flex-col gap-2.5 sm:flex-row sm:flex-wrap sm:items-center sm:gap-3 md:mt-7 lg:col-start-1">
-                    {/* Inschrijven, wedstrijden of uitslagen: dezelfde toernooipagina, het label volgt de datum. */}
-                    <ToernooiKnop toernooi={volgende} wie={volgende.club} class="btn bg-accent text-ink" />
-                    {route && (
-                      <a
-                        class:list={[
-                          'btn',
-                          volgende.toernooilink ? 'border-[1.5px] border-white/40 text-white hover:bg-white/5' : 'bg-accent text-ink',
-                        ]}
-                        href={route}
-                        target="_blank"
-                        rel="noopener"
+              // Links titel, volgende halte en ranking; rechts (telefoon en tablet: eronder) de open inschrijvingen.
+              <div class="lg:grid lg:grid-cols-[minmax(0,1fr)_auto] lg:gap-x-8">
+                <div class="min-w-0">
+                  <h1 class="font-display text-[30px] leading-[1.1] font-extrabold tracking-[-0.02em] md:text-[40px] xl:text-[44px]">
+                    Victor Jeugdcuptour by&nbsp;PBO
+                  </h1>
+                  {/* De volgende halte, in dezelfde stijl als de open inschrijvingen. Inschrijven, wedstrijden of uitslagen:
+                      dezelfde toernooipagina, icoon en label volgen de datum. De hele rij is de link (after:inset-0), behalve
+                      Route, meteen na de sporthal. */}
+                  <div class="group relative mt-2 flex min-h-14 items-center gap-3.5 py-1.5">
+                    {links.length > 0 && (
+                      <span
+                        class="grid size-10 shrink-0 place-items-center rounded-full bg-accent text-ink transition-[filter] group-hover:brightness-95"
+                        aria-hidden="true"
                       >
-                        <Icon name="route" size={20} stroke={2} />
-                        <span>
-                          Route<span class="sr-only"> naar {volgende.sporthal ?? volgende.club}</span>
-                        </span>
-                        <span class="sr-only"> (Google Maps, nieuw venster)</span>
-                      </a>
+                        {links.map(({ link, van, tot }) => (
+                          <Periode as="span" van={van} tot={tot}>
+                            <Icon name={link.icon} size={18} stroke={2} />
+                          </Periode>
+                        ))}
+                      </span>
                     )}
+                    <div class="min-w-0 leading-snug">
+                      <p class="text-mist">
+                        <span class="font-semibold text-white">{volgende.club}</span>
+                        {halteInfo(volgende)}
+                        {route && (
+                          <a
+                            class="relative z-10 ml-1.5 inline-flex items-baseline gap-1 text-[15px] font-semibold whitespace-nowrap text-white after:absolute after:-inset-x-2 after:-inset-y-3 hover:underline"
+                            href={route}
+                            target="_blank"
+                            rel="noopener"
+                          >
+                            <Icon name="route" size={16} stroke={2} class="self-center" />
+                            <span>
+                              Route<span class="sr-only"> naar {volgende.sporthal ?? volgende.club} (Google Maps, nieuw venster)</span>
+                            </span>
+                          </a>
+                        )}
+                      </p>
+                      {links.map(({ link, van, tot }) => (
+                        <Periode
+                          as="a"
+                          van={van}
+                          tot={tot}
+                          href={link.href}
+                          rel="noopener"
+                          class="block text-[15px] text-accent group-hover:underline after:absolute after:inset-0"
+                        >
+                          {link.icon === 'inschrijven' ? `Inschrijven tot ${weekdagDagMaand(volgende.inschrijvenTot!)}` : link.label}
+                          {link.icon === 'klok' && volgende.inschrijvenTot && ' · inschrijvingen afgesloten'}
+                          <span class="sr-only"> {link.sr} (andere website)</span>
+                        </Periode>
+                      ))}
+                    </div>
                   </div>
+                  <a href={u('/jeugd/jeugdcuptour/ranking')} class="group flex min-h-14 items-center gap-3.5 py-1.5">
+                    <span class={rondIcoon}>
+                      <Icon name="ranking" size={18} stroke={2} />
+                    </span>
+                    <span class="min-w-0 leading-snug">
+                      <span class="block font-semibold text-white group-hover:underline">
+                        {ranking ? `Ranking ${ranking.jaar}` : 'Ranking'}
+                      </span>
+                      {ranking && (
+                        <span class="block text-[15px] text-mist">
+                          Stand na {ranking.laatste.club}, {dag(ranking.laatste.datum)}&nbsp;{maandKort(ranking.laatste.datum)}
+                        </span>
+                      )}
+                    </span>
+                  </a>
+                </div>
                 {/* Latere haltes waarvoor je nu al kan inschrijven: desktop rechts, telefoon als strook eronder.
                     Elke halte staat er tot en met haar laatste inschrijfdag; daarna verdwijnt het blok. */}
                 {inschrijven.length > 0 && (
                   <Periode
                     as="section"
                     tot={inschrijvenTot}
-                    class="border-white/10 max-lg:-mx-6 max-lg:mt-7 max-lg:-mb-3 max-lg:border-t max-lg:px-6 max-lg:pt-5 md:max-lg:-mx-10 md:max-lg:px-10 lg:col-start-2 lg:row-span-3 lg:row-start-1 lg:mt-12 lg:w-88 lg:self-end lg:border-l lg:pl-8 xl:w-92 xl:pl-10"
+                    class="border-white/10 max-lg:-mx-6 max-lg:mt-3 max-lg:-mb-3 max-lg:border-t max-lg:px-6 max-lg:pt-4 md:max-lg:-mx-10 md:max-lg:px-10 lg:w-80 lg:border-l lg:pl-6 xl:w-92 xl:pl-10"
                     aria-labelledby={`inschrijven-${volgende.id}`}
                   >
                     {/* Zolang je ook voor de volgende halte nog kan inschrijven (haar eigen knop), staat er "Ook". */}
-                    <h2 id={`inschrijven-${volgende.id}`} class="font-display text-lg font-bold">
+                    <h2 id={`inschrijven-${volgende.id}`} class="font-display text-lg font-bold lg:flex lg:min-h-11 lg:items-center">
                       {volgende.toernooilink && volgende.inschrijvenTot ? (
                         <>
                           <Periode as="span" tot={volgende.inschrijvenTot}>
@@ -150,17 +183,20 @@ const voorClubs = [
                         'Inschrijvingen open'
                       )}
                     </h2>
-                    <ul class="mt-1 divide-y divide-white/10">
+                    <ul class="divide-y divide-white/10 max-lg:mt-1">
                       {inschrijven.map((t) => (
                         <Periode as="li" tot={t.inschrijvenTot}>
-                          <a href={t.toernooilink} rel="noopener" class="group flex min-h-16 items-center gap-3.5 py-3 lg:py-2.5">
-                            <span class="grid size-10 shrink-0 place-items-center rounded-full border-[1.5px] border-accent/60 text-accent transition-colors group-hover:border-accent group-hover:bg-accent group-hover:text-ink">
+                          <a href={t.toernooilink} rel="noopener" class="group flex min-h-14 items-center gap-3.5 py-2 lg:py-1.5">
+                            <span class={rondIcoon}>
                               <Icon name="inschrijven" size={18} stroke={2} />
                             </span>
                             <span class="min-w-0 leading-snug">
                               <span class="block">
-                                <span class="font-semibold text-white group-hover:underline max-lg:block">{t.club}</span>
-                                <span class="text-mist lg:hidden">{weekdagDagMaand(t.datum)}</span>
+                                <span class="font-semibold text-white group-hover:underline">{t.club}</span>
+                                <span class="text-mist lg:hidden">
+                                  {' '}
+                                  · {weekdag(t.datum).slice(0, 2).toLowerCase()} {dagMaand(t.datum)}
+                                </span>
                                 <span class="num text-mist max-lg:hidden">
                                   {' '}
                                   · {dag(t.datum)} {maandKort(t.datum)}
@@ -219,11 +255,11 @@ const voorClubs = [
       <!-- Lijnplan met alle haltes, namen afwisselend boven en onder de lijn. Enkel op desktop: op de telefoon staan de haltes in "Daarna". -->
       {
         lijnplannen.map(({ seizoen, haltes, van, tot }) => (
-          <Periode as="div" van={van} tot={tot} class="hidden border-t border-white/10 px-16 pt-4 pb-6 lg:block">
+          <Periode as="div" van={van} tot={tot} class="hidden border-t border-white/10 px-10 pt-3 pb-4 lg:block xl:px-16">
             <h2 class="sr-only">Alle haltes van seizoen {seizoen}</h2>
             {/* Drie rijen voor alle haltes samen (subgrid): breekt een lange clubnaam, dan groeit de rij en blijft de lijn recht. */}
             <ol
-              class="grid grid-rows-[minmax(3.5rem,auto)_2rem_minmax(3.5rem,auto)]"
+              class="grid grid-rows-[auto_1.75rem_auto]"
               style={`grid-template-columns: repeat(${haltes.length}, minmax(0, 1fr))`}
             >
               {haltes.map((t, i) => {
