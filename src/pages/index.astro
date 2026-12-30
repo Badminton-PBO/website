@@ -464,8 +464,11 @@ const voorClubs = [
         ))
     }
 
-    <!-- Wat clubs en competitiespelers het vaakst zoeken -->
     <div class="flex min-w-0 flex-col gap-3 lg:col-start-2 lg:gap-5 lg:self-start">
+    <!-- De laatste berichten van badminton.vlaanderen, opgehaald in de browser. -->
+    <NieuwsVlaanderen />
+
+    <!-- Wat clubs en competitiespelers het vaakst zoeken -->
     <section class="rounded-card bg-paper px-6 pt-7 pb-3 lg:px-10 lg:pt-9" aria-labelledby="clubs-titel">
       <h2 id="clubs-titel" class="text-[28px] leading-[1.1] font-extrabold lg:text-4xl">Competitie</h2>
       <ul class="mt-4">
@@ -489,9 +492,6 @@ const voorClubs = [
         }
       </ul>
     </section>
-
-    <!-- De laatste berichten van badminton.vlaanderen, opgehaald in de browser. -->
-    <NieuwsVlaanderen />
     </div>
 
     <!-- Clubs: links in het middenblok (desktop; kaart boven, lijst eronder, de lijst scrolt). Telefoon: na het nieuws van Badminton Vlaanderen -->

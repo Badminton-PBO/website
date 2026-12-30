@@ -120,7 +120,7 @@ De ontwerpen gebruiken nog voorlopige kleuren (donkerblauw). De site gebruikt de
 
 - Logo: `src/assets/logo/pbo-mark.png` (kleur, transparant) en `pbo-mark-light.png` (wit en limoen, voor diepgroen). Gemaakt uit `wp-content/uploads/2011/05/LOGOKLEU.jpg` (enkel nog in de git-geschiedenis).
 - Sponsors staan in de header van elke pagina (`src/components/Sponsors.astro`), zoals op de oude site: vanaf tablet rechts naast het PBO-logo, op de telefoon als strook onder het menu. Het hoofdmenu staat op desktop op een eigen rij eronder. Niet meer in de footer.
-- Home, onder de hero: links de rankingkaart (twee derde), rechts een kolom met de kaart "Competitie" (competitieagenda, uitslagen en standen, Badman App) en daaronder "Nieuws van Badminton Vlaanderen". Op de telefoon staan ze onder elkaar, boven Nieuws.
+- Home, onder de hero: links de rankingkaart (twee derde), rechts een kolom met het nieuws van Badminton Vlaanderen en daaronder de kaart "Competitie" (competitieagenda, uitslagen en standen, Badman App). Op de telefoon staan ze onder elkaar, boven Nieuws.
 - Partners (Badminton Vlaanderen, Sport Vlaanderen: federatie en overheid, geen sponsors) staan in de footer van elke pagina, als kolom naast "Volg ons" (`src/components/Partners.astro`; niet meer op de home): een klein logo in de eigen kleuren op een wit vlakje, met de naam ernaast.
 - Footer (`src/components/SiteFooter.astro`): "Contact" (de mailadressen met `contact`, met hun naam), "Juridisch" (`/privacy`, `/cookies`) en "Volg ons" (sociale media, met een icoon voor Facebook, Instagram en X). Bestuur, Vacatures, PBO-kalender en de competitielinks staan er niet meer: Vacatures bereik je via `/bestuur` en `/recreanten`.
 
