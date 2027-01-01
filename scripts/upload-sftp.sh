@@ -40,6 +40,7 @@ fi
 # Regels die enkel in het nieuwe manifest staan: nieuwe of gewijzigde bestanden. sha1sum: "<hash>  ./pad".
 comm -13 <(sort "$werk/vorig") <(sort "$werk/nieuw") | cut -c45- > "$werk/teUploaden"
 echo "$(wc -l < "$werk/teUploaden") van $(wc -l < "$werk/nieuw") bestanden veranderd."
+if [ -s "$werk/teUploaden" ]; then sed 's|^\./||' "$werk/teUploaden"; fi
 cp "$werk/nieuw" "dist/$MANIFEST"
 
 # Eerst de mappen, in een sessie waarin een fout niet stopt (een map die al bestaat). Lukt een map
