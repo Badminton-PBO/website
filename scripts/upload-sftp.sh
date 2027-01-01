@@ -17,8 +17,14 @@ werk=$(mktemp -d)
 # $2 = no: een mislukte opdracht stopt de sessie niet.
 verbind() {
   lftp --env-password -u "$FTP_USERNAME" -p "${FTP_PORT:-22}" "sftp://$FTP_SERVER" \
-    -e "set sftp:auto-confirm yes; set net:max-retries 3; set net:timeout 30; set cmd:fail-exit ${2:-yes}; $1"
+    -e "set sftp:auto-confirm yes; set net:max-retries 3; set net:timeout 30; set net:reconnect-interval-base 5; set cmd:fail-exit ${2:-yes}; $1"
 }
+
+# Controleer of de server bereikbaar is voordat we beginnen.
+if ! verbind "cd \"$FTP_SERVER_DIR\"; bye" 2>/dev/null; then
+  echo "::error::De FTP-server ($FTP_SERVER) is niet bereikbaar."
+  exit 1
+fi
 
 (cd dist && find . -type f ! -name "$MANIFEST" -print0 | sort -z | xargs -0 sha1sum) > "$werk/nieuw"
 

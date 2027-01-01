@@ -69,6 +69,7 @@ jobs:
       - run: sudo apt-get install -y -qq lftp
 
       - name: Site uploaden (SFTP)
+        timeout-minutes: 30
         run: bash scripts/upload-sftp.sh
         env:
           FTP_SERVER: ${{ vars.FTP_SERVER }}
